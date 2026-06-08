@@ -1,6 +1,5 @@
 import json
 import logging
-import re
 import shutil
 from datetime import datetime
 from pathlib import Path
@@ -91,6 +90,47 @@ def _copy_cell_style(src_cell, dst_cell):
         pass
 
 
+def _apply_row_formatting(ws, ref_row: int, start_row: int, end_row: int, max_col: int):
+    for row in range(start_row, end_row + 1):
+        for col in range(1, max_col + 1):
+            try:
+                src = ws.cell(row=ref_row, column=col)
+                dst = ws.cell(row=row, column=col)
+                _copy_cell_style(src, dst)
+            except Exception:
+                pass
+
+
+def _resize_tables_xlwings(dest_path: str | Path, sheets_info: list[tuple[str, int, int]], logger: logging.Logger):
+    import xlwings as xw
+
+    app = xw.App(visible=False)
+    try:
+        book = app.books.open(str(dest_path))
+        for sheet_name, header_row, max_data_row in sheets_info:
+            if sheet_name not in [s.name for s in book.sheets]:
+                continue
+            sheet = book.sheets[sheet_name]
+            for table in sheet.api.ListObjects:
+                r = table.Range
+                expected_rows = max_data_row - r.Row + 1
+                columns = r.Columns.Count
+                expected_cols = r.Column + columns - 1
+                if expected_rows != r.Rows.Count:
+                    new_rng = sheet.range((r.Row, r.Column), (max_data_row, expected_cols))
+                    table.Resize(new_rng.api)
+                    logger.info(f"  [TABLE] '{sheet_name}': resized to {new_rng.address}")
+        book.save()
+        book.close()
+    except Exception as e:
+        logger.warning(f"  Table resize: {e}")
+    finally:
+        try:
+            app.quit()
+        except Exception:
+            pass
+
+
 def convert(
     source_path: str | Path,
     dest_path: str | Path,
@@ -131,6 +171,7 @@ def convert(
     sheets_ok: list[str] = []
     sheets_warn: list[str] = []
     sheets_in_template: list[str] = []
+    sheets_to_format: list[tuple[str, int, int]] = []  # for xlwings pass
 
     for source_sheet_name, sheet_mapping in mapping.items():
         if source_sheet_name.startswith("_"):
@@ -173,13 +214,6 @@ def convert(
         data_rows = list(get_data_rows(ws_src, src_header_row))
         row_count = len(data_rows)
         max_data_row = tgt_header_row + row_count
-
-        if max_data_row > ws_dst.max_row:
-            rows_to_insert = max_data_row - ws_dst.max_row
-            ws_dst.insert_rows(ws_dst.max_row + 1, rows_to_insert)
-            logger.info(f"  [INFO] Inseridas {rows_to_insert} linha(s) em '{target_sheet_name}' (max_row: {ws_dst.max_row})")
-
-        ref_row = tgt_header_row + 1
 
         for row_offset, src_row_idx in enumerate(data_rows):
             dst_row = tgt_header_row + 1 + row_offset
@@ -246,6 +280,10 @@ def convert(
             for rule in rules:
                 ws_dst.conditional_formatting.add(new_range, rule)
 
+        _apply_row_formatting(ws_dst, tgt_header_row + 1, tgt_header_row + 1, max_data_row, ws_dst.max_column)
+
+        sheets_to_format.append((target_sheet_name, tgt_header_row, max_data_row))
+
         sheets_ok.append(f"  [OK] {source_sheet_name} -> {target_sheet_name} ({row_count} registro(s))")
         if progress_callback:
             progress_callback(f"Convertido: {source_sheet_name} -> {target_sheet_name} ({row_count} linhas)")
@@ -274,6 +312,11 @@ def convert(
         return False, "Arquivo destino bloqueado. Feche e tente novamente.", None
     except Exception as e:
         return False, f"Erro ao salvar arquivo: {e}", None
+
+    if sheets_to_format:
+        logger.info("Redimensionando tabelas com xlwings...")
+        _resize_tables_xlwings(dest_path, sheets_to_format, logger)
+        logger.info("Tabelas atualizadas.")
 
     logger.info("Sheets processadas (origem -> destino):")
     for s in sheets_ok:
