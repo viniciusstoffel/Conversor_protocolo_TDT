@@ -1,0 +1,3816 @@
+Conversão iniciada: 2026-06-08 17:06:08
+Origem: DNP3
+Destino: IEC104
+Arquivo: C:\Users\vinic\Documents\programing\Conversor_protocolo_TDT\TDT RTU ARV dnp3 08jun26.xlsx
+
+Sheets processadas (origem → destino):
+  [OK] DNP3_RTUs → IEC104_RTUs (1 registro(s))
+  [OK] DNP3_DiscreteSignals → IEC104_DiscreteSignals (550 registro(s))
+  [OK] DNP3_AnalogSignals → IEC104_AnalogSignals (95 registro(s))
+  [OK] DNP3_DiscreteAnalog → IEC104_DiscreteAnalog (2 registro(s))
+
+Sheets do template preservadas:
+  [TEMPLATE] Info
+  [TEMPLATE] DMSMatchingTemplateInfo
+  [TEMPLATE] AlarmCatalog
+  [TEMPLATE] AlarmLimits
+  [TEMPLATE] LimitSets
+  [TEMPLATE] MessageMappings
+  [TEMPLATE] ManualDiscreteSignals
+  [TEMPLATE] ManualAnalogSignals
+  [TEMPLATE] IEC104_SubRTUs
+  [TEMPLATE] IEC104_CommLinks
+  [TEMPLATE] CalculationCode
+  [TEMPLATE] CalculationParameter
+  [TEMPLATE] Calculations
+  [TEMPLATE] ConstantCalculationArgument
+  [TEMPLATE] SignalCalculationArgument
+
+Campos zerados:
+  Linha 5: "Signal Custom ID" removido.
+  Linha 5: "Remote Point Custom ID" removido.
+  Linha 5: "Input Data Type" removido.
+  Linha 5: "Input Coordinates" removido.
+  Linha 5: "Output Data Type" removido.
+  Linha 5: "Output Coordinates" removido.
+  Linha 6: "Signal Custom ID" removido.
+  Linha 6: "Remote Point Custom ID" removido.
+  Linha 6: "Input Data Type" removido.
+  Linha 6: "Input Coordinates" removido.
+  Linha 6: "Output Data Type" removido.
+  Linha 6: "Output Coordinates" removido.
+  Linha 7: "Signal Custom ID" removido.
+  Linha 7: "Remote Point Custom ID" removido.
+  Linha 7: "Input Data Type" removido.
+  Linha 7: "Input Coordinates" removido.
+  Linha 7: "Output Data Type" removido.
+  Linha 7: "Output Coordinates" removido.
+  Linha 8: "Signal Custom ID" removido.
+  Linha 8: "Remote Point Custom ID" removido.
+  Linha 8: "Input Data Type" removido.
+  Linha 8: "Input Coordinates" removido.
+  Linha 8: "Output Data Type" removido.
+  Linha 8: "Output Coordinates" removido.
+  Linha 9: "Signal Custom ID" removido.
+  Linha 9: "Remote Point Custom ID" removido.
+  Linha 9: "Input Data Type" removido.
+  Linha 9: "Input Coordinates" removido.
+  Linha 9: "Output Data Type" removido.
+  Linha 9: "Output Coordinates" removido.
+  Linha 10: "Signal Custom ID" removido.
+  Linha 10: "Remote Point Custom ID" removido.
+  Linha 10: "Input Data Type" removido.
+  Linha 10: "Input Coordinates" removido.
+  Linha 10: "Output Data Type" removido.
+  Linha 10: "Output Coordinates" removido.
+  Linha 11: "Signal Custom ID" removido.
+  Linha 11: "Remote Point Custom ID" removido.
+  Linha 11: "Input Data Type" removido.
+  Linha 11: "Input Coordinates" removido.
+  Linha 11: "Output Data Type" removido.
+  Linha 11: "Output Coordinates" removido.
+  Linha 12: "Signal Custom ID" removido.
+  Linha 12: "Remote Point Custom ID" removido.
+  Linha 12: "Input Data Type" removido.
+  Linha 12: "Input Coordinates" removido.
+  Linha 12: "Output Data Type" removido.
+  Linha 12: "Output Coordinates" removido.
+  Linha 13: "Signal Custom ID" removido.
+  Linha 13: "Remote Point Custom ID" removido.
+  Linha 13: "Input Data Type" removido.
+  Linha 13: "Input Coordinates" removido.
+  Linha 13: "Output Data Type" removido.
+  Linha 13: "Output Coordinates" removido.
+  Linha 14: "Signal Custom ID" removido.
+  Linha 14: "Remote Point Custom ID" removido.
+  Linha 14: "Input Data Type" removido.
+  Linha 14: "Input Coordinates" removido.
+  Linha 14: "Output Data Type" removido.
+  Linha 14: "Output Coordinates" removido.
+  Linha 15: "Signal Custom ID" removido.
+  Linha 15: "Remote Point Custom ID" removido.
+  Linha 15: "Input Data Type" removido.
+  Linha 15: "Input Coordinates" removido.
+  Linha 15: "Output Data Type" removido.
+  Linha 15: "Output Coordinates" removido.
+  Linha 16: "Signal Custom ID" removido.
+  Linha 16: "Remote Point Custom ID" removido.
+  Linha 16: "Input Data Type" removido.
+  Linha 16: "Input Coordinates" removido.
+  Linha 16: "Output Data Type" removido.
+  Linha 16: "Output Coordinates" removido.
+  Linha 17: "Signal Custom ID" removido.
+  Linha 17: "Remote Point Custom ID" removido.
+  Linha 17: "Input Data Type" removido.
+  Linha 17: "Input Coordinates" removido.
+  Linha 17: "Output Data Type" removido.
+  Linha 17: "Output Coordinates" removido.
+  Linha 18: "Signal Custom ID" removido.
+  Linha 18: "Remote Point Custom ID" removido.
+  Linha 18: "Input Data Type" removido.
+  Linha 18: "Input Coordinates" removido.
+  Linha 18: "Output Data Type" removido.
+  Linha 18: "Output Coordinates" removido.
+  Linha 19: "Signal Custom ID" removido.
+  Linha 19: "Remote Point Custom ID" removido.
+  Linha 19: "Input Data Type" removido.
+  Linha 19: "Input Coordinates" removido.
+  Linha 19: "Output Data Type" removido.
+  Linha 19: "Output Coordinates" removido.
+  Linha 20: "Signal Custom ID" removido.
+  Linha 20: "Remote Point Custom ID" removido.
+  Linha 20: "Input Data Type" removido.
+  Linha 20: "Input Coordinates" removido.
+  Linha 20: "Output Data Type" removido.
+  Linha 20: "Output Coordinates" removido.
+  Linha 21: "Signal Custom ID" removido.
+  Linha 21: "Remote Point Custom ID" removido.
+  Linha 21: "Input Data Type" removido.
+  Linha 21: "Input Coordinates" removido.
+  Linha 21: "Output Data Type" removido.
+  Linha 21: "Output Coordinates" removido.
+  Linha 22: "Signal Custom ID" removido.
+  Linha 22: "Remote Point Custom ID" removido.
+  Linha 22: "Input Data Type" removido.
+  Linha 22: "Input Coordinates" removido.
+  Linha 22: "Output Data Type" removido.
+  Linha 22: "Output Coordinates" removido.
+  Linha 23: "Signal Custom ID" removido.
+  Linha 23: "Remote Point Custom ID" removido.
+  Linha 23: "Input Data Type" removido.
+  Linha 23: "Input Coordinates" removido.
+  Linha 23: "Output Data Type" removido.
+  Linha 23: "Output Coordinates" removido.
+  Linha 24: "Signal Custom ID" removido.
+  Linha 24: "Remote Point Custom ID" removido.
+  Linha 24: "Input Data Type" removido.
+  Linha 24: "Input Coordinates" removido.
+  Linha 24: "Output Data Type" removido.
+  Linha 24: "Output Coordinates" removido.
+  Linha 25: "Signal Custom ID" removido.
+  Linha 25: "Remote Point Custom ID" removido.
+  Linha 25: "Input Data Type" removido.
+  Linha 25: "Input Coordinates" removido.
+  Linha 25: "Output Data Type" removido.
+  Linha 25: "Output Coordinates" removido.
+  Linha 26: "Signal Custom ID" removido.
+  Linha 26: "Remote Point Custom ID" removido.
+  Linha 26: "Input Data Type" removido.
+  Linha 26: "Input Coordinates" removido.
+  Linha 26: "Output Data Type" removido.
+  Linha 26: "Output Coordinates" removido.
+  Linha 27: "Signal Custom ID" removido.
+  Linha 27: "Remote Point Custom ID" removido.
+  Linha 27: "Input Data Type" removido.
+  Linha 27: "Input Coordinates" removido.
+  Linha 27: "Output Data Type" removido.
+  Linha 27: "Output Coordinates" removido.
+  Linha 28: "Signal Custom ID" removido.
+  Linha 28: "Remote Point Custom ID" removido.
+  Linha 28: "Input Data Type" removido.
+  Linha 28: "Input Coordinates" removido.
+  Linha 28: "Output Data Type" removido.
+  Linha 28: "Output Coordinates" removido.
+  Linha 29: "Signal Custom ID" removido.
+  Linha 29: "Remote Point Custom ID" removido.
+  Linha 29: "Input Data Type" removido.
+  Linha 29: "Input Coordinates" removido.
+  Linha 29: "Output Data Type" removido.
+  Linha 29: "Output Coordinates" removido.
+  Linha 30: "Signal Custom ID" removido.
+  Linha 30: "Remote Point Custom ID" removido.
+  Linha 30: "Input Data Type" removido.
+  Linha 30: "Input Coordinates" removido.
+  Linha 30: "Output Data Type" removido.
+  Linha 30: "Output Coordinates" removido.
+  Linha 31: "Signal Custom ID" removido.
+  Linha 31: "Remote Point Custom ID" removido.
+  Linha 31: "Input Data Type" removido.
+  Linha 31: "Input Coordinates" removido.
+  Linha 31: "Output Data Type" removido.
+  Linha 31: "Output Coordinates" removido.
+  Linha 32: "Signal Custom ID" removido.
+  Linha 32: "Remote Point Custom ID" removido.
+  Linha 32: "Input Data Type" removido.
+  Linha 32: "Input Coordinates" removido.
+  Linha 32: "Output Data Type" removido.
+  Linha 32: "Output Coordinates" removido.
+  Linha 33: "Signal Custom ID" removido.
+  Linha 33: "Remote Point Custom ID" removido.
+  Linha 33: "Input Data Type" removido.
+  Linha 33: "Input Coordinates" removido.
+  Linha 33: "Output Data Type" removido.
+  Linha 33: "Output Coordinates" removido.
+  Linha 34: "Signal Custom ID" removido.
+  Linha 34: "Remote Point Custom ID" removido.
+  Linha 34: "Input Data Type" removido.
+  Linha 34: "Input Coordinates" removido.
+  Linha 34: "Output Data Type" removido.
+  Linha 34: "Output Coordinates" removido.
+  Linha 35: "Signal Custom ID" removido.
+  Linha 35: "Remote Point Custom ID" removido.
+  Linha 35: "Input Data Type" removido.
+  Linha 35: "Input Coordinates" removido.
+  Linha 35: "Output Data Type" removido.
+  Linha 35: "Output Coordinates" removido.
+  Linha 36: "Signal Custom ID" removido.
+  Linha 36: "Remote Point Custom ID" removido.
+  Linha 36: "Input Data Type" removido.
+  Linha 36: "Input Coordinates" removido.
+  Linha 36: "Output Data Type" removido.
+  Linha 36: "Output Coordinates" removido.
+  Linha 37: "Signal Custom ID" removido.
+  Linha 37: "Remote Point Custom ID" removido.
+  Linha 37: "Input Data Type" removido.
+  Linha 37: "Input Coordinates" removido.
+  Linha 37: "Output Data Type" removido.
+  Linha 37: "Output Coordinates" removido.
+  Linha 38: "Signal Custom ID" removido.
+  Linha 38: "Remote Point Custom ID" removido.
+  Linha 38: "Input Data Type" removido.
+  Linha 38: "Input Coordinates" removido.
+  Linha 38: "Output Data Type" removido.
+  Linha 38: "Output Coordinates" removido.
+  Linha 39: "Signal Custom ID" removido.
+  Linha 39: "Remote Point Custom ID" removido.
+  Linha 39: "Input Data Type" removido.
+  Linha 39: "Input Coordinates" removido.
+  Linha 39: "Output Data Type" removido.
+  Linha 39: "Output Coordinates" removido.
+  Linha 40: "Signal Custom ID" removido.
+  Linha 40: "Remote Point Custom ID" removido.
+  Linha 40: "Input Data Type" removido.
+  Linha 40: "Input Coordinates" removido.
+  Linha 40: "Output Data Type" removido.
+  Linha 40: "Output Coordinates" removido.
+  Linha 41: "Signal Custom ID" removido.
+  Linha 41: "Remote Point Custom ID" removido.
+  Linha 41: "Input Data Type" removido.
+  Linha 41: "Input Coordinates" removido.
+  Linha 41: "Output Data Type" removido.
+  Linha 41: "Output Coordinates" removido.
+  Linha 42: "Signal Custom ID" removido.
+  Linha 42: "Remote Point Custom ID" removido.
+  Linha 42: "Input Data Type" removido.
+  Linha 42: "Input Coordinates" removido.
+  Linha 42: "Output Data Type" removido.
+  Linha 42: "Output Coordinates" removido.
+  Linha 43: "Signal Custom ID" removido.
+  Linha 43: "Remote Point Custom ID" removido.
+  Linha 43: "Input Data Type" removido.
+  Linha 43: "Input Coordinates" removido.
+  Linha 43: "Output Data Type" removido.
+  Linha 43: "Output Coordinates" removido.
+  Linha 44: "Signal Custom ID" removido.
+  Linha 44: "Remote Point Custom ID" removido.
+  Linha 44: "Input Data Type" removido.
+  Linha 44: "Input Coordinates" removido.
+  Linha 44: "Output Data Type" removido.
+  Linha 44: "Output Coordinates" removido.
+  Linha 45: "Signal Custom ID" removido.
+  Linha 45: "Remote Point Custom ID" removido.
+  Linha 45: "Input Data Type" removido.
+  Linha 45: "Input Coordinates" removido.
+  Linha 45: "Output Data Type" removido.
+  Linha 45: "Output Coordinates" removido.
+  Linha 46: "Signal Custom ID" removido.
+  Linha 46: "Remote Point Custom ID" removido.
+  Linha 46: "Input Data Type" removido.
+  Linha 46: "Input Coordinates" removido.
+  Linha 46: "Output Data Type" removido.
+  Linha 46: "Output Coordinates" removido.
+  Linha 47: "Signal Custom ID" removido.
+  Linha 47: "Remote Point Custom ID" removido.
+  Linha 47: "Input Data Type" removido.
+  Linha 47: "Input Coordinates" removido.
+  Linha 47: "Output Data Type" removido.
+  Linha 47: "Output Coordinates" removido.
+  Linha 48: "Signal Custom ID" removido.
+  Linha 48: "Remote Point Custom ID" removido.
+  Linha 48: "Input Data Type" removido.
+  Linha 48: "Input Coordinates" removido.
+  Linha 48: "Output Data Type" removido.
+  Linha 48: "Output Coordinates" removido.
+  Linha 49: "Signal Custom ID" removido.
+  Linha 49: "Remote Point Custom ID" removido.
+  Linha 49: "Input Data Type" removido.
+  Linha 49: "Input Coordinates" removido.
+  Linha 49: "Output Data Type" removido.
+  Linha 49: "Output Coordinates" removido.
+  Linha 50: "Signal Custom ID" removido.
+  Linha 50: "Remote Point Custom ID" removido.
+  Linha 50: "Input Data Type" removido.
+  Linha 50: "Input Coordinates" removido.
+  Linha 50: "Output Data Type" removido.
+  Linha 50: "Output Coordinates" removido.
+  Linha 51: "Signal Custom ID" removido.
+  Linha 51: "Remote Point Custom ID" removido.
+  Linha 51: "Input Data Type" removido.
+  Linha 51: "Input Coordinates" removido.
+  Linha 51: "Output Data Type" removido.
+  Linha 51: "Output Coordinates" removido.
+  Linha 52: "Signal Custom ID" removido.
+  Linha 52: "Remote Point Custom ID" removido.
+  Linha 52: "Input Data Type" removido.
+  Linha 52: "Input Coordinates" removido.
+  Linha 52: "Output Data Type" removido.
+  Linha 52: "Output Coordinates" removido.
+  Linha 53: "Signal Custom ID" removido.
+  Linha 53: "Remote Point Custom ID" removido.
+  Linha 53: "Input Data Type" removido.
+  Linha 53: "Input Coordinates" removido.
+  Linha 53: "Output Data Type" removido.
+  Linha 53: "Output Coordinates" removido.
+  Linha 54: "Signal Custom ID" removido.
+  Linha 54: "Remote Point Custom ID" removido.
+  Linha 54: "Input Data Type" removido.
+  Linha 54: "Input Coordinates" removido.
+  Linha 54: "Output Data Type" removido.
+  Linha 54: "Output Coordinates" removido.
+  Linha 55: "Signal Custom ID" removido.
+  Linha 55: "Remote Point Custom ID" removido.
+  Linha 55: "Input Data Type" removido.
+  Linha 55: "Input Coordinates" removido.
+  Linha 55: "Output Data Type" removido.
+  Linha 55: "Output Coordinates" removido.
+  Linha 56: "Signal Custom ID" removido.
+  Linha 56: "Remote Point Custom ID" removido.
+  Linha 56: "Input Data Type" removido.
+  Linha 56: "Input Coordinates" removido.
+  Linha 56: "Output Data Type" removido.
+  Linha 56: "Output Coordinates" removido.
+  Linha 57: "Signal Custom ID" removido.
+  Linha 57: "Remote Point Custom ID" removido.
+  Linha 57: "Input Data Type" removido.
+  Linha 57: "Input Coordinates" removido.
+  Linha 57: "Output Data Type" removido.
+  Linha 57: "Output Coordinates" removido.
+  Linha 58: "Signal Custom ID" removido.
+  Linha 58: "Remote Point Custom ID" removido.
+  Linha 58: "Input Data Type" removido.
+  Linha 58: "Input Coordinates" removido.
+  Linha 58: "Output Data Type" removido.
+  Linha 58: "Output Coordinates" removido.
+  Linha 59: "Signal Custom ID" removido.
+  Linha 59: "Remote Point Custom ID" removido.
+  Linha 59: "Input Data Type" removido.
+  Linha 59: "Input Coordinates" removido.
+  Linha 59: "Output Data Type" removido.
+  Linha 59: "Output Coordinates" removido.
+  Linha 60: "Signal Custom ID" removido.
+  Linha 60: "Remote Point Custom ID" removido.
+  Linha 60: "Input Data Type" removido.
+  Linha 60: "Input Coordinates" removido.
+  Linha 60: "Output Data Type" removido.
+  Linha 60: "Output Coordinates" removido.
+  Linha 61: "Signal Custom ID" removido.
+  Linha 61: "Remote Point Custom ID" removido.
+  Linha 61: "Input Data Type" removido.
+  Linha 61: "Input Coordinates" removido.
+  Linha 61: "Output Data Type" removido.
+  Linha 61: "Output Coordinates" removido.
+  Linha 62: "Signal Custom ID" removido.
+  Linha 62: "Remote Point Custom ID" removido.
+  Linha 62: "Input Data Type" removido.
+  Linha 62: "Input Coordinates" removido.
+  Linha 62: "Output Data Type" removido.
+  Linha 62: "Output Coordinates" removido.
+  Linha 63: "Signal Custom ID" removido.
+  Linha 63: "Remote Point Custom ID" removido.
+  Linha 63: "Input Data Type" removido.
+  Linha 63: "Input Coordinates" removido.
+  Linha 63: "Output Data Type" removido.
+  Linha 63: "Output Coordinates" removido.
+  Linha 64: "Signal Custom ID" removido.
+  Linha 64: "Remote Point Custom ID" removido.
+  Linha 64: "Input Data Type" removido.
+  Linha 64: "Input Coordinates" removido.
+  Linha 64: "Output Data Type" removido.
+  Linha 64: "Output Coordinates" removido.
+  Linha 65: "Signal Custom ID" removido.
+  Linha 65: "Remote Point Custom ID" removido.
+  Linha 65: "Input Data Type" removido.
+  Linha 65: "Input Coordinates" removido.
+  Linha 65: "Output Data Type" removido.
+  Linha 65: "Output Coordinates" removido.
+  Linha 66: "Signal Custom ID" removido.
+  Linha 66: "Remote Point Custom ID" removido.
+  Linha 66: "Input Data Type" removido.
+  Linha 66: "Input Coordinates" removido.
+  Linha 66: "Output Data Type" removido.
+  Linha 66: "Output Coordinates" removido.
+  Linha 67: "Signal Custom ID" removido.
+  Linha 67: "Remote Point Custom ID" removido.
+  Linha 67: "Input Data Type" removido.
+  Linha 67: "Input Coordinates" removido.
+  Linha 67: "Output Data Type" removido.
+  Linha 67: "Output Coordinates" removido.
+  Linha 68: "Signal Custom ID" removido.
+  Linha 68: "Remote Point Custom ID" removido.
+  Linha 68: "Input Data Type" removido.
+  Linha 68: "Input Coordinates" removido.
+  Linha 68: "Output Data Type" removido.
+  Linha 68: "Output Coordinates" removido.
+  Linha 69: "Signal Custom ID" removido.
+  Linha 69: "Remote Point Custom ID" removido.
+  Linha 69: "Input Data Type" removido.
+  Linha 69: "Input Coordinates" removido.
+  Linha 69: "Output Data Type" removido.
+  Linha 69: "Output Coordinates" removido.
+  Linha 70: "Signal Custom ID" removido.
+  Linha 70: "Remote Point Custom ID" removido.
+  Linha 70: "Input Data Type" removido.
+  Linha 70: "Input Coordinates" removido.
+  Linha 70: "Output Data Type" removido.
+  Linha 70: "Output Coordinates" removido.
+  Linha 71: "Signal Custom ID" removido.
+  Linha 71: "Remote Point Custom ID" removido.
+  Linha 71: "Input Data Type" removido.
+  Linha 71: "Input Coordinates" removido.
+  Linha 71: "Output Data Type" removido.
+  Linha 71: "Output Coordinates" removido.
+  Linha 72: "Signal Custom ID" removido.
+  Linha 72: "Remote Point Custom ID" removido.
+  Linha 72: "Input Data Type" removido.
+  Linha 72: "Input Coordinates" removido.
+  Linha 72: "Output Data Type" removido.
+  Linha 72: "Output Coordinates" removido.
+  Linha 73: "Signal Custom ID" removido.
+  Linha 73: "Remote Point Custom ID" removido.
+  Linha 73: "Input Data Type" removido.
+  Linha 73: "Input Coordinates" removido.
+  Linha 73: "Output Data Type" removido.
+  Linha 73: "Output Coordinates" removido.
+  Linha 74: "Signal Custom ID" removido.
+  Linha 74: "Remote Point Custom ID" removido.
+  Linha 74: "Input Data Type" removido.
+  Linha 74: "Input Coordinates" removido.
+  Linha 74: "Output Data Type" removido.
+  Linha 74: "Output Coordinates" removido.
+  Linha 75: "Signal Custom ID" removido.
+  Linha 75: "Remote Point Custom ID" removido.
+  Linha 75: "Input Data Type" removido.
+  Linha 75: "Input Coordinates" removido.
+  Linha 75: "Output Data Type" removido.
+  Linha 75: "Output Coordinates" removido.
+  Linha 76: "Signal Custom ID" removido.
+  Linha 76: "Remote Point Custom ID" removido.
+  Linha 76: "Input Data Type" removido.
+  Linha 76: "Input Coordinates" removido.
+  Linha 76: "Output Data Type" removido.
+  Linha 76: "Output Coordinates" removido.
+  Linha 77: "Signal Custom ID" removido.
+  Linha 77: "Remote Point Custom ID" removido.
+  Linha 77: "Input Data Type" removido.
+  Linha 77: "Input Coordinates" removido.
+  Linha 77: "Output Data Type" removido.
+  Linha 77: "Output Coordinates" removido.
+  Linha 78: "Signal Custom ID" removido.
+  Linha 78: "Remote Point Custom ID" removido.
+  Linha 78: "Input Data Type" removido.
+  Linha 78: "Input Coordinates" removido.
+  Linha 78: "Output Data Type" removido.
+  Linha 78: "Output Coordinates" removido.
+  Linha 79: "Signal Custom ID" removido.
+  Linha 79: "Remote Point Custom ID" removido.
+  Linha 79: "Input Data Type" removido.
+  Linha 79: "Input Coordinates" removido.
+  Linha 79: "Output Data Type" removido.
+  Linha 79: "Output Coordinates" removido.
+  Linha 80: "Signal Custom ID" removido.
+  Linha 80: "Remote Point Custom ID" removido.
+  Linha 80: "Input Data Type" removido.
+  Linha 80: "Input Coordinates" removido.
+  Linha 80: "Output Data Type" removido.
+  Linha 80: "Output Coordinates" removido.
+  Linha 81: "Signal Custom ID" removido.
+  Linha 81: "Remote Point Custom ID" removido.
+  Linha 81: "Input Data Type" removido.
+  Linha 81: "Input Coordinates" removido.
+  Linha 81: "Output Data Type" removido.
+  Linha 81: "Output Coordinates" removido.
+  Linha 82: "Signal Custom ID" removido.
+  Linha 82: "Remote Point Custom ID" removido.
+  Linha 82: "Input Data Type" removido.
+  Linha 82: "Input Coordinates" removido.
+  Linha 82: "Output Data Type" removido.
+  Linha 82: "Output Coordinates" removido.
+  Linha 83: "Signal Custom ID" removido.
+  Linha 83: "Remote Point Custom ID" removido.
+  Linha 83: "Input Data Type" removido.
+  Linha 83: "Input Coordinates" removido.
+  Linha 83: "Output Data Type" removido.
+  Linha 83: "Output Coordinates" removido.
+  Linha 84: "Signal Custom ID" removido.
+  Linha 84: "Remote Point Custom ID" removido.
+  Linha 84: "Input Data Type" removido.
+  Linha 84: "Input Coordinates" removido.
+  Linha 84: "Output Data Type" removido.
+  Linha 84: "Output Coordinates" removido.
+  Linha 85: "Signal Custom ID" removido.
+  Linha 85: "Remote Point Custom ID" removido.
+  Linha 85: "Input Data Type" removido.
+  Linha 85: "Input Coordinates" removido.
+  Linha 85: "Output Data Type" removido.
+  Linha 85: "Output Coordinates" removido.
+  Linha 86: "Signal Custom ID" removido.
+  Linha 86: "Remote Point Custom ID" removido.
+  Linha 86: "Input Data Type" removido.
+  Linha 86: "Input Coordinates" removido.
+  Linha 86: "Output Data Type" removido.
+  Linha 86: "Output Coordinates" removido.
+  Linha 87: "Signal Custom ID" removido.
+  Linha 87: "Remote Point Custom ID" removido.
+  Linha 87: "Input Data Type" removido.
+  Linha 87: "Input Coordinates" removido.
+  Linha 87: "Output Data Type" removido.
+  Linha 87: "Output Coordinates" removido.
+  Linha 88: "Signal Custom ID" removido.
+  Linha 88: "Remote Point Custom ID" removido.
+  Linha 88: "Input Data Type" removido.
+  Linha 88: "Input Coordinates" removido.
+  Linha 88: "Output Data Type" removido.
+  Linha 88: "Output Coordinates" removido.
+  Linha 89: "Signal Custom ID" removido.
+  Linha 89: "Remote Point Custom ID" removido.
+  Linha 89: "Input Data Type" removido.
+  Linha 89: "Input Coordinates" removido.
+  Linha 89: "Output Data Type" removido.
+  Linha 89: "Output Coordinates" removido.
+  Linha 90: "Signal Custom ID" removido.
+  Linha 90: "Remote Point Custom ID" removido.
+  Linha 90: "Input Data Type" removido.
+  Linha 90: "Input Coordinates" removido.
+  Linha 90: "Output Data Type" removido.
+  Linha 90: "Output Coordinates" removido.
+  Linha 91: "Signal Custom ID" removido.
+  Linha 91: "Remote Point Custom ID" removido.
+  Linha 91: "Input Data Type" removido.
+  Linha 91: "Input Coordinates" removido.
+  Linha 91: "Output Data Type" removido.
+  Linha 91: "Output Coordinates" removido.
+  Linha 92: "Signal Custom ID" removido.
+  Linha 92: "Remote Point Custom ID" removido.
+  Linha 92: "Input Data Type" removido.
+  Linha 92: "Input Coordinates" removido.
+  Linha 92: "Output Data Type" removido.
+  Linha 92: "Output Coordinates" removido.
+  Linha 93: "Signal Custom ID" removido.
+  Linha 93: "Remote Point Custom ID" removido.
+  Linha 93: "Input Data Type" removido.
+  Linha 93: "Input Coordinates" removido.
+  Linha 93: "Output Data Type" removido.
+  Linha 93: "Output Coordinates" removido.
+  Linha 94: "Signal Custom ID" removido.
+  Linha 94: "Remote Point Custom ID" removido.
+  Linha 94: "Input Data Type" removido.
+  Linha 94: "Input Coordinates" removido.
+  Linha 94: "Output Data Type" removido.
+  Linha 94: "Output Coordinates" removido.
+  Linha 95: "Signal Custom ID" removido.
+  Linha 95: "Remote Point Custom ID" removido.
+  Linha 95: "Input Data Type" removido.
+  Linha 95: "Input Coordinates" removido.
+  Linha 95: "Output Data Type" removido.
+  Linha 95: "Output Coordinates" removido.
+  Linha 96: "Signal Custom ID" removido.
+  Linha 96: "Remote Point Custom ID" removido.
+  Linha 96: "Input Data Type" removido.
+  Linha 96: "Input Coordinates" removido.
+  Linha 96: "Output Data Type" removido.
+  Linha 96: "Output Coordinates" removido.
+  Linha 97: "Signal Custom ID" removido.
+  Linha 97: "Remote Point Custom ID" removido.
+  Linha 97: "Input Data Type" removido.
+  Linha 97: "Input Coordinates" removido.
+  Linha 97: "Output Data Type" removido.
+  Linha 97: "Output Coordinates" removido.
+  Linha 98: "Signal Custom ID" removido.
+  Linha 98: "Remote Point Custom ID" removido.
+  Linha 98: "Input Data Type" removido.
+  Linha 98: "Input Coordinates" removido.
+  Linha 98: "Output Data Type" removido.
+  Linha 98: "Output Coordinates" removido.
+  Linha 99: "Signal Custom ID" removido.
+  Linha 99: "Remote Point Custom ID" removido.
+  Linha 99: "Input Data Type" removido.
+  Linha 99: "Input Coordinates" removido.
+  Linha 99: "Output Data Type" removido.
+  Linha 99: "Output Coordinates" removido.
+  Linha 100: "Signal Custom ID" removido.
+  Linha 100: "Remote Point Custom ID" removido.
+  Linha 100: "Input Data Type" removido.
+  Linha 100: "Input Coordinates" removido.
+  Linha 100: "Output Data Type" removido.
+  Linha 100: "Output Coordinates" removido.
+  Linha 101: "Signal Custom ID" removido.
+  Linha 101: "Remote Point Custom ID" removido.
+  Linha 101: "Input Data Type" removido.
+  Linha 101: "Input Coordinates" removido.
+  Linha 101: "Output Data Type" removido.
+  Linha 101: "Output Coordinates" removido.
+  Linha 102: "Signal Custom ID" removido.
+  Linha 102: "Remote Point Custom ID" removido.
+  Linha 102: "Input Data Type" removido.
+  Linha 102: "Input Coordinates" removido.
+  Linha 102: "Output Data Type" removido.
+  Linha 102: "Output Coordinates" removido.
+  Linha 103: "Signal Custom ID" removido.
+  Linha 103: "Remote Point Custom ID" removido.
+  Linha 103: "Input Data Type" removido.
+  Linha 103: "Input Coordinates" removido.
+  Linha 103: "Output Data Type" removido.
+  Linha 103: "Output Coordinates" removido.
+  Linha 104: "Signal Custom ID" removido.
+  Linha 104: "Remote Point Custom ID" removido.
+  Linha 104: "Input Data Type" removido.
+  Linha 104: "Input Coordinates" removido.
+  Linha 104: "Output Data Type" removido.
+  Linha 104: "Output Coordinates" removido.
+  Linha 105: "Signal Custom ID" removido.
+  Linha 105: "Remote Point Custom ID" removido.
+  Linha 105: "Input Data Type" removido.
+  Linha 105: "Input Coordinates" removido.
+  Linha 105: "Output Data Type" removido.
+  Linha 105: "Output Coordinates" removido.
+  Linha 106: "Signal Custom ID" removido.
+  Linha 106: "Remote Point Custom ID" removido.
+  Linha 106: "Input Data Type" removido.
+  Linha 106: "Input Coordinates" removido.
+  Linha 106: "Output Data Type" removido.
+  Linha 106: "Output Coordinates" removido.
+  Linha 107: "Signal Custom ID" removido.
+  Linha 107: "Remote Point Custom ID" removido.
+  Linha 107: "Input Data Type" removido.
+  Linha 107: "Input Coordinates" removido.
+  Linha 107: "Output Data Type" removido.
+  Linha 107: "Output Coordinates" removido.
+  Linha 108: "Signal Custom ID" removido.
+  Linha 108: "Remote Point Custom ID" removido.
+  Linha 108: "Input Data Type" removido.
+  Linha 108: "Input Coordinates" removido.
+  Linha 108: "Output Data Type" removido.
+  Linha 108: "Output Coordinates" removido.
+  Linha 109: "Signal Custom ID" removido.
+  Linha 109: "Remote Point Custom ID" removido.
+  Linha 109: "Input Data Type" removido.
+  Linha 109: "Input Coordinates" removido.
+  Linha 109: "Output Data Type" removido.
+  Linha 109: "Output Coordinates" removido.
+  Linha 110: "Signal Custom ID" removido.
+  Linha 110: "Remote Point Custom ID" removido.
+  Linha 110: "Input Data Type" removido.
+  Linha 110: "Input Coordinates" removido.
+  Linha 110: "Output Data Type" removido.
+  Linha 110: "Output Coordinates" removido.
+  Linha 111: "Signal Custom ID" removido.
+  Linha 111: "Remote Point Custom ID" removido.
+  Linha 111: "Input Data Type" removido.
+  Linha 111: "Input Coordinates" removido.
+  Linha 111: "Output Data Type" removido.
+  Linha 111: "Output Coordinates" removido.
+  Linha 112: "Signal Custom ID" removido.
+  Linha 112: "Remote Point Custom ID" removido.
+  Linha 112: "Input Data Type" removido.
+  Linha 112: "Input Coordinates" removido.
+  Linha 112: "Output Data Type" removido.
+  Linha 112: "Output Coordinates" removido.
+  Linha 113: "Signal Custom ID" removido.
+  Linha 113: "Remote Point Custom ID" removido.
+  Linha 113: "Input Data Type" removido.
+  Linha 113: "Input Coordinates" removido.
+  Linha 113: "Output Data Type" removido.
+  Linha 113: "Output Coordinates" removido.
+  Linha 114: "Signal Custom ID" removido.
+  Linha 114: "Remote Point Custom ID" removido.
+  Linha 114: "Input Data Type" removido.
+  Linha 114: "Input Coordinates" removido.
+  Linha 114: "Output Data Type" removido.
+  Linha 114: "Output Coordinates" removido.
+  Linha 115: "Signal Custom ID" removido.
+  Linha 115: "Remote Point Custom ID" removido.
+  Linha 115: "Input Data Type" removido.
+  Linha 115: "Input Coordinates" removido.
+  Linha 115: "Output Data Type" removido.
+  Linha 115: "Output Coordinates" removido.
+  Linha 116: "Signal Custom ID" removido.
+  Linha 116: "Remote Point Custom ID" removido.
+  Linha 116: "Input Data Type" removido.
+  Linha 116: "Input Coordinates" removido.
+  Linha 116: "Output Data Type" removido.
+  Linha 116: "Output Coordinates" removido.
+  Linha 117: "Signal Custom ID" removido.
+  Linha 117: "Remote Point Custom ID" removido.
+  Linha 117: "Input Data Type" removido.
+  Linha 117: "Input Coordinates" removido.
+  Linha 117: "Output Data Type" removido.
+  Linha 117: "Output Coordinates" removido.
+  Linha 118: "Signal Custom ID" removido.
+  Linha 118: "Remote Point Custom ID" removido.
+  Linha 118: "Input Data Type" removido.
+  Linha 118: "Input Coordinates" removido.
+  Linha 118: "Output Data Type" removido.
+  Linha 118: "Output Coordinates" removido.
+  Linha 119: "Signal Custom ID" removido.
+  Linha 119: "Remote Point Custom ID" removido.
+  Linha 119: "Input Data Type" removido.
+  Linha 119: "Input Coordinates" removido.
+  Linha 119: "Output Data Type" removido.
+  Linha 119: "Output Coordinates" removido.
+  Linha 120: "Signal Custom ID" removido.
+  Linha 120: "Remote Point Custom ID" removido.
+  Linha 120: "Input Data Type" removido.
+  Linha 120: "Input Coordinates" removido.
+  Linha 120: "Output Data Type" removido.
+  Linha 120: "Output Coordinates" removido.
+  Linha 121: "Signal Custom ID" removido.
+  Linha 121: "Remote Point Custom ID" removido.
+  Linha 121: "Input Data Type" removido.
+  Linha 121: "Input Coordinates" removido.
+  Linha 121: "Output Data Type" removido.
+  Linha 121: "Output Coordinates" removido.
+  Linha 122: "Signal Custom ID" removido.
+  Linha 122: "Remote Point Custom ID" removido.
+  Linha 122: "Input Data Type" removido.
+  Linha 122: "Input Coordinates" removido.
+  Linha 122: "Output Data Type" removido.
+  Linha 122: "Output Coordinates" removido.
+  Linha 123: "Signal Custom ID" removido.
+  Linha 123: "Remote Point Custom ID" removido.
+  Linha 123: "Input Data Type" removido.
+  Linha 123: "Input Coordinates" removido.
+  Linha 123: "Output Data Type" removido.
+  Linha 123: "Output Coordinates" removido.
+  Linha 124: "Signal Custom ID" removido.
+  Linha 124: "Remote Point Custom ID" removido.
+  Linha 124: "Input Data Type" removido.
+  Linha 124: "Input Coordinates" removido.
+  Linha 124: "Output Data Type" removido.
+  Linha 124: "Output Coordinates" removido.
+  Linha 125: "Signal Custom ID" removido.
+  Linha 125: "Remote Point Custom ID" removido.
+  Linha 125: "Input Data Type" removido.
+  Linha 125: "Input Coordinates" removido.
+  Linha 125: "Output Data Type" removido.
+  Linha 125: "Output Coordinates" removido.
+  Linha 126: "Signal Custom ID" removido.
+  Linha 126: "Remote Point Custom ID" removido.
+  Linha 126: "Input Data Type" removido.
+  Linha 126: "Input Coordinates" removido.
+  Linha 126: "Output Data Type" removido.
+  Linha 126: "Output Coordinates" removido.
+  Linha 127: "Signal Custom ID" removido.
+  Linha 127: "Remote Point Custom ID" removido.
+  Linha 127: "Input Data Type" removido.
+  Linha 127: "Input Coordinates" removido.
+  Linha 127: "Output Data Type" removido.
+  Linha 127: "Output Coordinates" removido.
+  Linha 128: "Signal Custom ID" removido.
+  Linha 128: "Remote Point Custom ID" removido.
+  Linha 128: "Input Data Type" removido.
+  Linha 128: "Input Coordinates" removido.
+  Linha 128: "Output Data Type" removido.
+  Linha 128: "Output Coordinates" removido.
+  Linha 129: "Signal Custom ID" removido.
+  Linha 129: "Remote Point Custom ID" removido.
+  Linha 129: "Input Data Type" removido.
+  Linha 129: "Input Coordinates" removido.
+  Linha 129: "Output Data Type" removido.
+  Linha 129: "Output Coordinates" removido.
+  Linha 130: "Signal Custom ID" removido.
+  Linha 130: "Remote Point Custom ID" removido.
+  Linha 130: "Input Data Type" removido.
+  Linha 130: "Input Coordinates" removido.
+  Linha 130: "Output Data Type" removido.
+  Linha 130: "Output Coordinates" removido.
+  Linha 131: "Signal Custom ID" removido.
+  Linha 131: "Remote Point Custom ID" removido.
+  Linha 131: "Input Data Type" removido.
+  Linha 131: "Input Coordinates" removido.
+  Linha 131: "Output Data Type" removido.
+  Linha 131: "Output Coordinates" removido.
+  Linha 132: "Signal Custom ID" removido.
+  Linha 132: "Remote Point Custom ID" removido.
+  Linha 132: "Input Data Type" removido.
+  Linha 132: "Input Coordinates" removido.
+  Linha 132: "Output Data Type" removido.
+  Linha 132: "Output Coordinates" removido.
+  Linha 133: "Signal Custom ID" removido.
+  Linha 133: "Remote Point Custom ID" removido.
+  Linha 133: "Input Data Type" removido.
+  Linha 133: "Input Coordinates" removido.
+  Linha 133: "Output Data Type" removido.
+  Linha 133: "Output Coordinates" removido.
+  Linha 134: "Signal Custom ID" removido.
+  Linha 134: "Remote Point Custom ID" removido.
+  Linha 134: "Input Data Type" removido.
+  Linha 134: "Input Coordinates" removido.
+  Linha 134: "Output Data Type" removido.
+  Linha 134: "Output Coordinates" removido.
+  Linha 135: "Signal Custom ID" removido.
+  Linha 135: "Remote Point Custom ID" removido.
+  Linha 135: "Input Data Type" removido.
+  Linha 135: "Input Coordinates" removido.
+  Linha 135: "Output Data Type" removido.
+  Linha 135: "Output Coordinates" removido.
+  Linha 136: "Signal Custom ID" removido.
+  Linha 136: "Remote Point Custom ID" removido.
+  Linha 136: "Input Data Type" removido.
+  Linha 136: "Input Coordinates" removido.
+  Linha 136: "Output Data Type" removido.
+  Linha 136: "Output Coordinates" removido.
+  Linha 137: "Signal Custom ID" removido.
+  Linha 137: "Remote Point Custom ID" removido.
+  Linha 137: "Input Data Type" removido.
+  Linha 137: "Input Coordinates" removido.
+  Linha 137: "Output Data Type" removido.
+  Linha 137: "Output Coordinates" removido.
+  Linha 138: "Signal Custom ID" removido.
+  Linha 138: "Remote Point Custom ID" removido.
+  Linha 138: "Input Data Type" removido.
+  Linha 138: "Input Coordinates" removido.
+  Linha 138: "Output Data Type" removido.
+  Linha 138: "Output Coordinates" removido.
+  Linha 139: "Signal Custom ID" removido.
+  Linha 139: "Remote Point Custom ID" removido.
+  Linha 139: "Input Data Type" removido.
+  Linha 139: "Input Coordinates" removido.
+  Linha 139: "Output Data Type" removido.
+  Linha 139: "Output Coordinates" removido.
+  Linha 140: "Signal Custom ID" removido.
+  Linha 140: "Remote Point Custom ID" removido.
+  Linha 140: "Input Data Type" removido.
+  Linha 140: "Input Coordinates" removido.
+  Linha 140: "Output Data Type" removido.
+  Linha 140: "Output Coordinates" removido.
+  Linha 141: "Signal Custom ID" removido.
+  Linha 141: "Remote Point Custom ID" removido.
+  Linha 141: "Input Data Type" removido.
+  Linha 141: "Input Coordinates" removido.
+  Linha 141: "Output Data Type" removido.
+  Linha 141: "Output Coordinates" removido.
+  Linha 142: "Signal Custom ID" removido.
+  Linha 142: "Remote Point Custom ID" removido.
+  Linha 142: "Input Data Type" removido.
+  Linha 142: "Input Coordinates" removido.
+  Linha 142: "Output Data Type" removido.
+  Linha 142: "Output Coordinates" removido.
+  Linha 143: "Signal Custom ID" removido.
+  Linha 143: "Remote Point Custom ID" removido.
+  Linha 143: "Input Data Type" removido.
+  Linha 143: "Input Coordinates" removido.
+  Linha 143: "Output Data Type" removido.
+  Linha 143: "Output Coordinates" removido.
+  Linha 144: "Signal Custom ID" removido.
+  Linha 144: "Remote Point Custom ID" removido.
+  Linha 144: "Input Data Type" removido.
+  Linha 144: "Input Coordinates" removido.
+  Linha 144: "Output Data Type" removido.
+  Linha 144: "Output Coordinates" removido.
+  Linha 145: "Signal Custom ID" removido.
+  Linha 145: "Remote Point Custom ID" removido.
+  Linha 145: "Input Data Type" removido.
+  Linha 145: "Input Coordinates" removido.
+  Linha 145: "Output Data Type" removido.
+  Linha 145: "Output Coordinates" removido.
+  Linha 146: "Signal Custom ID" removido.
+  Linha 146: "Remote Point Custom ID" removido.
+  Linha 146: "Input Data Type" removido.
+  Linha 146: "Input Coordinates" removido.
+  Linha 146: "Output Data Type" removido.
+  Linha 146: "Output Coordinates" removido.
+  Linha 147: "Signal Custom ID" removido.
+  Linha 147: "Remote Point Custom ID" removido.
+  Linha 147: "Input Data Type" removido.
+  Linha 147: "Input Coordinates" removido.
+  Linha 147: "Output Data Type" removido.
+  Linha 147: "Output Coordinates" removido.
+  Linha 148: "Signal Custom ID" removido.
+  Linha 148: "Remote Point Custom ID" removido.
+  Linha 148: "Input Data Type" removido.
+  Linha 148: "Input Coordinates" removido.
+  Linha 148: "Output Data Type" removido.
+  Linha 148: "Output Coordinates" removido.
+  Linha 149: "Signal Custom ID" removido.
+  Linha 149: "Remote Point Custom ID" removido.
+  Linha 149: "Input Data Type" removido.
+  Linha 149: "Input Coordinates" removido.
+  Linha 149: "Output Data Type" removido.
+  Linha 149: "Output Coordinates" removido.
+  Linha 150: "Signal Custom ID" removido.
+  Linha 150: "Remote Point Custom ID" removido.
+  Linha 150: "Input Data Type" removido.
+  Linha 150: "Input Coordinates" removido.
+  Linha 150: "Output Data Type" removido.
+  Linha 150: "Output Coordinates" removido.
+  Linha 151: "Signal Custom ID" removido.
+  Linha 151: "Remote Point Custom ID" removido.
+  Linha 151: "Input Data Type" removido.
+  Linha 151: "Input Coordinates" removido.
+  Linha 151: "Output Data Type" removido.
+  Linha 151: "Output Coordinates" removido.
+  Linha 152: "Signal Custom ID" removido.
+  Linha 152: "Remote Point Custom ID" removido.
+  Linha 152: "Input Data Type" removido.
+  Linha 152: "Input Coordinates" removido.
+  Linha 152: "Output Data Type" removido.
+  Linha 152: "Output Coordinates" removido.
+  Linha 153: "Signal Custom ID" removido.
+  Linha 153: "Remote Point Custom ID" removido.
+  Linha 153: "Input Data Type" removido.
+  Linha 153: "Input Coordinates" removido.
+  Linha 153: "Output Data Type" removido.
+  Linha 153: "Output Coordinates" removido.
+  Linha 154: "Signal Custom ID" removido.
+  Linha 154: "Remote Point Custom ID" removido.
+  Linha 154: "Input Data Type" removido.
+  Linha 154: "Input Coordinates" removido.
+  Linha 154: "Output Data Type" removido.
+  Linha 154: "Output Coordinates" removido.
+  Linha 155: "Signal Custom ID" removido.
+  Linha 155: "Remote Point Custom ID" removido.
+  Linha 155: "Input Data Type" removido.
+  Linha 155: "Input Coordinates" removido.
+  Linha 155: "Output Data Type" removido.
+  Linha 155: "Output Coordinates" removido.
+  Linha 156: "Signal Custom ID" removido.
+  Linha 156: "Remote Point Custom ID" removido.
+  Linha 156: "Input Data Type" removido.
+  Linha 156: "Input Coordinates" removido.
+  Linha 156: "Output Data Type" removido.
+  Linha 156: "Output Coordinates" removido.
+  Linha 157: "Signal Custom ID" removido.
+  Linha 157: "Remote Point Custom ID" removido.
+  Linha 157: "Input Data Type" removido.
+  Linha 157: "Input Coordinates" removido.
+  Linha 157: "Output Data Type" removido.
+  Linha 157: "Output Coordinates" removido.
+  Linha 158: "Signal Custom ID" removido.
+  Linha 158: "Remote Point Custom ID" removido.
+  Linha 158: "Input Data Type" removido.
+  Linha 158: "Input Coordinates" removido.
+  Linha 158: "Output Data Type" removido.
+  Linha 158: "Output Coordinates" removido.
+  Linha 159: "Signal Custom ID" removido.
+  Linha 159: "Remote Point Custom ID" removido.
+  Linha 159: "Input Data Type" removido.
+  Linha 159: "Input Coordinates" removido.
+  Linha 159: "Output Data Type" removido.
+  Linha 159: "Output Coordinates" removido.
+  Linha 160: "Signal Custom ID" removido.
+  Linha 160: "Remote Point Custom ID" removido.
+  Linha 160: "Input Data Type" removido.
+  Linha 160: "Input Coordinates" removido.
+  Linha 160: "Output Data Type" removido.
+  Linha 160: "Output Coordinates" removido.
+  Linha 161: "Signal Custom ID" removido.
+  Linha 161: "Remote Point Custom ID" removido.
+  Linha 161: "Input Data Type" removido.
+  Linha 161: "Input Coordinates" removido.
+  Linha 161: "Output Data Type" removido.
+  Linha 161: "Output Coordinates" removido.
+  Linha 162: "Signal Custom ID" removido.
+  Linha 162: "Remote Point Custom ID" removido.
+  Linha 162: "Input Data Type" removido.
+  Linha 162: "Input Coordinates" removido.
+  Linha 162: "Output Data Type" removido.
+  Linha 162: "Output Coordinates" removido.
+  Linha 163: "Signal Custom ID" removido.
+  Linha 163: "Remote Point Custom ID" removido.
+  Linha 163: "Input Data Type" removido.
+  Linha 163: "Input Coordinates" removido.
+  Linha 163: "Output Data Type" removido.
+  Linha 163: "Output Coordinates" removido.
+  Linha 164: "Signal Custom ID" removido.
+  Linha 164: "Remote Point Custom ID" removido.
+  Linha 164: "Input Data Type" removido.
+  Linha 164: "Input Coordinates" removido.
+  Linha 164: "Output Data Type" removido.
+  Linha 164: "Output Coordinates" removido.
+  Linha 165: "Signal Custom ID" removido.
+  Linha 165: "Remote Point Custom ID" removido.
+  Linha 165: "Input Data Type" removido.
+  Linha 165: "Input Coordinates" removido.
+  Linha 165: "Output Data Type" removido.
+  Linha 165: "Output Coordinates" removido.
+  Linha 166: "Signal Custom ID" removido.
+  Linha 166: "Remote Point Custom ID" removido.
+  Linha 166: "Input Data Type" removido.
+  Linha 166: "Input Coordinates" removido.
+  Linha 166: "Output Data Type" removido.
+  Linha 166: "Output Coordinates" removido.
+  Linha 167: "Signal Custom ID" removido.
+  Linha 167: "Remote Point Custom ID" removido.
+  Linha 167: "Input Data Type" removido.
+  Linha 167: "Input Coordinates" removido.
+  Linha 167: "Output Data Type" removido.
+  Linha 167: "Output Coordinates" removido.
+  Linha 168: "Signal Custom ID" removido.
+  Linha 168: "Remote Point Custom ID" removido.
+  Linha 168: "Input Data Type" removido.
+  Linha 168: "Input Coordinates" removido.
+  Linha 168: "Output Data Type" removido.
+  Linha 168: "Output Coordinates" removido.
+  Linha 169: "Signal Custom ID" removido.
+  Linha 169: "Remote Point Custom ID" removido.
+  Linha 169: "Input Data Type" removido.
+  Linha 169: "Input Coordinates" removido.
+  Linha 169: "Output Data Type" removido.
+  Linha 169: "Output Coordinates" removido.
+  Linha 170: "Signal Custom ID" removido.
+  Linha 170: "Remote Point Custom ID" removido.
+  Linha 170: "Input Data Type" removido.
+  Linha 170: "Input Coordinates" removido.
+  Linha 170: "Output Data Type" removido.
+  Linha 170: "Output Coordinates" removido.
+  Linha 171: "Signal Custom ID" removido.
+  Linha 171: "Remote Point Custom ID" removido.
+  Linha 171: "Input Data Type" removido.
+  Linha 171: "Input Coordinates" removido.
+  Linha 171: "Output Data Type" removido.
+  Linha 171: "Output Coordinates" removido.
+  Linha 172: "Signal Custom ID" removido.
+  Linha 172: "Remote Point Custom ID" removido.
+  Linha 172: "Input Data Type" removido.
+  Linha 172: "Input Coordinates" removido.
+  Linha 172: "Output Data Type" removido.
+  Linha 172: "Output Coordinates" removido.
+  Linha 173: "Signal Custom ID" removido.
+  Linha 173: "Remote Point Custom ID" removido.
+  Linha 173: "Input Data Type" removido.
+  Linha 173: "Input Coordinates" removido.
+  Linha 173: "Output Data Type" removido.
+  Linha 173: "Output Coordinates" removido.
+  Linha 174: "Signal Custom ID" removido.
+  Linha 174: "Remote Point Custom ID" removido.
+  Linha 174: "Input Data Type" removido.
+  Linha 174: "Input Coordinates" removido.
+  Linha 174: "Output Data Type" removido.
+  Linha 174: "Output Coordinates" removido.
+  Linha 175: "Signal Custom ID" removido.
+  Linha 175: "Remote Point Custom ID" removido.
+  Linha 175: "Input Data Type" removido.
+  Linha 175: "Input Coordinates" removido.
+  Linha 175: "Output Data Type" removido.
+  Linha 175: "Output Coordinates" removido.
+  Linha 176: "Signal Custom ID" removido.
+  Linha 176: "Remote Point Custom ID" removido.
+  Linha 176: "Input Data Type" removido.
+  Linha 176: "Input Coordinates" removido.
+  Linha 176: "Output Data Type" removido.
+  Linha 176: "Output Coordinates" removido.
+  Linha 177: "Signal Custom ID" removido.
+  Linha 177: "Remote Point Custom ID" removido.
+  Linha 177: "Input Data Type" removido.
+  Linha 177: "Input Coordinates" removido.
+  Linha 177: "Output Data Type" removido.
+  Linha 177: "Output Coordinates" removido.
+  Linha 178: "Signal Custom ID" removido.
+  Linha 178: "Remote Point Custom ID" removido.
+  Linha 178: "Input Data Type" removido.
+  Linha 178: "Input Coordinates" removido.
+  Linha 178: "Output Data Type" removido.
+  Linha 178: "Output Coordinates" removido.
+  Linha 179: "Signal Custom ID" removido.
+  Linha 179: "Remote Point Custom ID" removido.
+  Linha 179: "Input Data Type" removido.
+  Linha 179: "Input Coordinates" removido.
+  Linha 179: "Output Data Type" removido.
+  Linha 179: "Output Coordinates" removido.
+  Linha 180: "Signal Custom ID" removido.
+  Linha 180: "Remote Point Custom ID" removido.
+  Linha 180: "Input Data Type" removido.
+  Linha 180: "Input Coordinates" removido.
+  Linha 180: "Output Data Type" removido.
+  Linha 180: "Output Coordinates" removido.
+  Linha 181: "Signal Custom ID" removido.
+  Linha 181: "Remote Point Custom ID" removido.
+  Linha 181: "Input Data Type" removido.
+  Linha 181: "Input Coordinates" removido.
+  Linha 181: "Output Data Type" removido.
+  Linha 181: "Output Coordinates" removido.
+  Linha 182: "Signal Custom ID" removido.
+  Linha 182: "Remote Point Custom ID" removido.
+  Linha 182: "Input Data Type" removido.
+  Linha 182: "Input Coordinates" removido.
+  Linha 182: "Output Data Type" removido.
+  Linha 182: "Output Coordinates" removido.
+  Linha 183: "Signal Custom ID" removido.
+  Linha 183: "Remote Point Custom ID" removido.
+  Linha 183: "Input Data Type" removido.
+  Linha 183: "Input Coordinates" removido.
+  Linha 183: "Output Data Type" removido.
+  Linha 183: "Output Coordinates" removido.
+  Linha 184: "Signal Custom ID" removido.
+  Linha 184: "Remote Point Custom ID" removido.
+  Linha 184: "Input Data Type" removido.
+  Linha 184: "Input Coordinates" removido.
+  Linha 184: "Output Data Type" removido.
+  Linha 184: "Output Coordinates" removido.
+  Linha 185: "Signal Custom ID" removido.
+  Linha 185: "Remote Point Custom ID" removido.
+  Linha 185: "Input Data Type" removido.
+  Linha 185: "Input Coordinates" removido.
+  Linha 185: "Output Data Type" removido.
+  Linha 185: "Output Coordinates" removido.
+  Linha 186: "Signal Custom ID" removido.
+  Linha 186: "Remote Point Custom ID" removido.
+  Linha 186: "Input Data Type" removido.
+  Linha 186: "Input Coordinates" removido.
+  Linha 186: "Output Data Type" removido.
+  Linha 186: "Output Coordinates" removido.
+  Linha 187: "Signal Custom ID" removido.
+  Linha 187: "Remote Point Custom ID" removido.
+  Linha 187: "Input Data Type" removido.
+  Linha 187: "Input Coordinates" removido.
+  Linha 187: "Output Data Type" removido.
+  Linha 187: "Output Coordinates" removido.
+  Linha 188: "Signal Custom ID" removido.
+  Linha 188: "Remote Point Custom ID" removido.
+  Linha 188: "Input Data Type" removido.
+  Linha 188: "Input Coordinates" removido.
+  Linha 188: "Output Data Type" removido.
+  Linha 188: "Output Coordinates" removido.
+  Linha 189: "Signal Custom ID" removido.
+  Linha 189: "Remote Point Custom ID" removido.
+  Linha 189: "Input Data Type" removido.
+  Linha 189: "Input Coordinates" removido.
+  Linha 189: "Output Data Type" removido.
+  Linha 189: "Output Coordinates" removido.
+  Linha 190: "Signal Custom ID" removido.
+  Linha 190: "Remote Point Custom ID" removido.
+  Linha 190: "Input Data Type" removido.
+  Linha 190: "Input Coordinates" removido.
+  Linha 190: "Output Data Type" removido.
+  Linha 190: "Output Coordinates" removido.
+  Linha 191: "Signal Custom ID" removido.
+  Linha 191: "Remote Point Custom ID" removido.
+  Linha 191: "Input Data Type" removido.
+  Linha 191: "Input Coordinates" removido.
+  Linha 191: "Output Data Type" removido.
+  Linha 191: "Output Coordinates" removido.
+  Linha 192: "Signal Custom ID" removido.
+  Linha 192: "Remote Point Custom ID" removido.
+  Linha 192: "Input Data Type" removido.
+  Linha 192: "Input Coordinates" removido.
+  Linha 192: "Output Data Type" removido.
+  Linha 192: "Output Coordinates" removido.
+  Linha 193: "Signal Custom ID" removido.
+  Linha 193: "Remote Point Custom ID" removido.
+  Linha 193: "Input Data Type" removido.
+  Linha 193: "Input Coordinates" removido.
+  Linha 193: "Output Data Type" removido.
+  Linha 193: "Output Coordinates" removido.
+  Linha 194: "Signal Custom ID" removido.
+  Linha 194: "Remote Point Custom ID" removido.
+  Linha 194: "Input Data Type" removido.
+  Linha 194: "Input Coordinates" removido.
+  Linha 194: "Output Data Type" removido.
+  Linha 194: "Output Coordinates" removido.
+  Linha 195: "Signal Custom ID" removido.
+  Linha 195: "Remote Point Custom ID" removido.
+  Linha 195: "Input Data Type" removido.
+  Linha 195: "Input Coordinates" removido.
+  Linha 195: "Output Data Type" removido.
+  Linha 195: "Output Coordinates" removido.
+  Linha 196: "Signal Custom ID" removido.
+  Linha 196: "Remote Point Custom ID" removido.
+  Linha 196: "Input Data Type" removido.
+  Linha 196: "Input Coordinates" removido.
+  Linha 196: "Output Data Type" removido.
+  Linha 196: "Output Coordinates" removido.
+  Linha 197: "Signal Custom ID" removido.
+  Linha 197: "Remote Point Custom ID" removido.
+  Linha 197: "Input Data Type" removido.
+  Linha 197: "Input Coordinates" removido.
+  Linha 197: "Output Data Type" removido.
+  Linha 197: "Output Coordinates" removido.
+  Linha 198: "Signal Custom ID" removido.
+  Linha 198: "Remote Point Custom ID" removido.
+  Linha 198: "Input Data Type" removido.
+  Linha 198: "Input Coordinates" removido.
+  Linha 198: "Output Data Type" removido.
+  Linha 198: "Output Coordinates" removido.
+  Linha 199: "Signal Custom ID" removido.
+  Linha 199: "Remote Point Custom ID" removido.
+  Linha 199: "Input Data Type" removido.
+  Linha 199: "Input Coordinates" removido.
+  Linha 199: "Output Data Type" removido.
+  Linha 199: "Output Coordinates" removido.
+  Linha 200: "Signal Custom ID" removido.
+  Linha 200: "Remote Point Custom ID" removido.
+  Linha 200: "Input Data Type" removido.
+  Linha 200: "Input Coordinates" removido.
+  Linha 200: "Output Data Type" removido.
+  Linha 200: "Output Coordinates" removido.
+  Linha 201: "Signal Custom ID" removido.
+  Linha 201: "Remote Point Custom ID" removido.
+  Linha 201: "Input Data Type" removido.
+  Linha 201: "Input Coordinates" removido.
+  Linha 201: "Output Data Type" removido.
+  Linha 201: "Output Coordinates" removido.
+  Linha 202: "Signal Custom ID" removido.
+  Linha 202: "Remote Point Custom ID" removido.
+  Linha 202: "Input Data Type" removido.
+  Linha 202: "Input Coordinates" removido.
+  Linha 202: "Output Data Type" removido.
+  Linha 202: "Output Coordinates" removido.
+  Linha 203: "Signal Custom ID" removido.
+  Linha 203: "Remote Point Custom ID" removido.
+  Linha 203: "Input Data Type" removido.
+  Linha 203: "Input Coordinates" removido.
+  Linha 203: "Output Data Type" removido.
+  Linha 203: "Output Coordinates" removido.
+  Linha 204: "Signal Custom ID" removido.
+  Linha 204: "Remote Point Custom ID" removido.
+  Linha 204: "Input Data Type" removido.
+  Linha 204: "Input Coordinates" removido.
+  Linha 204: "Output Data Type" removido.
+  Linha 204: "Output Coordinates" removido.
+  Linha 205: "Signal Custom ID" removido.
+  Linha 205: "Remote Point Custom ID" removido.
+  Linha 205: "Input Data Type" removido.
+  Linha 205: "Input Coordinates" removido.
+  Linha 205: "Output Data Type" removido.
+  Linha 205: "Output Coordinates" removido.
+  Linha 206: "Signal Custom ID" removido.
+  Linha 206: "Remote Point Custom ID" removido.
+  Linha 206: "Input Data Type" removido.
+  Linha 206: "Input Coordinates" removido.
+  Linha 206: "Output Data Type" removido.
+  Linha 206: "Output Coordinates" removido.
+  Linha 207: "Signal Custom ID" removido.
+  Linha 207: "Remote Point Custom ID" removido.
+  Linha 207: "Input Data Type" removido.
+  Linha 207: "Input Coordinates" removido.
+  Linha 207: "Output Data Type" removido.
+  Linha 207: "Output Coordinates" removido.
+  Linha 208: "Signal Custom ID" removido.
+  Linha 208: "Remote Point Custom ID" removido.
+  Linha 208: "Input Data Type" removido.
+  Linha 208: "Input Coordinates" removido.
+  Linha 208: "Output Data Type" removido.
+  Linha 208: "Output Coordinates" removido.
+  Linha 209: "Signal Custom ID" removido.
+  Linha 209: "Remote Point Custom ID" removido.
+  Linha 209: "Input Data Type" removido.
+  Linha 209: "Input Coordinates" removido.
+  Linha 209: "Output Data Type" removido.
+  Linha 209: "Output Coordinates" removido.
+  Linha 210: "Signal Custom ID" removido.
+  Linha 210: "Remote Point Custom ID" removido.
+  Linha 210: "Input Data Type" removido.
+  Linha 210: "Input Coordinates" removido.
+  Linha 210: "Output Data Type" removido.
+  Linha 210: "Output Coordinates" removido.
+  Linha 211: "Signal Custom ID" removido.
+  Linha 211: "Remote Point Custom ID" removido.
+  Linha 211: "Input Data Type" removido.
+  Linha 211: "Input Coordinates" removido.
+  Linha 211: "Output Data Type" removido.
+  Linha 211: "Output Coordinates" removido.
+  Linha 212: "Signal Custom ID" removido.
+  Linha 212: "Remote Point Custom ID" removido.
+  Linha 212: "Input Data Type" removido.
+  Linha 212: "Input Coordinates" removido.
+  Linha 212: "Output Data Type" removido.
+  Linha 212: "Output Coordinates" removido.
+  Linha 213: "Signal Custom ID" removido.
+  Linha 213: "Remote Point Custom ID" removido.
+  Linha 213: "Input Data Type" removido.
+  Linha 213: "Input Coordinates" removido.
+  Linha 213: "Output Data Type" removido.
+  Linha 213: "Output Coordinates" removido.
+  Linha 214: "Signal Custom ID" removido.
+  Linha 214: "Remote Point Custom ID" removido.
+  Linha 214: "Input Data Type" removido.
+  Linha 214: "Input Coordinates" removido.
+  Linha 214: "Output Data Type" removido.
+  Linha 214: "Output Coordinates" removido.
+  Linha 215: "Signal Custom ID" removido.
+  Linha 215: "Remote Point Custom ID" removido.
+  Linha 215: "Input Data Type" removido.
+  Linha 215: "Input Coordinates" removido.
+  Linha 215: "Output Data Type" removido.
+  Linha 215: "Output Coordinates" removido.
+  Linha 216: "Signal Custom ID" removido.
+  Linha 216: "Remote Point Custom ID" removido.
+  Linha 216: "Input Data Type" removido.
+  Linha 216: "Input Coordinates" removido.
+  Linha 216: "Output Data Type" removido.
+  Linha 216: "Output Coordinates" removido.
+  Linha 217: "Signal Custom ID" removido.
+  Linha 217: "Remote Point Custom ID" removido.
+  Linha 217: "Input Data Type" removido.
+  Linha 217: "Input Coordinates" removido.
+  Linha 217: "Output Data Type" removido.
+  Linha 217: "Output Coordinates" removido.
+  Linha 218: "Signal Custom ID" removido.
+  Linha 218: "Remote Point Custom ID" removido.
+  Linha 218: "Input Data Type" removido.
+  Linha 218: "Input Coordinates" removido.
+  Linha 218: "Output Data Type" removido.
+  Linha 218: "Output Coordinates" removido.
+  Linha 219: "Signal Custom ID" removido.
+  Linha 219: "Remote Point Custom ID" removido.
+  Linha 219: "Input Data Type" removido.
+  Linha 219: "Input Coordinates" removido.
+  Linha 219: "Output Data Type" removido.
+  Linha 219: "Output Coordinates" removido.
+  Linha 220: "Signal Custom ID" removido.
+  Linha 220: "Remote Point Custom ID" removido.
+  Linha 220: "Input Data Type" removido.
+  Linha 220: "Input Coordinates" removido.
+  Linha 220: "Output Data Type" removido.
+  Linha 220: "Output Coordinates" removido.
+  Linha 221: "Signal Custom ID" removido.
+  Linha 221: "Remote Point Custom ID" removido.
+  Linha 221: "Input Data Type" removido.
+  Linha 221: "Input Coordinates" removido.
+  Linha 221: "Output Data Type" removido.
+  Linha 221: "Output Coordinates" removido.
+  Linha 222: "Signal Custom ID" removido.
+  Linha 222: "Remote Point Custom ID" removido.
+  Linha 222: "Input Data Type" removido.
+  Linha 222: "Input Coordinates" removido.
+  Linha 222: "Output Data Type" removido.
+  Linha 222: "Output Coordinates" removido.
+  Linha 223: "Signal Custom ID" removido.
+  Linha 223: "Remote Point Custom ID" removido.
+  Linha 223: "Input Data Type" removido.
+  Linha 223: "Input Coordinates" removido.
+  Linha 223: "Output Data Type" removido.
+  Linha 223: "Output Coordinates" removido.
+  Linha 224: "Signal Custom ID" removido.
+  Linha 224: "Remote Point Custom ID" removido.
+  Linha 224: "Input Data Type" removido.
+  Linha 224: "Input Coordinates" removido.
+  Linha 224: "Output Data Type" removido.
+  Linha 224: "Output Coordinates" removido.
+  Linha 225: "Signal Custom ID" removido.
+  Linha 225: "Remote Point Custom ID" removido.
+  Linha 225: "Input Data Type" removido.
+  Linha 225: "Input Coordinates" removido.
+  Linha 225: "Output Data Type" removido.
+  Linha 225: "Output Coordinates" removido.
+  Linha 226: "Signal Custom ID" removido.
+  Linha 226: "Remote Point Custom ID" removido.
+  Linha 226: "Input Data Type" removido.
+  Linha 226: "Input Coordinates" removido.
+  Linha 226: "Output Data Type" removido.
+  Linha 226: "Output Coordinates" removido.
+  Linha 227: "Signal Custom ID" removido.
+  Linha 227: "Remote Point Custom ID" removido.
+  Linha 227: "Input Data Type" removido.
+  Linha 227: "Input Coordinates" removido.
+  Linha 227: "Output Data Type" removido.
+  Linha 227: "Output Coordinates" removido.
+  Linha 228: "Signal Custom ID" removido.
+  Linha 228: "Remote Point Custom ID" removido.
+  Linha 228: "Input Data Type" removido.
+  Linha 228: "Input Coordinates" removido.
+  Linha 228: "Output Data Type" removido.
+  Linha 228: "Output Coordinates" removido.
+  Linha 229: "Signal Custom ID" removido.
+  Linha 229: "Remote Point Custom ID" removido.
+  Linha 229: "Input Data Type" removido.
+  Linha 229: "Input Coordinates" removido.
+  Linha 229: "Output Data Type" removido.
+  Linha 229: "Output Coordinates" removido.
+  Linha 230: "Signal Custom ID" removido.
+  Linha 230: "Remote Point Custom ID" removido.
+  Linha 230: "Input Data Type" removido.
+  Linha 230: "Input Coordinates" removido.
+  Linha 230: "Output Data Type" removido.
+  Linha 230: "Output Coordinates" removido.
+  Linha 231: "Signal Custom ID" removido.
+  Linha 231: "Remote Point Custom ID" removido.
+  Linha 231: "Input Data Type" removido.
+  Linha 231: "Input Coordinates" removido.
+  Linha 231: "Output Data Type" removido.
+  Linha 231: "Output Coordinates" removido.
+  Linha 232: "Signal Custom ID" removido.
+  Linha 232: "Remote Point Custom ID" removido.
+  Linha 232: "Input Data Type" removido.
+  Linha 232: "Input Coordinates" removido.
+  Linha 232: "Output Data Type" removido.
+  Linha 232: "Output Coordinates" removido.
+  Linha 233: "Signal Custom ID" removido.
+  Linha 233: "Remote Point Custom ID" removido.
+  Linha 233: "Input Data Type" removido.
+  Linha 233: "Input Coordinates" removido.
+  Linha 233: "Output Data Type" removido.
+  Linha 233: "Output Coordinates" removido.
+  Linha 234: "Signal Custom ID" removido.
+  Linha 234: "Remote Point Custom ID" removido.
+  Linha 234: "Input Data Type" removido.
+  Linha 234: "Input Coordinates" removido.
+  Linha 234: "Output Data Type" removido.
+  Linha 234: "Output Coordinates" removido.
+  Linha 235: "Signal Custom ID" removido.
+  Linha 235: "Remote Point Custom ID" removido.
+  Linha 235: "Input Data Type" removido.
+  Linha 235: "Input Coordinates" removido.
+  Linha 235: "Output Data Type" removido.
+  Linha 235: "Output Coordinates" removido.
+  Linha 236: "Signal Custom ID" removido.
+  Linha 236: "Remote Point Custom ID" removido.
+  Linha 236: "Input Data Type" removido.
+  Linha 236: "Input Coordinates" removido.
+  Linha 236: "Output Data Type" removido.
+  Linha 236: "Output Coordinates" removido.
+  Linha 237: "Signal Custom ID" removido.
+  Linha 237: "Remote Point Custom ID" removido.
+  Linha 237: "Input Data Type" removido.
+  Linha 237: "Input Coordinates" removido.
+  Linha 237: "Output Data Type" removido.
+  Linha 237: "Output Coordinates" removido.
+  Linha 238: "Signal Custom ID" removido.
+  Linha 238: "Remote Point Custom ID" removido.
+  Linha 238: "Input Data Type" removido.
+  Linha 238: "Input Coordinates" removido.
+  Linha 238: "Output Data Type" removido.
+  Linha 238: "Output Coordinates" removido.
+  Linha 239: "Signal Custom ID" removido.
+  Linha 239: "Remote Point Custom ID" removido.
+  Linha 239: "Input Data Type" removido.
+  Linha 239: "Input Coordinates" removido.
+  Linha 239: "Output Data Type" removido.
+  Linha 239: "Output Coordinates" removido.
+  Linha 240: "Signal Custom ID" removido.
+  Linha 240: "Remote Point Custom ID" removido.
+  Linha 240: "Input Data Type" removido.
+  Linha 240: "Input Coordinates" removido.
+  Linha 240: "Output Data Type" removido.
+  Linha 240: "Output Coordinates" removido.
+  Linha 241: "Signal Custom ID" removido.
+  Linha 241: "Remote Point Custom ID" removido.
+  Linha 241: "Input Data Type" removido.
+  Linha 241: "Input Coordinates" removido.
+  Linha 241: "Output Data Type" removido.
+  Linha 241: "Output Coordinates" removido.
+  Linha 242: "Signal Custom ID" removido.
+  Linha 242: "Remote Point Custom ID" removido.
+  Linha 242: "Input Data Type" removido.
+  Linha 242: "Input Coordinates" removido.
+  Linha 242: "Output Data Type" removido.
+  Linha 242: "Output Coordinates" removido.
+  Linha 243: "Signal Custom ID" removido.
+  Linha 243: "Remote Point Custom ID" removido.
+  Linha 243: "Input Data Type" removido.
+  Linha 243: "Input Coordinates" removido.
+  Linha 243: "Output Data Type" removido.
+  Linha 243: "Output Coordinates" removido.
+  Linha 244: "Signal Custom ID" removido.
+  Linha 244: "Remote Point Custom ID" removido.
+  Linha 244: "Input Data Type" removido.
+  Linha 244: "Input Coordinates" removido.
+  Linha 244: "Output Data Type" removido.
+  Linha 244: "Output Coordinates" removido.
+  Linha 245: "Signal Custom ID" removido.
+  Linha 245: "Remote Point Custom ID" removido.
+  Linha 245: "Input Data Type" removido.
+  Linha 245: "Input Coordinates" removido.
+  Linha 245: "Output Data Type" removido.
+  Linha 245: "Output Coordinates" removido.
+  Linha 246: "Signal Custom ID" removido.
+  Linha 246: "Remote Point Custom ID" removido.
+  Linha 246: "Input Data Type" removido.
+  Linha 246: "Input Coordinates" removido.
+  Linha 246: "Output Data Type" removido.
+  Linha 246: "Output Coordinates" removido.
+  Linha 247: "Signal Custom ID" removido.
+  Linha 247: "Remote Point Custom ID" removido.
+  Linha 247: "Input Data Type" removido.
+  Linha 247: "Input Coordinates" removido.
+  Linha 247: "Output Data Type" removido.
+  Linha 247: "Output Coordinates" removido.
+  Linha 248: "Signal Custom ID" removido.
+  Linha 248: "Remote Point Custom ID" removido.
+  Linha 248: "Input Data Type" removido.
+  Linha 248: "Input Coordinates" removido.
+  Linha 248: "Output Data Type" removido.
+  Linha 248: "Output Coordinates" removido.
+  Linha 249: "Signal Custom ID" removido.
+  Linha 249: "Remote Point Custom ID" removido.
+  Linha 249: "Input Data Type" removido.
+  Linha 249: "Input Coordinates" removido.
+  Linha 249: "Output Data Type" removido.
+  Linha 249: "Output Coordinates" removido.
+  Linha 250: "Signal Custom ID" removido.
+  Linha 250: "Remote Point Custom ID" removido.
+  Linha 250: "Input Data Type" removido.
+  Linha 250: "Input Coordinates" removido.
+  Linha 250: "Output Data Type" removido.
+  Linha 250: "Output Coordinates" removido.
+  Linha 251: "Signal Custom ID" removido.
+  Linha 251: "Remote Point Custom ID" removido.
+  Linha 251: "Input Data Type" removido.
+  Linha 251: "Input Coordinates" removido.
+  Linha 251: "Output Data Type" removido.
+  Linha 251: "Output Coordinates" removido.
+  Linha 252: "Signal Custom ID" removido.
+  Linha 252: "Remote Point Custom ID" removido.
+  Linha 252: "Input Data Type" removido.
+  Linha 252: "Input Coordinates" removido.
+  Linha 252: "Output Data Type" removido.
+  Linha 252: "Output Coordinates" removido.
+  Linha 253: "Signal Custom ID" removido.
+  Linha 253: "Remote Point Custom ID" removido.
+  Linha 253: "Input Data Type" removido.
+  Linha 253: "Input Coordinates" removido.
+  Linha 253: "Output Data Type" removido.
+  Linha 253: "Output Coordinates" removido.
+  Linha 254: "Signal Custom ID" removido.
+  Linha 254: "Remote Point Custom ID" removido.
+  Linha 254: "Input Data Type" removido.
+  Linha 254: "Input Coordinates" removido.
+  Linha 254: "Output Data Type" removido.
+  Linha 254: "Output Coordinates" removido.
+  Linha 255: "Signal Custom ID" removido.
+  Linha 255: "Remote Point Custom ID" removido.
+  Linha 255: "Input Data Type" removido.
+  Linha 255: "Input Coordinates" removido.
+  Linha 255: "Output Data Type" removido.
+  Linha 255: "Output Coordinates" removido.
+  Linha 256: "Signal Custom ID" removido.
+  Linha 256: "Remote Point Custom ID" removido.
+  Linha 256: "Input Data Type" removido.
+  Linha 256: "Input Coordinates" removido.
+  Linha 256: "Output Data Type" removido.
+  Linha 256: "Output Coordinates" removido.
+  Linha 257: "Signal Custom ID" removido.
+  Linha 257: "Remote Point Custom ID" removido.
+  Linha 257: "Input Data Type" removido.
+  Linha 257: "Input Coordinates" removido.
+  Linha 257: "Output Data Type" removido.
+  Linha 257: "Output Coordinates" removido.
+  Linha 258: "Signal Custom ID" removido.
+  Linha 258: "Remote Point Custom ID" removido.
+  Linha 258: "Input Data Type" removido.
+  Linha 258: "Input Coordinates" removido.
+  Linha 258: "Output Data Type" removido.
+  Linha 258: "Output Coordinates" removido.
+  Linha 259: "Signal Custom ID" removido.
+  Linha 259: "Remote Point Custom ID" removido.
+  Linha 259: "Input Data Type" removido.
+  Linha 259: "Input Coordinates" removido.
+  Linha 259: "Output Data Type" removido.
+  Linha 259: "Output Coordinates" removido.
+  Linha 260: "Signal Custom ID" removido.
+  Linha 260: "Remote Point Custom ID" removido.
+  Linha 260: "Input Data Type" removido.
+  Linha 260: "Input Coordinates" removido.
+  Linha 260: "Output Data Type" removido.
+  Linha 260: "Output Coordinates" removido.
+  Linha 261: "Signal Custom ID" removido.
+  Linha 261: "Remote Point Custom ID" removido.
+  Linha 261: "Input Data Type" removido.
+  Linha 261: "Input Coordinates" removido.
+  Linha 261: "Output Data Type" removido.
+  Linha 261: "Output Coordinates" removido.
+  Linha 262: "Signal Custom ID" removido.
+  Linha 262: "Remote Point Custom ID" removido.
+  Linha 262: "Input Data Type" removido.
+  Linha 262: "Input Coordinates" removido.
+  Linha 262: "Output Data Type" removido.
+  Linha 262: "Output Coordinates" removido.
+  Linha 263: "Signal Custom ID" removido.
+  Linha 263: "Remote Point Custom ID" removido.
+  Linha 263: "Input Data Type" removido.
+  Linha 263: "Input Coordinates" removido.
+  Linha 263: "Output Data Type" removido.
+  Linha 263: "Output Coordinates" removido.
+  Linha 264: "Signal Custom ID" removido.
+  Linha 264: "Remote Point Custom ID" removido.
+  Linha 264: "Input Data Type" removido.
+  Linha 264: "Input Coordinates" removido.
+  Linha 264: "Output Data Type" removido.
+  Linha 264: "Output Coordinates" removido.
+  Linha 265: "Signal Custom ID" removido.
+  Linha 265: "Remote Point Custom ID" removido.
+  Linha 265: "Input Data Type" removido.
+  Linha 265: "Input Coordinates" removido.
+  Linha 265: "Output Data Type" removido.
+  Linha 265: "Output Coordinates" removido.
+  Linha 266: "Signal Custom ID" removido.
+  Linha 266: "Remote Point Custom ID" removido.
+  Linha 266: "Input Data Type" removido.
+  Linha 266: "Input Coordinates" removido.
+  Linha 266: "Output Data Type" removido.
+  Linha 266: "Output Coordinates" removido.
+  Linha 267: "Signal Custom ID" removido.
+  Linha 267: "Remote Point Custom ID" removido.
+  Linha 267: "Input Data Type" removido.
+  Linha 267: "Input Coordinates" removido.
+  Linha 267: "Output Data Type" removido.
+  Linha 267: "Output Coordinates" removido.
+  Linha 268: "Signal Custom ID" removido.
+  Linha 268: "Remote Point Custom ID" removido.
+  Linha 268: "Input Data Type" removido.
+  Linha 268: "Input Coordinates" removido.
+  Linha 268: "Output Data Type" removido.
+  Linha 268: "Output Coordinates" removido.
+  Linha 269: "Signal Custom ID" removido.
+  Linha 269: "Remote Point Custom ID" removido.
+  Linha 269: "Input Data Type" removido.
+  Linha 269: "Input Coordinates" removido.
+  Linha 269: "Output Data Type" removido.
+  Linha 269: "Output Coordinates" removido.
+  Linha 270: "Signal Custom ID" removido.
+  Linha 270: "Remote Point Custom ID" removido.
+  Linha 270: "Input Data Type" removido.
+  Linha 270: "Input Coordinates" removido.
+  Linha 270: "Output Data Type" removido.
+  Linha 270: "Output Coordinates" removido.
+  Linha 271: "Signal Custom ID" removido.
+  Linha 271: "Remote Point Custom ID" removido.
+  Linha 271: "Input Data Type" removido.
+  Linha 271: "Input Coordinates" removido.
+  Linha 271: "Output Data Type" removido.
+  Linha 271: "Output Coordinates" removido.
+  Linha 272: "Signal Custom ID" removido.
+  Linha 272: "Remote Point Custom ID" removido.
+  Linha 272: "Input Data Type" removido.
+  Linha 272: "Input Coordinates" removido.
+  Linha 272: "Output Data Type" removido.
+  Linha 272: "Output Coordinates" removido.
+  Linha 273: "Signal Custom ID" removido.
+  Linha 273: "Remote Point Custom ID" removido.
+  Linha 273: "Input Data Type" removido.
+  Linha 273: "Input Coordinates" removido.
+  Linha 273: "Output Data Type" removido.
+  Linha 273: "Output Coordinates" removido.
+  Linha 274: "Signal Custom ID" removido.
+  Linha 274: "Remote Point Custom ID" removido.
+  Linha 274: "Input Data Type" removido.
+  Linha 274: "Input Coordinates" removido.
+  Linha 274: "Output Data Type" removido.
+  Linha 274: "Output Coordinates" removido.
+  Linha 275: "Signal Custom ID" removido.
+  Linha 275: "Remote Point Custom ID" removido.
+  Linha 275: "Input Data Type" removido.
+  Linha 275: "Input Coordinates" removido.
+  Linha 275: "Output Data Type" removido.
+  Linha 275: "Output Coordinates" removido.
+  Linha 276: "Signal Custom ID" removido.
+  Linha 276: "Remote Point Custom ID" removido.
+  Linha 276: "Input Data Type" removido.
+  Linha 276: "Input Coordinates" removido.
+  Linha 276: "Output Data Type" removido.
+  Linha 276: "Output Coordinates" removido.
+  Linha 277: "Signal Custom ID" removido.
+  Linha 277: "Remote Point Custom ID" removido.
+  Linha 277: "Input Data Type" removido.
+  Linha 277: "Input Coordinates" removido.
+  Linha 277: "Output Data Type" removido.
+  Linha 277: "Output Coordinates" removido.
+  Linha 278: "Signal Custom ID" removido.
+  Linha 278: "Remote Point Custom ID" removido.
+  Linha 278: "Input Data Type" removido.
+  Linha 278: "Input Coordinates" removido.
+  Linha 278: "Output Data Type" removido.
+  Linha 278: "Output Coordinates" removido.
+  Linha 279: "Signal Custom ID" removido.
+  Linha 279: "Remote Point Custom ID" removido.
+  Linha 279: "Input Data Type" removido.
+  Linha 279: "Input Coordinates" removido.
+  Linha 279: "Output Data Type" removido.
+  Linha 279: "Output Coordinates" removido.
+  Linha 280: "Signal Custom ID" removido.
+  Linha 280: "Remote Point Custom ID" removido.
+  Linha 280: "Input Data Type" removido.
+  Linha 280: "Input Coordinates" removido.
+  Linha 280: "Output Data Type" removido.
+  Linha 280: "Output Coordinates" removido.
+  Linha 281: "Signal Custom ID" removido.
+  Linha 281: "Remote Point Custom ID" removido.
+  Linha 281: "Input Data Type" removido.
+  Linha 281: "Input Coordinates" removido.
+  Linha 281: "Output Data Type" removido.
+  Linha 281: "Output Coordinates" removido.
+  Linha 282: "Signal Custom ID" removido.
+  Linha 282: "Remote Point Custom ID" removido.
+  Linha 282: "Input Data Type" removido.
+  Linha 282: "Input Coordinates" removido.
+  Linha 282: "Output Data Type" removido.
+  Linha 282: "Output Coordinates" removido.
+  Linha 283: "Signal Custom ID" removido.
+  Linha 283: "Remote Point Custom ID" removido.
+  Linha 283: "Input Data Type" removido.
+  Linha 283: "Input Coordinates" removido.
+  Linha 283: "Output Data Type" removido.
+  Linha 283: "Output Coordinates" removido.
+  Linha 284: "Signal Custom ID" removido.
+  Linha 284: "Remote Point Custom ID" removido.
+  Linha 284: "Input Data Type" removido.
+  Linha 284: "Input Coordinates" removido.
+  Linha 284: "Output Data Type" removido.
+  Linha 284: "Output Coordinates" removido.
+  Linha 285: "Signal Custom ID" removido.
+  Linha 285: "Remote Point Custom ID" removido.
+  Linha 285: "Input Data Type" removido.
+  Linha 285: "Input Coordinates" removido.
+  Linha 285: "Output Data Type" removido.
+  Linha 285: "Output Coordinates" removido.
+  Linha 286: "Signal Custom ID" removido.
+  Linha 286: "Remote Point Custom ID" removido.
+  Linha 286: "Input Data Type" removido.
+  Linha 286: "Input Coordinates" removido.
+  Linha 286: "Output Data Type" removido.
+  Linha 286: "Output Coordinates" removido.
+  Linha 287: "Signal Custom ID" removido.
+  Linha 287: "Remote Point Custom ID" removido.
+  Linha 287: "Input Data Type" removido.
+  Linha 287: "Input Coordinates" removido.
+  Linha 287: "Output Data Type" removido.
+  Linha 287: "Output Coordinates" removido.
+  Linha 288: "Signal Custom ID" removido.
+  Linha 288: "Remote Point Custom ID" removido.
+  Linha 288: "Input Data Type" removido.
+  Linha 288: "Input Coordinates" removido.
+  Linha 288: "Output Data Type" removido.
+  Linha 288: "Output Coordinates" removido.
+  Linha 289: "Signal Custom ID" removido.
+  Linha 289: "Remote Point Custom ID" removido.
+  Linha 289: "Input Data Type" removido.
+  Linha 289: "Input Coordinates" removido.
+  Linha 289: "Output Data Type" removido.
+  Linha 289: "Output Coordinates" removido.
+  Linha 290: "Signal Custom ID" removido.
+  Linha 290: "Remote Point Custom ID" removido.
+  Linha 290: "Input Data Type" removido.
+  Linha 290: "Input Coordinates" removido.
+  Linha 290: "Output Data Type" removido.
+  Linha 290: "Output Coordinates" removido.
+  Linha 291: "Signal Custom ID" removido.
+  Linha 291: "Remote Point Custom ID" removido.
+  Linha 291: "Input Data Type" removido.
+  Linha 291: "Input Coordinates" removido.
+  Linha 291: "Output Data Type" removido.
+  Linha 291: "Output Coordinates" removido.
+  Linha 292: "Signal Custom ID" removido.
+  Linha 292: "Remote Point Custom ID" removido.
+  Linha 292: "Input Data Type" removido.
+  Linha 292: "Input Coordinates" removido.
+  Linha 292: "Output Data Type" removido.
+  Linha 292: "Output Coordinates" removido.
+  Linha 293: "Signal Custom ID" removido.
+  Linha 293: "Remote Point Custom ID" removido.
+  Linha 293: "Input Data Type" removido.
+  Linha 293: "Input Coordinates" removido.
+  Linha 293: "Output Data Type" removido.
+  Linha 293: "Output Coordinates" removido.
+  Linha 294: "Signal Custom ID" removido.
+  Linha 294: "Remote Point Custom ID" removido.
+  Linha 294: "Input Data Type" removido.
+  Linha 294: "Input Coordinates" removido.
+  Linha 294: "Output Data Type" removido.
+  Linha 294: "Output Coordinates" removido.
+  Linha 295: "Signal Custom ID" removido.
+  Linha 295: "Remote Point Custom ID" removido.
+  Linha 295: "Input Data Type" removido.
+  Linha 295: "Input Coordinates" removido.
+  Linha 295: "Output Data Type" removido.
+  Linha 295: "Output Coordinates" removido.
+  Linha 296: "Signal Custom ID" removido.
+  Linha 296: "Remote Point Custom ID" removido.
+  Linha 296: "Input Data Type" removido.
+  Linha 296: "Input Coordinates" removido.
+  Linha 296: "Output Data Type" removido.
+  Linha 296: "Output Coordinates" removido.
+  Linha 297: "Signal Custom ID" removido.
+  Linha 297: "Remote Point Custom ID" removido.
+  Linha 297: "Input Data Type" removido.
+  Linha 297: "Input Coordinates" removido.
+  Linha 297: "Output Data Type" removido.
+  Linha 297: "Output Coordinates" removido.
+  Linha 298: "Signal Custom ID" removido.
+  Linha 298: "Remote Point Custom ID" removido.
+  Linha 298: "Input Data Type" removido.
+  Linha 298: "Input Coordinates" removido.
+  Linha 298: "Output Data Type" removido.
+  Linha 298: "Output Coordinates" removido.
+  Linha 299: "Signal Custom ID" removido.
+  Linha 299: "Remote Point Custom ID" removido.
+  Linha 299: "Input Data Type" removido.
+  Linha 299: "Input Coordinates" removido.
+  Linha 299: "Output Data Type" removido.
+  Linha 299: "Output Coordinates" removido.
+  Linha 300: "Signal Custom ID" removido.
+  Linha 300: "Remote Point Custom ID" removido.
+  Linha 300: "Input Data Type" removido.
+  Linha 300: "Input Coordinates" removido.
+  Linha 300: "Output Data Type" removido.
+  Linha 300: "Output Coordinates" removido.
+  Linha 301: "Signal Custom ID" removido.
+  Linha 301: "Remote Point Custom ID" removido.
+  Linha 301: "Input Data Type" removido.
+  Linha 301: "Input Coordinates" removido.
+  Linha 301: "Output Data Type" removido.
+  Linha 301: "Output Coordinates" removido.
+  Linha 302: "Signal Custom ID" removido.
+  Linha 302: "Remote Point Custom ID" removido.
+  Linha 302: "Input Data Type" removido.
+  Linha 302: "Input Coordinates" removido.
+  Linha 302: "Output Data Type" removido.
+  Linha 302: "Output Coordinates" removido.
+  Linha 303: "Signal Custom ID" removido.
+  Linha 303: "Remote Point Custom ID" removido.
+  Linha 303: "Input Data Type" removido.
+  Linha 303: "Input Coordinates" removido.
+  Linha 303: "Output Data Type" removido.
+  Linha 303: "Output Coordinates" removido.
+  Linha 304: "Signal Custom ID" removido.
+  Linha 304: "Remote Point Custom ID" removido.
+  Linha 304: "Input Data Type" removido.
+  Linha 304: "Input Coordinates" removido.
+  Linha 304: "Output Data Type" removido.
+  Linha 304: "Output Coordinates" removido.
+  Linha 305: "Signal Custom ID" removido.
+  Linha 305: "Remote Point Custom ID" removido.
+  Linha 305: "Input Data Type" removido.
+  Linha 305: "Input Coordinates" removido.
+  Linha 305: "Output Data Type" removido.
+  Linha 305: "Output Coordinates" removido.
+  Linha 306: "Signal Custom ID" removido.
+  Linha 306: "Remote Point Custom ID" removido.
+  Linha 306: "Input Data Type" removido.
+  Linha 306: "Input Coordinates" removido.
+  Linha 306: "Output Data Type" removido.
+  Linha 306: "Output Coordinates" removido.
+  Linha 307: "Signal Custom ID" removido.
+  Linha 307: "Remote Point Custom ID" removido.
+  Linha 307: "Input Data Type" removido.
+  Linha 307: "Input Coordinates" removido.
+  Linha 307: "Output Data Type" removido.
+  Linha 307: "Output Coordinates" removido.
+  Linha 308: "Signal Custom ID" removido.
+  Linha 308: "Remote Point Custom ID" removido.
+  Linha 308: "Input Data Type" removido.
+  Linha 308: "Input Coordinates" removido.
+  Linha 308: "Output Data Type" removido.
+  Linha 308: "Output Coordinates" removido.
+  Linha 309: "Signal Custom ID" removido.
+  Linha 309: "Remote Point Custom ID" removido.
+  Linha 309: "Input Data Type" removido.
+  Linha 309: "Input Coordinates" removido.
+  Linha 309: "Output Data Type" removido.
+  Linha 309: "Output Coordinates" removido.
+  Linha 310: "Signal Custom ID" removido.
+  Linha 310: "Remote Point Custom ID" removido.
+  Linha 310: "Input Data Type" removido.
+  Linha 310: "Input Coordinates" removido.
+  Linha 310: "Output Data Type" removido.
+  Linha 310: "Output Coordinates" removido.
+  Linha 311: "Signal Custom ID" removido.
+  Linha 311: "Remote Point Custom ID" removido.
+  Linha 311: "Input Data Type" removido.
+  Linha 311: "Input Coordinates" removido.
+  Linha 311: "Output Data Type" removido.
+  Linha 311: "Output Coordinates" removido.
+  Linha 312: "Signal Custom ID" removido.
+  Linha 312: "Remote Point Custom ID" removido.
+  Linha 312: "Input Data Type" removido.
+  Linha 312: "Input Coordinates" removido.
+  Linha 312: "Output Data Type" removido.
+  Linha 312: "Output Coordinates" removido.
+  Linha 313: "Signal Custom ID" removido.
+  Linha 313: "Remote Point Custom ID" removido.
+  Linha 313: "Input Data Type" removido.
+  Linha 313: "Input Coordinates" removido.
+  Linha 313: "Output Data Type" removido.
+  Linha 313: "Output Coordinates" removido.
+  Linha 314: "Signal Custom ID" removido.
+  Linha 314: "Remote Point Custom ID" removido.
+  Linha 314: "Input Data Type" removido.
+  Linha 314: "Input Coordinates" removido.
+  Linha 314: "Output Data Type" removido.
+  Linha 314: "Output Coordinates" removido.
+  Linha 315: "Signal Custom ID" removido.
+  Linha 315: "Remote Point Custom ID" removido.
+  Linha 315: "Input Data Type" removido.
+  Linha 315: "Input Coordinates" removido.
+  Linha 315: "Output Data Type" removido.
+  Linha 315: "Output Coordinates" removido.
+  Linha 316: "Signal Custom ID" removido.
+  Linha 316: "Remote Point Custom ID" removido.
+  Linha 316: "Input Data Type" removido.
+  Linha 316: "Input Coordinates" removido.
+  Linha 316: "Output Data Type" removido.
+  Linha 316: "Output Coordinates" removido.
+  Linha 317: "Signal Custom ID" removido.
+  Linha 317: "Remote Point Custom ID" removido.
+  Linha 317: "Input Data Type" removido.
+  Linha 317: "Input Coordinates" removido.
+  Linha 317: "Output Data Type" removido.
+  Linha 317: "Output Coordinates" removido.
+  Linha 318: "Signal Custom ID" removido.
+  Linha 318: "Remote Point Custom ID" removido.
+  Linha 318: "Input Data Type" removido.
+  Linha 318: "Input Coordinates" removido.
+  Linha 318: "Output Data Type" removido.
+  Linha 318: "Output Coordinates" removido.
+  Linha 319: "Signal Custom ID" removido.
+  Linha 319: "Remote Point Custom ID" removido.
+  Linha 319: "Input Data Type" removido.
+  Linha 319: "Input Coordinates" removido.
+  Linha 319: "Output Data Type" removido.
+  Linha 319: "Output Coordinates" removido.
+  Linha 320: "Signal Custom ID" removido.
+  Linha 320: "Remote Point Custom ID" removido.
+  Linha 320: "Input Data Type" removido.
+  Linha 320: "Input Coordinates" removido.
+  Linha 320: "Output Data Type" removido.
+  Linha 320: "Output Coordinates" removido.
+  Linha 321: "Signal Custom ID" removido.
+  Linha 321: "Remote Point Custom ID" removido.
+  Linha 321: "Input Data Type" removido.
+  Linha 321: "Input Coordinates" removido.
+  Linha 321: "Output Data Type" removido.
+  Linha 321: "Output Coordinates" removido.
+  Linha 322: "Signal Custom ID" removido.
+  Linha 322: "Remote Point Custom ID" removido.
+  Linha 322: "Input Data Type" removido.
+  Linha 322: "Input Coordinates" removido.
+  Linha 322: "Output Data Type" removido.
+  Linha 322: "Output Coordinates" removido.
+  Linha 323: "Signal Custom ID" removido.
+  Linha 323: "Remote Point Custom ID" removido.
+  Linha 323: "Input Data Type" removido.
+  Linha 323: "Input Coordinates" removido.
+  Linha 323: "Output Data Type" removido.
+  Linha 323: "Output Coordinates" removido.
+  Linha 324: "Signal Custom ID" removido.
+  Linha 324: "Remote Point Custom ID" removido.
+  Linha 324: "Input Data Type" removido.
+  Linha 324: "Input Coordinates" removido.
+  Linha 324: "Output Data Type" removido.
+  Linha 324: "Output Coordinates" removido.
+  Linha 325: "Signal Custom ID" removido.
+  Linha 325: "Remote Point Custom ID" removido.
+  Linha 325: "Input Data Type" removido.
+  Linha 325: "Input Coordinates" removido.
+  Linha 325: "Output Data Type" removido.
+  Linha 325: "Output Coordinates" removido.
+  Linha 326: "Signal Custom ID" removido.
+  Linha 326: "Remote Point Custom ID" removido.
+  Linha 326: "Input Data Type" removido.
+  Linha 326: "Input Coordinates" removido.
+  Linha 326: "Output Data Type" removido.
+  Linha 326: "Output Coordinates" removido.
+  Linha 327: "Signal Custom ID" removido.
+  Linha 327: "Remote Point Custom ID" removido.
+  Linha 327: "Input Data Type" removido.
+  Linha 327: "Input Coordinates" removido.
+  Linha 327: "Output Data Type" removido.
+  Linha 327: "Output Coordinates" removido.
+  Linha 328: "Signal Custom ID" removido.
+  Linha 328: "Remote Point Custom ID" removido.
+  Linha 328: "Input Data Type" removido.
+  Linha 328: "Input Coordinates" removido.
+  Linha 328: "Output Data Type" removido.
+  Linha 328: "Output Coordinates" removido.
+  Linha 329: "Signal Custom ID" removido.
+  Linha 329: "Remote Point Custom ID" removido.
+  Linha 329: "Input Data Type" removido.
+  Linha 329: "Input Coordinates" removido.
+  Linha 329: "Output Data Type" removido.
+  Linha 329: "Output Coordinates" removido.
+  Linha 330: "Signal Custom ID" removido.
+  Linha 330: "Remote Point Custom ID" removido.
+  Linha 330: "Input Data Type" removido.
+  Linha 330: "Input Coordinates" removido.
+  Linha 330: "Output Data Type" removido.
+  Linha 330: "Output Coordinates" removido.
+  Linha 331: "Signal Custom ID" removido.
+  Linha 331: "Remote Point Custom ID" removido.
+  Linha 331: "Input Data Type" removido.
+  Linha 331: "Input Coordinates" removido.
+  Linha 331: "Output Data Type" removido.
+  Linha 331: "Output Coordinates" removido.
+  Linha 332: "Signal Custom ID" removido.
+  Linha 332: "Remote Point Custom ID" removido.
+  Linha 332: "Input Data Type" removido.
+  Linha 332: "Input Coordinates" removido.
+  Linha 332: "Output Data Type" removido.
+  Linha 332: "Output Coordinates" removido.
+  Linha 333: "Signal Custom ID" removido.
+  Linha 333: "Remote Point Custom ID" removido.
+  Linha 333: "Input Data Type" removido.
+  Linha 333: "Input Coordinates" removido.
+  Linha 333: "Output Data Type" removido.
+  Linha 333: "Output Coordinates" removido.
+  Linha 334: "Signal Custom ID" removido.
+  Linha 334: "Remote Point Custom ID" removido.
+  Linha 334: "Input Data Type" removido.
+  Linha 334: "Input Coordinates" removido.
+  Linha 334: "Output Data Type" removido.
+  Linha 334: "Output Coordinates" removido.
+  Linha 335: "Signal Custom ID" removido.
+  Linha 335: "Remote Point Custom ID" removido.
+  Linha 335: "Input Data Type" removido.
+  Linha 335: "Input Coordinates" removido.
+  Linha 335: "Output Data Type" removido.
+  Linha 335: "Output Coordinates" removido.
+  Linha 336: "Signal Custom ID" removido.
+  Linha 336: "Remote Point Custom ID" removido.
+  Linha 336: "Input Data Type" removido.
+  Linha 336: "Input Coordinates" removido.
+  Linha 336: "Output Data Type" removido.
+  Linha 336: "Output Coordinates" removido.
+  Linha 337: "Signal Custom ID" removido.
+  Linha 337: "Remote Point Custom ID" removido.
+  Linha 337: "Input Data Type" removido.
+  Linha 337: "Input Coordinates" removido.
+  Linha 337: "Output Data Type" removido.
+  Linha 337: "Output Coordinates" removido.
+  Linha 338: "Signal Custom ID" removido.
+  Linha 338: "Remote Point Custom ID" removido.
+  Linha 338: "Input Data Type" removido.
+  Linha 338: "Input Coordinates" removido.
+  Linha 338: "Output Data Type" removido.
+  Linha 338: "Output Coordinates" removido.
+  Linha 339: "Signal Custom ID" removido.
+  Linha 339: "Remote Point Custom ID" removido.
+  Linha 339: "Input Data Type" removido.
+  Linha 339: "Input Coordinates" removido.
+  Linha 339: "Output Data Type" removido.
+  Linha 339: "Output Coordinates" removido.
+  Linha 340: "Signal Custom ID" removido.
+  Linha 340: "Remote Point Custom ID" removido.
+  Linha 340: "Input Data Type" removido.
+  Linha 340: "Input Coordinates" removido.
+  Linha 340: "Output Data Type" removido.
+  Linha 340: "Output Coordinates" removido.
+  Linha 341: "Signal Custom ID" removido.
+  Linha 341: "Remote Point Custom ID" removido.
+  Linha 341: "Input Data Type" removido.
+  Linha 341: "Input Coordinates" removido.
+  Linha 341: "Output Data Type" removido.
+  Linha 341: "Output Coordinates" removido.
+  Linha 342: "Signal Custom ID" removido.
+  Linha 342: "Remote Point Custom ID" removido.
+  Linha 342: "Input Data Type" removido.
+  Linha 342: "Input Coordinates" removido.
+  Linha 342: "Output Data Type" removido.
+  Linha 342: "Output Coordinates" removido.
+  Linha 343: "Signal Custom ID" removido.
+  Linha 343: "Remote Point Custom ID" removido.
+  Linha 343: "Input Data Type" removido.
+  Linha 343: "Input Coordinates" removido.
+  Linha 343: "Output Data Type" removido.
+  Linha 343: "Output Coordinates" removido.
+  Linha 344: "Signal Custom ID" removido.
+  Linha 344: "Remote Point Custom ID" removido.
+  Linha 344: "Input Data Type" removido.
+  Linha 344: "Input Coordinates" removido.
+  Linha 344: "Output Data Type" removido.
+  Linha 344: "Output Coordinates" removido.
+  Linha 345: "Signal Custom ID" removido.
+  Linha 345: "Remote Point Custom ID" removido.
+  Linha 345: "Input Data Type" removido.
+  Linha 345: "Input Coordinates" removido.
+  Linha 345: "Output Data Type" removido.
+  Linha 345: "Output Coordinates" removido.
+  Linha 346: "Signal Custom ID" removido.
+  Linha 346: "Remote Point Custom ID" removido.
+  Linha 346: "Input Data Type" removido.
+  Linha 346: "Input Coordinates" removido.
+  Linha 346: "Output Data Type" removido.
+  Linha 346: "Output Coordinates" removido.
+  Linha 347: "Signal Custom ID" removido.
+  Linha 347: "Remote Point Custom ID" removido.
+  Linha 347: "Input Data Type" removido.
+  Linha 347: "Input Coordinates" removido.
+  Linha 347: "Output Data Type" removido.
+  Linha 347: "Output Coordinates" removido.
+  Linha 348: "Signal Custom ID" removido.
+  Linha 348: "Remote Point Custom ID" removido.
+  Linha 348: "Input Data Type" removido.
+  Linha 348: "Input Coordinates" removido.
+  Linha 348: "Output Data Type" removido.
+  Linha 348: "Output Coordinates" removido.
+  Linha 349: "Signal Custom ID" removido.
+  Linha 349: "Remote Point Custom ID" removido.
+  Linha 349: "Input Data Type" removido.
+  Linha 349: "Input Coordinates" removido.
+  Linha 349: "Output Data Type" removido.
+  Linha 349: "Output Coordinates" removido.
+  Linha 350: "Signal Custom ID" removido.
+  Linha 350: "Remote Point Custom ID" removido.
+  Linha 350: "Input Data Type" removido.
+  Linha 350: "Input Coordinates" removido.
+  Linha 350: "Output Data Type" removido.
+  Linha 350: "Output Coordinates" removido.
+  Linha 351: "Signal Custom ID" removido.
+  Linha 351: "Remote Point Custom ID" removido.
+  Linha 351: "Input Data Type" removido.
+  Linha 351: "Input Coordinates" removido.
+  Linha 351: "Output Data Type" removido.
+  Linha 351: "Output Coordinates" removido.
+  Linha 352: "Signal Custom ID" removido.
+  Linha 352: "Remote Point Custom ID" removido.
+  Linha 352: "Input Data Type" removido.
+  Linha 352: "Input Coordinates" removido.
+  Linha 352: "Output Data Type" removido.
+  Linha 352: "Output Coordinates" removido.
+  Linha 353: "Signal Custom ID" removido.
+  Linha 353: "Remote Point Custom ID" removido.
+  Linha 353: "Input Data Type" removido.
+  Linha 353: "Input Coordinates" removido.
+  Linha 353: "Output Data Type" removido.
+  Linha 353: "Output Coordinates" removido.
+  Linha 354: "Signal Custom ID" removido.
+  Linha 354: "Remote Point Custom ID" removido.
+  Linha 354: "Input Data Type" removido.
+  Linha 354: "Input Coordinates" removido.
+  Linha 354: "Output Data Type" removido.
+  Linha 354: "Output Coordinates" removido.
+  Linha 355: "Signal Custom ID" removido.
+  Linha 355: "Remote Point Custom ID" removido.
+  Linha 355: "Input Data Type" removido.
+  Linha 355: "Input Coordinates" removido.
+  Linha 355: "Output Data Type" removido.
+  Linha 355: "Output Coordinates" removido.
+  Linha 356: "Signal Custom ID" removido.
+  Linha 356: "Remote Point Custom ID" removido.
+  Linha 356: "Input Data Type" removido.
+  Linha 356: "Input Coordinates" removido.
+  Linha 356: "Output Data Type" removido.
+  Linha 356: "Output Coordinates" removido.
+  Linha 357: "Signal Custom ID" removido.
+  Linha 357: "Remote Point Custom ID" removido.
+  Linha 357: "Input Data Type" removido.
+  Linha 357: "Input Coordinates" removido.
+  Linha 357: "Output Data Type" removido.
+  Linha 357: "Output Coordinates" removido.
+  Linha 358: "Signal Custom ID" removido.
+  Linha 358: "Remote Point Custom ID" removido.
+  Linha 358: "Input Data Type" removido.
+  Linha 358: "Input Coordinates" removido.
+  Linha 358: "Output Data Type" removido.
+  Linha 358: "Output Coordinates" removido.
+  Linha 359: "Signal Custom ID" removido.
+  Linha 359: "Remote Point Custom ID" removido.
+  Linha 359: "Input Data Type" removido.
+  Linha 359: "Input Coordinates" removido.
+  Linha 359: "Output Data Type" removido.
+  Linha 359: "Output Coordinates" removido.
+  Linha 360: "Signal Custom ID" removido.
+  Linha 360: "Remote Point Custom ID" removido.
+  Linha 360: "Input Data Type" removido.
+  Linha 360: "Input Coordinates" removido.
+  Linha 360: "Output Data Type" removido.
+  Linha 360: "Output Coordinates" removido.
+  Linha 361: "Signal Custom ID" removido.
+  Linha 361: "Remote Point Custom ID" removido.
+  Linha 361: "Input Data Type" removido.
+  Linha 361: "Input Coordinates" removido.
+  Linha 361: "Output Data Type" removido.
+  Linha 361: "Output Coordinates" removido.
+  Linha 362: "Signal Custom ID" removido.
+  Linha 362: "Remote Point Custom ID" removido.
+  Linha 362: "Input Data Type" removido.
+  Linha 362: "Input Coordinates" removido.
+  Linha 362: "Output Data Type" removido.
+  Linha 362: "Output Coordinates" removido.
+  Linha 363: "Signal Custom ID" removido.
+  Linha 363: "Remote Point Custom ID" removido.
+  Linha 363: "Input Data Type" removido.
+  Linha 363: "Input Coordinates" removido.
+  Linha 363: "Output Data Type" removido.
+  Linha 363: "Output Coordinates" removido.
+  Linha 364: "Signal Custom ID" removido.
+  Linha 364: "Remote Point Custom ID" removido.
+  Linha 364: "Input Data Type" removido.
+  Linha 364: "Input Coordinates" removido.
+  Linha 364: "Output Data Type" removido.
+  Linha 364: "Output Coordinates" removido.
+  Linha 365: "Signal Custom ID" removido.
+  Linha 365: "Remote Point Custom ID" removido.
+  Linha 365: "Input Data Type" removido.
+  Linha 365: "Input Coordinates" removido.
+  Linha 365: "Output Data Type" removido.
+  Linha 365: "Output Coordinates" removido.
+  Linha 366: "Signal Custom ID" removido.
+  Linha 366: "Remote Point Custom ID" removido.
+  Linha 366: "Input Data Type" removido.
+  Linha 366: "Input Coordinates" removido.
+  Linha 366: "Output Data Type" removido.
+  Linha 366: "Output Coordinates" removido.
+  Linha 367: "Signal Custom ID" removido.
+  Linha 367: "Remote Point Custom ID" removido.
+  Linha 367: "Input Data Type" removido.
+  Linha 367: "Input Coordinates" removido.
+  Linha 367: "Output Data Type" removido.
+  Linha 367: "Output Coordinates" removido.
+  Linha 368: "Signal Custom ID" removido.
+  Linha 368: "Remote Point Custom ID" removido.
+  Linha 368: "Input Data Type" removido.
+  Linha 368: "Input Coordinates" removido.
+  Linha 368: "Output Data Type" removido.
+  Linha 368: "Output Coordinates" removido.
+  Linha 369: "Signal Custom ID" removido.
+  Linha 369: "Remote Point Custom ID" removido.
+  Linha 369: "Input Data Type" removido.
+  Linha 369: "Input Coordinates" removido.
+  Linha 369: "Output Data Type" removido.
+  Linha 369: "Output Coordinates" removido.
+  Linha 370: "Signal Custom ID" removido.
+  Linha 370: "Remote Point Custom ID" removido.
+  Linha 370: "Input Data Type" removido.
+  Linha 370: "Input Coordinates" removido.
+  Linha 370: "Output Data Type" removido.
+  Linha 370: "Output Coordinates" removido.
+  Linha 371: "Signal Custom ID" removido.
+  Linha 371: "Remote Point Custom ID" removido.
+  Linha 371: "Input Data Type" removido.
+  Linha 371: "Input Coordinates" removido.
+  Linha 371: "Output Data Type" removido.
+  Linha 371: "Output Coordinates" removido.
+  Linha 372: "Signal Custom ID" removido.
+  Linha 372: "Remote Point Custom ID" removido.
+  Linha 372: "Input Data Type" removido.
+  Linha 372: "Input Coordinates" removido.
+  Linha 372: "Output Data Type" removido.
+  Linha 372: "Output Coordinates" removido.
+  Linha 373: "Signal Custom ID" removido.
+  Linha 373: "Remote Point Custom ID" removido.
+  Linha 373: "Input Data Type" removido.
+  Linha 373: "Input Coordinates" removido.
+  Linha 373: "Output Data Type" removido.
+  Linha 373: "Output Coordinates" removido.
+  Linha 374: "Signal Custom ID" removido.
+  Linha 374: "Remote Point Custom ID" removido.
+  Linha 374: "Input Data Type" removido.
+  Linha 374: "Input Coordinates" removido.
+  Linha 374: "Output Data Type" removido.
+  Linha 374: "Output Coordinates" removido.
+  Linha 375: "Signal Custom ID" removido.
+  Linha 375: "Remote Point Custom ID" removido.
+  Linha 375: "Input Data Type" removido.
+  Linha 375: "Input Coordinates" removido.
+  Linha 375: "Output Data Type" removido.
+  Linha 375: "Output Coordinates" removido.
+  Linha 376: "Signal Custom ID" removido.
+  Linha 376: "Remote Point Custom ID" removido.
+  Linha 376: "Input Data Type" removido.
+  Linha 376: "Input Coordinates" removido.
+  Linha 376: "Output Data Type" removido.
+  Linha 376: "Output Coordinates" removido.
+  Linha 377: "Signal Custom ID" removido.
+  Linha 377: "Remote Point Custom ID" removido.
+  Linha 377: "Input Data Type" removido.
+  Linha 377: "Input Coordinates" removido.
+  Linha 377: "Output Data Type" removido.
+  Linha 377: "Output Coordinates" removido.
+  Linha 378: "Signal Custom ID" removido.
+  Linha 378: "Remote Point Custom ID" removido.
+  Linha 378: "Input Data Type" removido.
+  Linha 378: "Input Coordinates" removido.
+  Linha 378: "Output Data Type" removido.
+  Linha 378: "Output Coordinates" removido.
+  Linha 379: "Signal Custom ID" removido.
+  Linha 379: "Remote Point Custom ID" removido.
+  Linha 379: "Input Data Type" removido.
+  Linha 379: "Input Coordinates" removido.
+  Linha 379: "Output Data Type" removido.
+  Linha 379: "Output Coordinates" removido.
+  Linha 380: "Signal Custom ID" removido.
+  Linha 380: "Remote Point Custom ID" removido.
+  Linha 380: "Input Data Type" removido.
+  Linha 380: "Input Coordinates" removido.
+  Linha 380: "Output Data Type" removido.
+  Linha 380: "Output Coordinates" removido.
+  Linha 381: "Signal Custom ID" removido.
+  Linha 381: "Remote Point Custom ID" removido.
+  Linha 381: "Input Data Type" removido.
+  Linha 381: "Input Coordinates" removido.
+  Linha 381: "Output Data Type" removido.
+  Linha 381: "Output Coordinates" removido.
+  Linha 382: "Signal Custom ID" removido.
+  Linha 382: "Remote Point Custom ID" removido.
+  Linha 382: "Input Data Type" removido.
+  Linha 382: "Input Coordinates" removido.
+  Linha 382: "Output Data Type" removido.
+  Linha 382: "Output Coordinates" removido.
+  Linha 383: "Signal Custom ID" removido.
+  Linha 383: "Remote Point Custom ID" removido.
+  Linha 383: "Input Data Type" removido.
+  Linha 383: "Input Coordinates" removido.
+  Linha 383: "Output Data Type" removido.
+  Linha 383: "Output Coordinates" removido.
+  Linha 384: "Signal Custom ID" removido.
+  Linha 384: "Remote Point Custom ID" removido.
+  Linha 384: "Input Data Type" removido.
+  Linha 384: "Input Coordinates" removido.
+  Linha 384: "Output Data Type" removido.
+  Linha 384: "Output Coordinates" removido.
+  Linha 385: "Signal Custom ID" removido.
+  Linha 385: "Remote Point Custom ID" removido.
+  Linha 385: "Input Data Type" removido.
+  Linha 385: "Input Coordinates" removido.
+  Linha 385: "Output Data Type" removido.
+  Linha 385: "Output Coordinates" removido.
+  Linha 386: "Signal Custom ID" removido.
+  Linha 386: "Remote Point Custom ID" removido.
+  Linha 386: "Input Data Type" removido.
+  Linha 386: "Input Coordinates" removido.
+  Linha 386: "Output Data Type" removido.
+  Linha 386: "Output Coordinates" removido.
+  Linha 387: "Signal Custom ID" removido.
+  Linha 387: "Remote Point Custom ID" removido.
+  Linha 387: "Input Data Type" removido.
+  Linha 387: "Input Coordinates" removido.
+  Linha 387: "Output Data Type" removido.
+  Linha 387: "Output Coordinates" removido.
+  Linha 388: "Signal Custom ID" removido.
+  Linha 388: "Remote Point Custom ID" removido.
+  Linha 388: "Input Data Type" removido.
+  Linha 388: "Input Coordinates" removido.
+  Linha 388: "Output Data Type" removido.
+  Linha 388: "Output Coordinates" removido.
+  Linha 389: "Signal Custom ID" removido.
+  Linha 389: "Remote Point Custom ID" removido.
+  Linha 389: "Input Data Type" removido.
+  Linha 389: "Input Coordinates" removido.
+  Linha 389: "Output Data Type" removido.
+  Linha 389: "Output Coordinates" removido.
+  Linha 390: "Signal Custom ID" removido.
+  Linha 390: "Remote Point Custom ID" removido.
+  Linha 390: "Input Data Type" removido.
+  Linha 390: "Input Coordinates" removido.
+  Linha 390: "Output Data Type" removido.
+  Linha 390: "Output Coordinates" removido.
+  Linha 391: "Signal Custom ID" removido.
+  Linha 391: "Remote Point Custom ID" removido.
+  Linha 391: "Input Data Type" removido.
+  Linha 391: "Input Coordinates" removido.
+  Linha 391: "Output Data Type" removido.
+  Linha 391: "Output Coordinates" removido.
+  Linha 392: "Signal Custom ID" removido.
+  Linha 392: "Remote Point Custom ID" removido.
+  Linha 392: "Input Data Type" removido.
+  Linha 392: "Input Coordinates" removido.
+  Linha 392: "Output Data Type" removido.
+  Linha 392: "Output Coordinates" removido.
+  Linha 393: "Signal Custom ID" removido.
+  Linha 393: "Remote Point Custom ID" removido.
+  Linha 393: "Input Data Type" removido.
+  Linha 393: "Input Coordinates" removido.
+  Linha 393: "Output Data Type" removido.
+  Linha 393: "Output Coordinates" removido.
+  Linha 394: "Signal Custom ID" removido.
+  Linha 394: "Remote Point Custom ID" removido.
+  Linha 394: "Input Data Type" removido.
+  Linha 394: "Input Coordinates" removido.
+  Linha 394: "Output Data Type" removido.
+  Linha 394: "Output Coordinates" removido.
+  Linha 395: "Signal Custom ID" removido.
+  Linha 395: "Remote Point Custom ID" removido.
+  Linha 395: "Input Data Type" removido.
+  Linha 395: "Input Coordinates" removido.
+  Linha 395: "Output Data Type" removido.
+  Linha 395: "Output Coordinates" removido.
+  Linha 396: "Signal Custom ID" removido.
+  Linha 396: "Remote Point Custom ID" removido.
+  Linha 396: "Input Data Type" removido.
+  Linha 396: "Input Coordinates" removido.
+  Linha 396: "Output Data Type" removido.
+  Linha 396: "Output Coordinates" removido.
+  Linha 397: "Signal Custom ID" removido.
+  Linha 397: "Remote Point Custom ID" removido.
+  Linha 397: "Input Data Type" removido.
+  Linha 397: "Input Coordinates" removido.
+  Linha 397: "Output Data Type" removido.
+  Linha 397: "Output Coordinates" removido.
+  Linha 398: "Signal Custom ID" removido.
+  Linha 398: "Remote Point Custom ID" removido.
+  Linha 398: "Input Data Type" removido.
+  Linha 398: "Input Coordinates" removido.
+  Linha 398: "Output Data Type" removido.
+  Linha 398: "Output Coordinates" removido.
+  Linha 399: "Signal Custom ID" removido.
+  Linha 399: "Remote Point Custom ID" removido.
+  Linha 399: "Input Data Type" removido.
+  Linha 399: "Input Coordinates" removido.
+  Linha 399: "Output Data Type" removido.
+  Linha 399: "Output Coordinates" removido.
+  Linha 400: "Signal Custom ID" removido.
+  Linha 400: "Remote Point Custom ID" removido.
+  Linha 400: "Input Data Type" removido.
+  Linha 400: "Input Coordinates" removido.
+  Linha 400: "Output Data Type" removido.
+  Linha 400: "Output Coordinates" removido.
+  Linha 401: "Signal Custom ID" removido.
+  Linha 401: "Remote Point Custom ID" removido.
+  Linha 401: "Input Data Type" removido.
+  Linha 401: "Input Coordinates" removido.
+  Linha 401: "Output Data Type" removido.
+  Linha 401: "Output Coordinates" removido.
+  Linha 402: "Signal Custom ID" removido.
+  Linha 402: "Remote Point Custom ID" removido.
+  Linha 402: "Input Data Type" removido.
+  Linha 402: "Input Coordinates" removido.
+  Linha 402: "Output Data Type" removido.
+  Linha 402: "Output Coordinates" removido.
+  Linha 403: "Signal Custom ID" removido.
+  Linha 403: "Remote Point Custom ID" removido.
+  Linha 403: "Input Data Type" removido.
+  Linha 403: "Input Coordinates" removido.
+  Linha 403: "Output Data Type" removido.
+  Linha 403: "Output Coordinates" removido.
+  Linha 404: "Signal Custom ID" removido.
+  Linha 404: "Remote Point Custom ID" removido.
+  Linha 404: "Input Data Type" removido.
+  Linha 404: "Input Coordinates" removido.
+  Linha 404: "Output Data Type" removido.
+  Linha 404: "Output Coordinates" removido.
+  Linha 405: "Signal Custom ID" removido.
+  Linha 405: "Remote Point Custom ID" removido.
+  Linha 405: "Input Data Type" removido.
+  Linha 405: "Input Coordinates" removido.
+  Linha 405: "Output Data Type" removido.
+  Linha 405: "Output Coordinates" removido.
+  Linha 406: "Signal Custom ID" removido.
+  Linha 406: "Remote Point Custom ID" removido.
+  Linha 406: "Input Data Type" removido.
+  Linha 406: "Input Coordinates" removido.
+  Linha 406: "Output Data Type" removido.
+  Linha 406: "Output Coordinates" removido.
+  Linha 407: "Signal Custom ID" removido.
+  Linha 407: "Remote Point Custom ID" removido.
+  Linha 407: "Input Data Type" removido.
+  Linha 407: "Input Coordinates" removido.
+  Linha 407: "Output Data Type" removido.
+  Linha 407: "Output Coordinates" removido.
+  Linha 408: "Signal Custom ID" removido.
+  Linha 408: "Remote Point Custom ID" removido.
+  Linha 408: "Input Data Type" removido.
+  Linha 408: "Input Coordinates" removido.
+  Linha 408: "Output Data Type" removido.
+  Linha 408: "Output Coordinates" removido.
+  Linha 409: "Signal Custom ID" removido.
+  Linha 409: "Remote Point Custom ID" removido.
+  Linha 409: "Input Data Type" removido.
+  Linha 409: "Input Coordinates" removido.
+  Linha 409: "Output Data Type" removido.
+  Linha 409: "Output Coordinates" removido.
+  Linha 410: "Signal Custom ID" removido.
+  Linha 410: "Remote Point Custom ID" removido.
+  Linha 410: "Input Data Type" removido.
+  Linha 410: "Input Coordinates" removido.
+  Linha 410: "Output Data Type" removido.
+  Linha 410: "Output Coordinates" removido.
+  Linha 411: "Signal Custom ID" removido.
+  Linha 411: "Remote Point Custom ID" removido.
+  Linha 411: "Input Data Type" removido.
+  Linha 411: "Input Coordinates" removido.
+  Linha 411: "Output Data Type" removido.
+  Linha 411: "Output Coordinates" removido.
+  Linha 412: "Signal Custom ID" removido.
+  Linha 412: "Remote Point Custom ID" removido.
+  Linha 412: "Input Data Type" removido.
+  Linha 412: "Input Coordinates" removido.
+  Linha 412: "Output Data Type" removido.
+  Linha 412: "Output Coordinates" removido.
+  Linha 413: "Signal Custom ID" removido.
+  Linha 413: "Remote Point Custom ID" removido.
+  Linha 413: "Input Data Type" removido.
+  Linha 413: "Input Coordinates" removido.
+  Linha 413: "Output Data Type" removido.
+  Linha 413: "Output Coordinates" removido.
+  Linha 414: "Signal Custom ID" removido.
+  Linha 414: "Remote Point Custom ID" removido.
+  Linha 414: "Input Data Type" removido.
+  Linha 414: "Input Coordinates" removido.
+  Linha 414: "Output Data Type" removido.
+  Linha 414: "Output Coordinates" removido.
+  Linha 415: "Signal Custom ID" removido.
+  Linha 415: "Remote Point Custom ID" removido.
+  Linha 415: "Input Data Type" removido.
+  Linha 415: "Input Coordinates" removido.
+  Linha 415: "Output Data Type" removido.
+  Linha 415: "Output Coordinates" removido.
+  Linha 416: "Signal Custom ID" removido.
+  Linha 416: "Remote Point Custom ID" removido.
+  Linha 416: "Input Data Type" removido.
+  Linha 416: "Input Coordinates" removido.
+  Linha 416: "Output Data Type" removido.
+  Linha 416: "Output Coordinates" removido.
+  Linha 417: "Signal Custom ID" removido.
+  Linha 417: "Remote Point Custom ID" removido.
+  Linha 417: "Input Data Type" removido.
+  Linha 417: "Input Coordinates" removido.
+  Linha 417: "Output Data Type" removido.
+  Linha 417: "Output Coordinates" removido.
+  Linha 418: "Signal Custom ID" removido.
+  Linha 418: "Remote Point Custom ID" removido.
+  Linha 418: "Input Data Type" removido.
+  Linha 418: "Input Coordinates" removido.
+  Linha 418: "Output Data Type" removido.
+  Linha 418: "Output Coordinates" removido.
+  Linha 419: "Signal Custom ID" removido.
+  Linha 419: "Remote Point Custom ID" removido.
+  Linha 419: "Input Data Type" removido.
+  Linha 419: "Input Coordinates" removido.
+  Linha 419: "Output Data Type" removido.
+  Linha 419: "Output Coordinates" removido.
+  Linha 420: "Signal Custom ID" removido.
+  Linha 420: "Remote Point Custom ID" removido.
+  Linha 420: "Input Data Type" removido.
+  Linha 420: "Input Coordinates" removido.
+  Linha 420: "Output Data Type" removido.
+  Linha 420: "Output Coordinates" removido.
+  Linha 421: "Signal Custom ID" removido.
+  Linha 421: "Remote Point Custom ID" removido.
+  Linha 421: "Input Data Type" removido.
+  Linha 421: "Input Coordinates" removido.
+  Linha 421: "Output Data Type" removido.
+  Linha 421: "Output Coordinates" removido.
+  Linha 422: "Signal Custom ID" removido.
+  Linha 422: "Remote Point Custom ID" removido.
+  Linha 422: "Input Data Type" removido.
+  Linha 422: "Input Coordinates" removido.
+  Linha 422: "Output Data Type" removido.
+  Linha 422: "Output Coordinates" removido.
+  Linha 423: "Signal Custom ID" removido.
+  Linha 423: "Remote Point Custom ID" removido.
+  Linha 423: "Input Data Type" removido.
+  Linha 423: "Input Coordinates" removido.
+  Linha 423: "Output Data Type" removido.
+  Linha 423: "Output Coordinates" removido.
+  Linha 424: "Signal Custom ID" removido.
+  Linha 424: "Remote Point Custom ID" removido.
+  Linha 424: "Input Data Type" removido.
+  Linha 424: "Input Coordinates" removido.
+  Linha 424: "Output Data Type" removido.
+  Linha 424: "Output Coordinates" removido.
+  Linha 425: "Signal Custom ID" removido.
+  Linha 425: "Remote Point Custom ID" removido.
+  Linha 425: "Input Data Type" removido.
+  Linha 425: "Input Coordinates" removido.
+  Linha 425: "Output Data Type" removido.
+  Linha 425: "Output Coordinates" removido.
+  Linha 426: "Signal Custom ID" removido.
+  Linha 426: "Remote Point Custom ID" removido.
+  Linha 426: "Input Data Type" removido.
+  Linha 426: "Input Coordinates" removido.
+  Linha 426: "Output Data Type" removido.
+  Linha 426: "Output Coordinates" removido.
+  Linha 427: "Signal Custom ID" removido.
+  Linha 427: "Remote Point Custom ID" removido.
+  Linha 427: "Input Data Type" removido.
+  Linha 427: "Input Coordinates" removido.
+  Linha 427: "Output Data Type" removido.
+  Linha 427: "Output Coordinates" removido.
+  Linha 428: "Signal Custom ID" removido.
+  Linha 428: "Remote Point Custom ID" removido.
+  Linha 428: "Input Data Type" removido.
+  Linha 428: "Input Coordinates" removido.
+  Linha 428: "Output Data Type" removido.
+  Linha 428: "Output Coordinates" removido.
+  Linha 429: "Signal Custom ID" removido.
+  Linha 429: "Remote Point Custom ID" removido.
+  Linha 429: "Input Data Type" removido.
+  Linha 429: "Input Coordinates" removido.
+  Linha 429: "Output Data Type" removido.
+  Linha 429: "Output Coordinates" removido.
+  Linha 430: "Signal Custom ID" removido.
+  Linha 430: "Remote Point Custom ID" removido.
+  Linha 430: "Input Data Type" removido.
+  Linha 430: "Input Coordinates" removido.
+  Linha 430: "Output Data Type" removido.
+  Linha 430: "Output Coordinates" removido.
+  Linha 431: "Signal Custom ID" removido.
+  Linha 431: "Remote Point Custom ID" removido.
+  Linha 431: "Input Data Type" removido.
+  Linha 431: "Input Coordinates" removido.
+  Linha 431: "Output Data Type" removido.
+  Linha 431: "Output Coordinates" removido.
+  Linha 432: "Signal Custom ID" removido.
+  Linha 432: "Remote Point Custom ID" removido.
+  Linha 432: "Input Data Type" removido.
+  Linha 432: "Input Coordinates" removido.
+  Linha 432: "Output Data Type" removido.
+  Linha 432: "Output Coordinates" removido.
+  Linha 433: "Signal Custom ID" removido.
+  Linha 433: "Remote Point Custom ID" removido.
+  Linha 433: "Input Data Type" removido.
+  Linha 433: "Input Coordinates" removido.
+  Linha 433: "Output Data Type" removido.
+  Linha 433: "Output Coordinates" removido.
+  Linha 434: "Signal Custom ID" removido.
+  Linha 434: "Remote Point Custom ID" removido.
+  Linha 434: "Input Data Type" removido.
+  Linha 434: "Input Coordinates" removido.
+  Linha 434: "Output Data Type" removido.
+  Linha 434: "Output Coordinates" removido.
+  Linha 435: "Signal Custom ID" removido.
+  Linha 435: "Remote Point Custom ID" removido.
+  Linha 435: "Input Data Type" removido.
+  Linha 435: "Input Coordinates" removido.
+  Linha 435: "Output Data Type" removido.
+  Linha 435: "Output Coordinates" removido.
+  Linha 436: "Signal Custom ID" removido.
+  Linha 436: "Remote Point Custom ID" removido.
+  Linha 436: "Input Data Type" removido.
+  Linha 436: "Input Coordinates" removido.
+  Linha 436: "Output Data Type" removido.
+  Linha 436: "Output Coordinates" removido.
+  Linha 437: "Signal Custom ID" removido.
+  Linha 437: "Remote Point Custom ID" removido.
+  Linha 437: "Input Data Type" removido.
+  Linha 437: "Input Coordinates" removido.
+  Linha 437: "Output Data Type" removido.
+  Linha 437: "Output Coordinates" removido.
+  Linha 438: "Signal Custom ID" removido.
+  Linha 438: "Remote Point Custom ID" removido.
+  Linha 438: "Input Data Type" removido.
+  Linha 438: "Input Coordinates" removido.
+  Linha 438: "Output Data Type" removido.
+  Linha 438: "Output Coordinates" removido.
+  Linha 439: "Signal Custom ID" removido.
+  Linha 439: "Remote Point Custom ID" removido.
+  Linha 439: "Input Data Type" removido.
+  Linha 439: "Input Coordinates" removido.
+  Linha 439: "Output Data Type" removido.
+  Linha 439: "Output Coordinates" removido.
+  Linha 440: "Signal Custom ID" removido.
+  Linha 440: "Remote Point Custom ID" removido.
+  Linha 440: "Input Data Type" removido.
+  Linha 440: "Input Coordinates" removido.
+  Linha 440: "Output Data Type" removido.
+  Linha 440: "Output Coordinates" removido.
+  Linha 441: "Signal Custom ID" removido.
+  Linha 441: "Remote Point Custom ID" removido.
+  Linha 441: "Input Data Type" removido.
+  Linha 441: "Input Coordinates" removido.
+  Linha 441: "Output Data Type" removido.
+  Linha 441: "Output Coordinates" removido.
+  Linha 442: "Signal Custom ID" removido.
+  Linha 442: "Remote Point Custom ID" removido.
+  Linha 442: "Input Data Type" removido.
+  Linha 442: "Input Coordinates" removido.
+  Linha 442: "Output Data Type" removido.
+  Linha 442: "Output Coordinates" removido.
+  Linha 443: "Signal Custom ID" removido.
+  Linha 443: "Remote Point Custom ID" removido.
+  Linha 443: "Input Data Type" removido.
+  Linha 443: "Input Coordinates" removido.
+  Linha 443: "Output Data Type" removido.
+  Linha 443: "Output Coordinates" removido.
+  Linha 444: "Signal Custom ID" removido.
+  Linha 444: "Remote Point Custom ID" removido.
+  Linha 444: "Input Data Type" removido.
+  Linha 444: "Input Coordinates" removido.
+  Linha 444: "Output Data Type" removido.
+  Linha 444: "Output Coordinates" removido.
+  Linha 445: "Signal Custom ID" removido.
+  Linha 445: "Remote Point Custom ID" removido.
+  Linha 445: "Input Data Type" removido.
+  Linha 445: "Input Coordinates" removido.
+  Linha 445: "Output Data Type" removido.
+  Linha 445: "Output Coordinates" removido.
+  Linha 446: "Signal Custom ID" removido.
+  Linha 446: "Remote Point Custom ID" removido.
+  Linha 446: "Input Data Type" removido.
+  Linha 446: "Input Coordinates" removido.
+  Linha 446: "Output Data Type" removido.
+  Linha 446: "Output Coordinates" removido.
+  Linha 447: "Signal Custom ID" removido.
+  Linha 447: "Remote Point Custom ID" removido.
+  Linha 447: "Input Data Type" removido.
+  Linha 447: "Input Coordinates" removido.
+  Linha 447: "Output Data Type" removido.
+  Linha 447: "Output Coordinates" removido.
+  Linha 448: "Signal Custom ID" removido.
+  Linha 448: "Remote Point Custom ID" removido.
+  Linha 448: "Input Data Type" removido.
+  Linha 448: "Input Coordinates" removido.
+  Linha 448: "Output Data Type" removido.
+  Linha 448: "Output Coordinates" removido.
+  Linha 449: "Signal Custom ID" removido.
+  Linha 449: "Remote Point Custom ID" removido.
+  Linha 449: "Input Data Type" removido.
+  Linha 449: "Input Coordinates" removido.
+  Linha 449: "Output Data Type" removido.
+  Linha 449: "Output Coordinates" removido.
+  Linha 450: "Signal Custom ID" removido.
+  Linha 450: "Remote Point Custom ID" removido.
+  Linha 450: "Input Data Type" removido.
+  Linha 450: "Input Coordinates" removido.
+  Linha 450: "Output Data Type" removido.
+  Linha 450: "Output Coordinates" removido.
+  Linha 451: "Signal Custom ID" removido.
+  Linha 451: "Remote Point Custom ID" removido.
+  Linha 451: "Input Data Type" removido.
+  Linha 451: "Input Coordinates" removido.
+  Linha 451: "Output Data Type" removido.
+  Linha 451: "Output Coordinates" removido.
+  Linha 452: "Signal Custom ID" removido.
+  Linha 452: "Remote Point Custom ID" removido.
+  Linha 452: "Input Data Type" removido.
+  Linha 452: "Input Coordinates" removido.
+  Linha 452: "Output Data Type" removido.
+  Linha 452: "Output Coordinates" removido.
+  Linha 453: "Signal Custom ID" removido.
+  Linha 453: "Remote Point Custom ID" removido.
+  Linha 453: "Input Data Type" removido.
+  Linha 453: "Input Coordinates" removido.
+  Linha 453: "Output Data Type" removido.
+  Linha 453: "Output Coordinates" removido.
+  Linha 454: "Signal Custom ID" removido.
+  Linha 454: "Remote Point Custom ID" removido.
+  Linha 454: "Input Data Type" removido.
+  Linha 454: "Input Coordinates" removido.
+  Linha 454: "Output Data Type" removido.
+  Linha 454: "Output Coordinates" removido.
+  Linha 455: "Signal Custom ID" removido.
+  Linha 455: "Remote Point Custom ID" removido.
+  Linha 455: "Input Data Type" removido.
+  Linha 455: "Input Coordinates" removido.
+  Linha 455: "Output Data Type" removido.
+  Linha 455: "Output Coordinates" removido.
+  Linha 456: "Signal Custom ID" removido.
+  Linha 456: "Remote Point Custom ID" removido.
+  Linha 456: "Input Data Type" removido.
+  Linha 456: "Input Coordinates" removido.
+  Linha 456: "Output Data Type" removido.
+  Linha 456: "Output Coordinates" removido.
+  Linha 457: "Signal Custom ID" removido.
+  Linha 457: "Remote Point Custom ID" removido.
+  Linha 457: "Input Data Type" removido.
+  Linha 457: "Input Coordinates" removido.
+  Linha 457: "Output Data Type" removido.
+  Linha 457: "Output Coordinates" removido.
+  Linha 458: "Signal Custom ID" removido.
+  Linha 458: "Remote Point Custom ID" removido.
+  Linha 458: "Input Data Type" removido.
+  Linha 458: "Input Coordinates" removido.
+  Linha 458: "Output Data Type" removido.
+  Linha 458: "Output Coordinates" removido.
+  Linha 459: "Signal Custom ID" removido.
+  Linha 459: "Remote Point Custom ID" removido.
+  Linha 459: "Input Data Type" removido.
+  Linha 459: "Input Coordinates" removido.
+  Linha 459: "Output Data Type" removido.
+  Linha 459: "Output Coordinates" removido.
+  Linha 460: "Signal Custom ID" removido.
+  Linha 460: "Remote Point Custom ID" removido.
+  Linha 460: "Input Data Type" removido.
+  Linha 460: "Input Coordinates" removido.
+  Linha 460: "Output Data Type" removido.
+  Linha 460: "Output Coordinates" removido.
+  Linha 461: "Signal Custom ID" removido.
+  Linha 461: "Remote Point Custom ID" removido.
+  Linha 461: "Input Data Type" removido.
+  Linha 461: "Input Coordinates" removido.
+  Linha 461: "Output Data Type" removido.
+  Linha 461: "Output Coordinates" removido.
+  Linha 462: "Signal Custom ID" removido.
+  Linha 462: "Remote Point Custom ID" removido.
+  Linha 462: "Input Data Type" removido.
+  Linha 462: "Input Coordinates" removido.
+  Linha 462: "Output Data Type" removido.
+  Linha 462: "Output Coordinates" removido.
+  Linha 463: "Signal Custom ID" removido.
+  Linha 463: "Remote Point Custom ID" removido.
+  Linha 463: "Input Data Type" removido.
+  Linha 463: "Input Coordinates" removido.
+  Linha 463: "Output Data Type" removido.
+  Linha 463: "Output Coordinates" removido.
+  Linha 464: "Signal Custom ID" removido.
+  Linha 464: "Remote Point Custom ID" removido.
+  Linha 464: "Input Data Type" removido.
+  Linha 464: "Input Coordinates" removido.
+  Linha 464: "Output Data Type" removido.
+  Linha 464: "Output Coordinates" removido.
+  Linha 465: "Signal Custom ID" removido.
+  Linha 465: "Remote Point Custom ID" removido.
+  Linha 465: "Input Data Type" removido.
+  Linha 465: "Input Coordinates" removido.
+  Linha 465: "Output Data Type" removido.
+  Linha 465: "Output Coordinates" removido.
+  Linha 466: "Signal Custom ID" removido.
+  Linha 466: "Remote Point Custom ID" removido.
+  Linha 466: "Input Data Type" removido.
+  Linha 466: "Input Coordinates" removido.
+  Linha 466: "Output Data Type" removido.
+  Linha 466: "Output Coordinates" removido.
+  Linha 467: "Signal Custom ID" removido.
+  Linha 467: "Remote Point Custom ID" removido.
+  Linha 467: "Input Data Type" removido.
+  Linha 467: "Input Coordinates" removido.
+  Linha 467: "Output Data Type" removido.
+  Linha 467: "Output Coordinates" removido.
+  Linha 468: "Signal Custom ID" removido.
+  Linha 468: "Remote Point Custom ID" removido.
+  Linha 468: "Input Data Type" removido.
+  Linha 468: "Input Coordinates" removido.
+  Linha 468: "Output Data Type" removido.
+  Linha 468: "Output Coordinates" removido.
+  Linha 469: "Signal Custom ID" removido.
+  Linha 469: "Remote Point Custom ID" removido.
+  Linha 469: "Input Data Type" removido.
+  Linha 469: "Input Coordinates" removido.
+  Linha 469: "Output Data Type" removido.
+  Linha 469: "Output Coordinates" removido.
+  Linha 470: "Signal Custom ID" removido.
+  Linha 470: "Remote Point Custom ID" removido.
+  Linha 470: "Input Data Type" removido.
+  Linha 470: "Input Coordinates" removido.
+  Linha 470: "Output Data Type" removido.
+  Linha 470: "Output Coordinates" removido.
+  Linha 471: "Signal Custom ID" removido.
+  Linha 471: "Remote Point Custom ID" removido.
+  Linha 471: "Input Data Type" removido.
+  Linha 471: "Input Coordinates" removido.
+  Linha 471: "Output Data Type" removido.
+  Linha 471: "Output Coordinates" removido.
+  Linha 472: "Signal Custom ID" removido.
+  Linha 472: "Remote Point Custom ID" removido.
+  Linha 472: "Input Data Type" removido.
+  Linha 472: "Input Coordinates" removido.
+  Linha 472: "Output Data Type" removido.
+  Linha 472: "Output Coordinates" removido.
+  Linha 473: "Signal Custom ID" removido.
+  Linha 473: "Remote Point Custom ID" removido.
+  Linha 473: "Input Data Type" removido.
+  Linha 473: "Input Coordinates" removido.
+  Linha 473: "Output Data Type" removido.
+  Linha 473: "Output Coordinates" removido.
+  Linha 474: "Signal Custom ID" removido.
+  Linha 474: "Remote Point Custom ID" removido.
+  Linha 474: "Input Data Type" removido.
+  Linha 474: "Input Coordinates" removido.
+  Linha 474: "Output Data Type" removido.
+  Linha 474: "Output Coordinates" removido.
+  Linha 475: "Signal Custom ID" removido.
+  Linha 475: "Remote Point Custom ID" removido.
+  Linha 475: "Input Data Type" removido.
+  Linha 475: "Input Coordinates" removido.
+  Linha 475: "Output Data Type" removido.
+  Linha 475: "Output Coordinates" removido.
+  Linha 476: "Signal Custom ID" removido.
+  Linha 476: "Remote Point Custom ID" removido.
+  Linha 476: "Input Data Type" removido.
+  Linha 476: "Input Coordinates" removido.
+  Linha 476: "Output Data Type" removido.
+  Linha 476: "Output Coordinates" removido.
+  Linha 477: "Signal Custom ID" removido.
+  Linha 477: "Remote Point Custom ID" removido.
+  Linha 477: "Input Data Type" removido.
+  Linha 477: "Input Coordinates" removido.
+  Linha 477: "Output Data Type" removido.
+  Linha 477: "Output Coordinates" removido.
+  Linha 478: "Signal Custom ID" removido.
+  Linha 478: "Remote Point Custom ID" removido.
+  Linha 478: "Input Data Type" removido.
+  Linha 478: "Input Coordinates" removido.
+  Linha 478: "Output Data Type" removido.
+  Linha 478: "Output Coordinates" removido.
+  Linha 479: "Signal Custom ID" removido.
+  Linha 479: "Remote Point Custom ID" removido.
+  Linha 479: "Input Data Type" removido.
+  Linha 479: "Input Coordinates" removido.
+  Linha 479: "Output Data Type" removido.
+  Linha 479: "Output Coordinates" removido.
+  Linha 480: "Signal Custom ID" removido.
+  Linha 480: "Remote Point Custom ID" removido.
+  Linha 480: "Input Data Type" removido.
+  Linha 480: "Input Coordinates" removido.
+  Linha 480: "Output Data Type" removido.
+  Linha 480: "Output Coordinates" removido.
+  Linha 481: "Signal Custom ID" removido.
+  Linha 481: "Remote Point Custom ID" removido.
+  Linha 481: "Input Data Type" removido.
+  Linha 481: "Input Coordinates" removido.
+  Linha 481: "Output Data Type" removido.
+  Linha 481: "Output Coordinates" removido.
+  Linha 482: "Signal Custom ID" removido.
+  Linha 482: "Remote Point Custom ID" removido.
+  Linha 482: "Input Data Type" removido.
+  Linha 482: "Input Coordinates" removido.
+  Linha 482: "Output Data Type" removido.
+  Linha 482: "Output Coordinates" removido.
+  Linha 483: "Signal Custom ID" removido.
+  Linha 483: "Remote Point Custom ID" removido.
+  Linha 483: "Input Data Type" removido.
+  Linha 483: "Input Coordinates" removido.
+  Linha 483: "Output Data Type" removido.
+  Linha 483: "Output Coordinates" removido.
+  Linha 484: "Signal Custom ID" removido.
+  Linha 484: "Remote Point Custom ID" removido.
+  Linha 484: "Input Data Type" removido.
+  Linha 484: "Input Coordinates" removido.
+  Linha 484: "Output Data Type" removido.
+  Linha 484: "Output Coordinates" removido.
+  Linha 485: "Signal Custom ID" removido.
+  Linha 485: "Remote Point Custom ID" removido.
+  Linha 485: "Input Data Type" removido.
+  Linha 485: "Input Coordinates" removido.
+  Linha 485: "Output Data Type" removido.
+  Linha 485: "Output Coordinates" removido.
+  Linha 486: "Signal Custom ID" removido.
+  Linha 486: "Remote Point Custom ID" removido.
+  Linha 486: "Input Data Type" removido.
+  Linha 486: "Input Coordinates" removido.
+  Linha 486: "Output Data Type" removido.
+  Linha 486: "Output Coordinates" removido.
+  Linha 487: "Signal Custom ID" removido.
+  Linha 487: "Remote Point Custom ID" removido.
+  Linha 487: "Input Data Type" removido.
+  Linha 487: "Input Coordinates" removido.
+  Linha 487: "Output Data Type" removido.
+  Linha 487: "Output Coordinates" removido.
+  Linha 488: "Signal Custom ID" removido.
+  Linha 488: "Remote Point Custom ID" removido.
+  Linha 488: "Input Data Type" removido.
+  Linha 488: "Input Coordinates" removido.
+  Linha 488: "Output Data Type" removido.
+  Linha 488: "Output Coordinates" removido.
+  Linha 489: "Signal Custom ID" removido.
+  Linha 489: "Remote Point Custom ID" removido.
+  Linha 489: "Input Data Type" removido.
+  Linha 489: "Input Coordinates" removido.
+  Linha 489: "Output Data Type" removido.
+  Linha 489: "Output Coordinates" removido.
+  Linha 490: "Signal Custom ID" removido.
+  Linha 490: "Remote Point Custom ID" removido.
+  Linha 490: "Input Data Type" removido.
+  Linha 490: "Input Coordinates" removido.
+  Linha 490: "Output Data Type" removido.
+  Linha 490: "Output Coordinates" removido.
+  Linha 491: "Signal Custom ID" removido.
+  Linha 491: "Remote Point Custom ID" removido.
+  Linha 491: "Input Data Type" removido.
+  Linha 491: "Input Coordinates" removido.
+  Linha 491: "Output Data Type" removido.
+  Linha 491: "Output Coordinates" removido.
+  Linha 492: "Signal Custom ID" removido.
+  Linha 492: "Remote Point Custom ID" removido.
+  Linha 492: "Input Data Type" removido.
+  Linha 492: "Input Coordinates" removido.
+  Linha 492: "Output Data Type" removido.
+  Linha 492: "Output Coordinates" removido.
+  Linha 493: "Signal Custom ID" removido.
+  Linha 493: "Remote Point Custom ID" removido.
+  Linha 493: "Input Data Type" removido.
+  Linha 493: "Input Coordinates" removido.
+  Linha 493: "Output Data Type" removido.
+  Linha 493: "Output Coordinates" removido.
+  Linha 494: "Signal Custom ID" removido.
+  Linha 494: "Remote Point Custom ID" removido.
+  Linha 494: "Input Data Type" removido.
+  Linha 494: "Input Coordinates" removido.
+  Linha 494: "Output Data Type" removido.
+  Linha 494: "Output Coordinates" removido.
+  Linha 495: "Signal Custom ID" removido.
+  Linha 495: "Remote Point Custom ID" removido.
+  Linha 495: "Input Data Type" removido.
+  Linha 495: "Input Coordinates" removido.
+  Linha 495: "Output Data Type" removido.
+  Linha 495: "Output Coordinates" removido.
+  Linha 496: "Signal Custom ID" removido.
+  Linha 496: "Remote Point Custom ID" removido.
+  Linha 496: "Input Data Type" removido.
+  Linha 496: "Input Coordinates" removido.
+  Linha 496: "Output Data Type" removido.
+  Linha 496: "Output Coordinates" removido.
+  Linha 497: "Signal Custom ID" removido.
+  Linha 497: "Remote Point Custom ID" removido.
+  Linha 497: "Input Data Type" removido.
+  Linha 497: "Input Coordinates" removido.
+  Linha 497: "Output Data Type" removido.
+  Linha 497: "Output Coordinates" removido.
+  Linha 498: "Signal Custom ID" removido.
+  Linha 498: "Remote Point Custom ID" removido.
+  Linha 498: "Input Data Type" removido.
+  Linha 498: "Input Coordinates" removido.
+  Linha 498: "Output Data Type" removido.
+  Linha 498: "Output Coordinates" removido.
+  Linha 499: "Signal Custom ID" removido.
+  Linha 499: "Remote Point Custom ID" removido.
+  Linha 499: "Input Data Type" removido.
+  Linha 499: "Input Coordinates" removido.
+  Linha 499: "Output Data Type" removido.
+  Linha 499: "Output Coordinates" removido.
+  Linha 500: "Signal Custom ID" removido.
+  Linha 500: "Remote Point Custom ID" removido.
+  Linha 500: "Input Data Type" removido.
+  Linha 500: "Input Coordinates" removido.
+  Linha 500: "Output Data Type" removido.
+  Linha 500: "Output Coordinates" removido.
+  Linha 501: "Signal Custom ID" removido.
+  Linha 501: "Remote Point Custom ID" removido.
+  Linha 501: "Input Data Type" removido.
+  Linha 501: "Input Coordinates" removido.
+  Linha 501: "Output Data Type" removido.
+  Linha 501: "Output Coordinates" removido.
+  Linha 502: "Signal Custom ID" removido.
+  Linha 502: "Remote Point Custom ID" removido.
+  Linha 502: "Input Data Type" removido.
+  Linha 502: "Input Coordinates" removido.
+  Linha 502: "Output Data Type" removido.
+  Linha 502: "Output Coordinates" removido.
+  Linha 503: "Signal Custom ID" removido.
+  Linha 503: "Remote Point Custom ID" removido.
+  Linha 503: "Input Data Type" removido.
+  Linha 503: "Input Coordinates" removido.
+  Linha 503: "Output Data Type" removido.
+  Linha 503: "Output Coordinates" removido.
+  Linha 504: "Signal Custom ID" removido.
+  Linha 504: "Remote Point Custom ID" removido.
+  Linha 504: "Input Data Type" removido.
+  Linha 504: "Input Coordinates" removido.
+  Linha 504: "Output Data Type" removido.
+  Linha 504: "Output Coordinates" removido.
+  Linha 505: "Signal Custom ID" removido.
+  Linha 505: "Remote Point Custom ID" removido.
+  Linha 505: "Input Data Type" removido.
+  Linha 505: "Input Coordinates" removido.
+  Linha 505: "Output Data Type" removido.
+  Linha 505: "Output Coordinates" removido.
+  Linha 506: "Signal Custom ID" removido.
+  Linha 506: "Remote Point Custom ID" removido.
+  Linha 506: "Input Data Type" removido.
+  Linha 506: "Input Coordinates" removido.
+  Linha 506: "Output Data Type" removido.
+  Linha 506: "Output Coordinates" removido.
+  Linha 507: "Signal Custom ID" removido.
+  Linha 507: "Remote Point Custom ID" removido.
+  Linha 507: "Input Data Type" removido.
+  Linha 507: "Input Coordinates" removido.
+  Linha 507: "Output Data Type" removido.
+  Linha 507: "Output Coordinates" removido.
+  Linha 508: "Signal Custom ID" removido.
+  Linha 508: "Remote Point Custom ID" removido.
+  Linha 508: "Input Data Type" removido.
+  Linha 508: "Input Coordinates" removido.
+  Linha 508: "Output Data Type" removido.
+  Linha 508: "Output Coordinates" removido.
+  Linha 509: "Signal Custom ID" removido.
+  Linha 509: "Remote Point Custom ID" removido.
+  Linha 509: "Input Data Type" removido.
+  Linha 509: "Input Coordinates" removido.
+  Linha 509: "Output Data Type" removido.
+  Linha 509: "Output Coordinates" removido.
+  Linha 510: "Signal Custom ID" removido.
+  Linha 510: "Remote Point Custom ID" removido.
+  Linha 510: "Input Data Type" removido.
+  Linha 510: "Input Coordinates" removido.
+  Linha 510: "Output Data Type" removido.
+  Linha 510: "Output Coordinates" removido.
+  Linha 511: "Signal Custom ID" removido.
+  Linha 511: "Remote Point Custom ID" removido.
+  Linha 511: "Input Data Type" removido.
+  Linha 511: "Input Coordinates" removido.
+  Linha 511: "Output Data Type" removido.
+  Linha 511: "Output Coordinates" removido.
+  Linha 512: "Signal Custom ID" removido.
+  Linha 512: "Remote Point Custom ID" removido.
+  Linha 512: "Input Data Type" removido.
+  Linha 512: "Input Coordinates" removido.
+  Linha 512: "Output Data Type" removido.
+  Linha 512: "Output Coordinates" removido.
+  Linha 513: "Signal Custom ID" removido.
+  Linha 513: "Remote Point Custom ID" removido.
+  Linha 513: "Input Data Type" removido.
+  Linha 513: "Input Coordinates" removido.
+  Linha 513: "Output Data Type" removido.
+  Linha 513: "Output Coordinates" removido.
+  Linha 514: "Signal Custom ID" removido.
+  Linha 514: "Remote Point Custom ID" removido.
+  Linha 514: "Input Data Type" removido.
+  Linha 514: "Input Coordinates" removido.
+  Linha 514: "Output Data Type" removido.
+  Linha 514: "Output Coordinates" removido.
+  Linha 515: "Signal Custom ID" removido.
+  Linha 515: "Remote Point Custom ID" removido.
+  Linha 515: "Input Data Type" removido.
+  Linha 515: "Input Coordinates" removido.
+  Linha 515: "Output Data Type" removido.
+  Linha 515: "Output Coordinates" removido.
+  Linha 516: "Signal Custom ID" removido.
+  Linha 516: "Remote Point Custom ID" removido.
+  Linha 516: "Input Data Type" removido.
+  Linha 516: "Input Coordinates" removido.
+  Linha 516: "Output Data Type" removido.
+  Linha 516: "Output Coordinates" removido.
+  Linha 517: "Signal Custom ID" removido.
+  Linha 517: "Remote Point Custom ID" removido.
+  Linha 517: "Input Data Type" removido.
+  Linha 517: "Input Coordinates" removido.
+  Linha 517: "Output Data Type" removido.
+  Linha 517: "Output Coordinates" removido.
+  Linha 518: "Signal Custom ID" removido.
+  Linha 518: "Remote Point Custom ID" removido.
+  Linha 518: "Input Data Type" removido.
+  Linha 518: "Input Coordinates" removido.
+  Linha 518: "Output Data Type" removido.
+  Linha 518: "Output Coordinates" removido.
+  Linha 519: "Signal Custom ID" removido.
+  Linha 519: "Remote Point Custom ID" removido.
+  Linha 519: "Input Data Type" removido.
+  Linha 519: "Input Coordinates" removido.
+  Linha 519: "Output Data Type" removido.
+  Linha 519: "Output Coordinates" removido.
+  Linha 520: "Signal Custom ID" removido.
+  Linha 520: "Remote Point Custom ID" removido.
+  Linha 520: "Input Data Type" removido.
+  Linha 520: "Input Coordinates" removido.
+  Linha 520: "Output Data Type" removido.
+  Linha 520: "Output Coordinates" removido.
+  Linha 521: "Signal Custom ID" removido.
+  Linha 521: "Remote Point Custom ID" removido.
+  Linha 521: "Input Data Type" removido.
+  Linha 521: "Input Coordinates" removido.
+  Linha 521: "Output Data Type" removido.
+  Linha 521: "Output Coordinates" removido.
+  Linha 522: "Signal Custom ID" removido.
+  Linha 522: "Remote Point Custom ID" removido.
+  Linha 522: "Input Data Type" removido.
+  Linha 522: "Input Coordinates" removido.
+  Linha 522: "Output Data Type" removido.
+  Linha 522: "Output Coordinates" removido.
+  Linha 523: "Signal Custom ID" removido.
+  Linha 523: "Remote Point Custom ID" removido.
+  Linha 523: "Input Data Type" removido.
+  Linha 523: "Input Coordinates" removido.
+  Linha 523: "Output Data Type" removido.
+  Linha 523: "Output Coordinates" removido.
+  Linha 524: "Signal Custom ID" removido.
+  Linha 524: "Remote Point Custom ID" removido.
+  Linha 524: "Input Data Type" removido.
+  Linha 524: "Input Coordinates" removido.
+  Linha 524: "Output Data Type" removido.
+  Linha 524: "Output Coordinates" removido.
+  Linha 525: "Signal Custom ID" removido.
+  Linha 525: "Remote Point Custom ID" removido.
+  Linha 525: "Input Data Type" removido.
+  Linha 525: "Input Coordinates" removido.
+  Linha 525: "Output Data Type" removido.
+  Linha 525: "Output Coordinates" removido.
+  Linha 526: "Signal Custom ID" removido.
+  Linha 526: "Remote Point Custom ID" removido.
+  Linha 526: "Input Data Type" removido.
+  Linha 526: "Input Coordinates" removido.
+  Linha 526: "Output Data Type" removido.
+  Linha 526: "Output Coordinates" removido.
+  Linha 527: "Signal Custom ID" removido.
+  Linha 527: "Remote Point Custom ID" removido.
+  Linha 527: "Input Data Type" removido.
+  Linha 527: "Input Coordinates" removido.
+  Linha 527: "Output Data Type" removido.
+  Linha 527: "Output Coordinates" removido.
+  Linha 528: "Signal Custom ID" removido.
+  Linha 528: "Remote Point Custom ID" removido.
+  Linha 528: "Input Data Type" removido.
+  Linha 528: "Input Coordinates" removido.
+  Linha 528: "Output Data Type" removido.
+  Linha 528: "Output Coordinates" removido.
+  Linha 529: "Signal Custom ID" removido.
+  Linha 529: "Remote Point Custom ID" removido.
+  Linha 529: "Input Data Type" removido.
+  Linha 529: "Input Coordinates" removido.
+  Linha 529: "Output Data Type" removido.
+  Linha 529: "Output Coordinates" removido.
+  Linha 530: "Signal Custom ID" removido.
+  Linha 530: "Remote Point Custom ID" removido.
+  Linha 530: "Input Data Type" removido.
+  Linha 530: "Input Coordinates" removido.
+  Linha 530: "Output Data Type" removido.
+  Linha 530: "Output Coordinates" removido.
+  Linha 531: "Signal Custom ID" removido.
+  Linha 531: "Remote Point Custom ID" removido.
+  Linha 531: "Input Data Type" removido.
+  Linha 531: "Input Coordinates" removido.
+  Linha 531: "Output Data Type" removido.
+  Linha 531: "Output Coordinates" removido.
+  Linha 532: "Signal Custom ID" removido.
+  Linha 532: "Remote Point Custom ID" removido.
+  Linha 532: "Input Data Type" removido.
+  Linha 532: "Input Coordinates" removido.
+  Linha 532: "Output Data Type" removido.
+  Linha 532: "Output Coordinates" removido.
+  Linha 533: "Signal Custom ID" removido.
+  Linha 533: "Remote Point Custom ID" removido.
+  Linha 533: "Input Data Type" removido.
+  Linha 533: "Input Coordinates" removido.
+  Linha 533: "Output Data Type" removido.
+  Linha 533: "Output Coordinates" removido.
+  Linha 534: "Signal Custom ID" removido.
+  Linha 534: "Remote Point Custom ID" removido.
+  Linha 534: "Input Data Type" removido.
+  Linha 534: "Input Coordinates" removido.
+  Linha 534: "Output Data Type" removido.
+  Linha 534: "Output Coordinates" removido.
+  Linha 535: "Signal Custom ID" removido.
+  Linha 535: "Remote Point Custom ID" removido.
+  Linha 535: "Input Data Type" removido.
+  Linha 535: "Input Coordinates" removido.
+  Linha 535: "Output Data Type" removido.
+  Linha 535: "Output Coordinates" removido.
+  Linha 536: "Signal Custom ID" removido.
+  Linha 536: "Remote Point Custom ID" removido.
+  Linha 536: "Input Data Type" removido.
+  Linha 536: "Input Coordinates" removido.
+  Linha 536: "Output Data Type" removido.
+  Linha 536: "Output Coordinates" removido.
+  Linha 537: "Signal Custom ID" removido.
+  Linha 537: "Remote Point Custom ID" removido.
+  Linha 537: "Input Data Type" removido.
+  Linha 537: "Input Coordinates" removido.
+  Linha 537: "Output Data Type" removido.
+  Linha 537: "Output Coordinates" removido.
+  Linha 538: "Signal Custom ID" removido.
+  Linha 538: "Remote Point Custom ID" removido.
+  Linha 538: "Input Data Type" removido.
+  Linha 538: "Input Coordinates" removido.
+  Linha 538: "Output Data Type" removido.
+  Linha 538: "Output Coordinates" removido.
+  Linha 539: "Signal Custom ID" removido.
+  Linha 539: "Remote Point Custom ID" removido.
+  Linha 539: "Input Data Type" removido.
+  Linha 539: "Input Coordinates" removido.
+  Linha 539: "Output Data Type" removido.
+  Linha 539: "Output Coordinates" removido.
+  Linha 540: "Signal Custom ID" removido.
+  Linha 540: "Remote Point Custom ID" removido.
+  Linha 540: "Input Data Type" removido.
+  Linha 540: "Input Coordinates" removido.
+  Linha 540: "Output Data Type" removido.
+  Linha 540: "Output Coordinates" removido.
+  Linha 541: "Signal Custom ID" removido.
+  Linha 541: "Remote Point Custom ID" removido.
+  Linha 541: "Input Data Type" removido.
+  Linha 541: "Input Coordinates" removido.
+  Linha 541: "Output Data Type" removido.
+  Linha 541: "Output Coordinates" removido.
+  Linha 542: "Signal Custom ID" removido.
+  Linha 542: "Remote Point Custom ID" removido.
+  Linha 542: "Input Data Type" removido.
+  Linha 542: "Input Coordinates" removido.
+  Linha 542: "Output Data Type" removido.
+  Linha 542: "Output Coordinates" removido.
+  Linha 543: "Signal Custom ID" removido.
+  Linha 543: "Remote Point Custom ID" removido.
+  Linha 543: "Input Data Type" removido.
+  Linha 543: "Input Coordinates" removido.
+  Linha 543: "Output Data Type" removido.
+  Linha 543: "Output Coordinates" removido.
+  Linha 544: "Signal Custom ID" removido.
+  Linha 544: "Remote Point Custom ID" removido.
+  Linha 544: "Input Data Type" removido.
+  Linha 544: "Input Coordinates" removido.
+  Linha 544: "Output Data Type" removido.
+  Linha 544: "Output Coordinates" removido.
+  Linha 545: "Signal Custom ID" removido.
+  Linha 545: "Remote Point Custom ID" removido.
+  Linha 545: "Input Data Type" removido.
+  Linha 545: "Input Coordinates" removido.
+  Linha 545: "Output Data Type" removido.
+  Linha 545: "Output Coordinates" removido.
+  Linha 546: "Signal Custom ID" removido.
+  Linha 546: "Remote Point Custom ID" removido.
+  Linha 546: "Input Data Type" removido.
+  Linha 546: "Input Coordinates" removido.
+  Linha 546: "Output Data Type" removido.
+  Linha 546: "Output Coordinates" removido.
+  Linha 547: "Signal Custom ID" removido.
+  Linha 547: "Remote Point Custom ID" removido.
+  Linha 547: "Input Data Type" removido.
+  Linha 547: "Input Coordinates" removido.
+  Linha 547: "Output Data Type" removido.
+  Linha 547: "Output Coordinates" removido.
+  Linha 548: "Signal Custom ID" removido.
+  Linha 548: "Remote Point Custom ID" removido.
+  Linha 548: "Input Data Type" removido.
+  Linha 548: "Input Coordinates" removido.
+  Linha 548: "Output Data Type" removido.
+  Linha 548: "Output Coordinates" removido.
+  Linha 549: "Signal Custom ID" removido.
+  Linha 549: "Remote Point Custom ID" removido.
+  Linha 549: "Input Data Type" removido.
+  Linha 549: "Input Coordinates" removido.
+  Linha 549: "Output Data Type" removido.
+  Linha 549: "Output Coordinates" removido.
+  Linha 550: "Signal Custom ID" removido.
+  Linha 550: "Remote Point Custom ID" removido.
+  Linha 550: "Input Data Type" removido.
+  Linha 550: "Input Coordinates" removido.
+  Linha 550: "Output Data Type" removido.
+  Linha 550: "Output Coordinates" removido.
+  Linha 551: "Signal Custom ID" removido.
+  Linha 551: "Remote Point Custom ID" removido.
+  Linha 551: "Input Data Type" removido.
+  Linha 551: "Input Coordinates" removido.
+  Linha 551: "Output Data Type" removido.
+  Linha 551: "Output Coordinates" removido.
+  Linha 552: "Signal Custom ID" removido.
+  Linha 552: "Remote Point Custom ID" removido.
+  Linha 552: "Input Data Type" removido.
+  Linha 552: "Input Coordinates" removido.
+  Linha 552: "Output Data Type" removido.
+  Linha 552: "Output Coordinates" removido.
+  Linha 553: "Signal Custom ID" removido.
+  Linha 553: "Remote Point Custom ID" removido.
+  Linha 553: "Input Data Type" removido.
+  Linha 553: "Input Coordinates" removido.
+  Linha 553: "Output Data Type" removido.
+  Linha 553: "Output Coordinates" removido.
+  Linha 554: "Signal Custom ID" removido.
+  Linha 554: "Remote Point Custom ID" removido.
+  Linha 554: "Input Data Type" removido.
+  Linha 554: "Input Coordinates" removido.
+  Linha 554: "Output Data Type" removido.
+  Linha 554: "Output Coordinates" removido.
+  Linha 5: "Signal Custom ID" removido.
+  Linha 5: "Remote Point Custom ID" removido.
+  Linha 5: "Input Coordinates" removido.
+  Linha 5: "Output Data Type" removido.
+  Linha 5: "Output Coordinates" removido.
+  Linha 6: "Signal Custom ID" removido.
+  Linha 6: "Remote Point Custom ID" removido.
+  Linha 6: "Input Coordinates" removido.
+  Linha 6: "Output Data Type" removido.
+  Linha 6: "Output Coordinates" removido.
+  Linha 7: "Signal Custom ID" removido.
+  Linha 7: "Remote Point Custom ID" removido.
+  Linha 7: "Input Coordinates" removido.
+  Linha 7: "Output Data Type" removido.
+  Linha 7: "Output Coordinates" removido.
+  Linha 8: "Signal Custom ID" removido.
+  Linha 8: "Remote Point Custom ID" removido.
+  Linha 8: "Input Coordinates" removido.
+  Linha 8: "Output Data Type" removido.
+  Linha 8: "Output Coordinates" removido.
+  Linha 9: "Signal Custom ID" removido.
+  Linha 9: "Remote Point Custom ID" removido.
+  Linha 9: "Input Coordinates" removido.
+  Linha 9: "Output Data Type" removido.
+  Linha 9: "Output Coordinates" removido.
+  Linha 10: "Signal Custom ID" removido.
+  Linha 10: "Remote Point Custom ID" removido.
+  Linha 10: "Input Coordinates" removido.
+  Linha 10: "Output Data Type" removido.
+  Linha 10: "Output Coordinates" removido.
+  Linha 11: "Signal Custom ID" removido.
+  Linha 11: "Remote Point Custom ID" removido.
+  Linha 11: "Input Coordinates" removido.
+  Linha 11: "Output Data Type" removido.
+  Linha 11: "Output Coordinates" removido.
+  Linha 12: "Signal Custom ID" removido.
+  Linha 12: "Remote Point Custom ID" removido.
+  Linha 12: "Input Coordinates" removido.
+  Linha 12: "Output Data Type" removido.
+  Linha 12: "Output Coordinates" removido.
+  Linha 13: "Signal Custom ID" removido.
+  Linha 13: "Remote Point Custom ID" removido.
+  Linha 13: "Input Coordinates" removido.
+  Linha 13: "Output Data Type" removido.
+  Linha 13: "Output Coordinates" removido.
+  Linha 14: "Signal Custom ID" removido.
+  Linha 14: "Remote Point Custom ID" removido.
+  Linha 14: "Input Coordinates" removido.
+  Linha 14: "Output Data Type" removido.
+  Linha 14: "Output Coordinates" removido.
+  Linha 15: "Signal Custom ID" removido.
+  Linha 15: "Remote Point Custom ID" removido.
+  Linha 15: "Input Coordinates" removido.
+  Linha 15: "Output Data Type" removido.
+  Linha 15: "Output Coordinates" removido.
+  Linha 16: "Signal Custom ID" removido.
+  Linha 16: "Remote Point Custom ID" removido.
+  Linha 16: "Input Coordinates" removido.
+  Linha 16: "Output Data Type" removido.
+  Linha 16: "Output Coordinates" removido.
+  Linha 17: "Signal Custom ID" removido.
+  Linha 17: "Remote Point Custom ID" removido.
+  Linha 17: "Input Coordinates" removido.
+  Linha 17: "Output Data Type" removido.
+  Linha 17: "Output Coordinates" removido.
+  Linha 18: "Signal Custom ID" removido.
+  Linha 18: "Remote Point Custom ID" removido.
+  Linha 18: "Input Coordinates" removido.
+  Linha 18: "Output Data Type" removido.
+  Linha 18: "Output Coordinates" removido.
+  Linha 19: "Signal Custom ID" removido.
+  Linha 19: "Remote Point Custom ID" removido.
+  Linha 19: "Input Coordinates" removido.
+  Linha 19: "Output Data Type" removido.
+  Linha 19: "Output Coordinates" removido.
+  Linha 20: "Signal Custom ID" removido.
+  Linha 20: "Remote Point Custom ID" removido.
+  Linha 20: "Input Coordinates" removido.
+  Linha 20: "Output Data Type" removido.
+  Linha 20: "Output Coordinates" removido.
+  Linha 21: "Signal Custom ID" removido.
+  Linha 21: "Remote Point Custom ID" removido.
+  Linha 21: "Input Coordinates" removido.
+  Linha 21: "Output Data Type" removido.
+  Linha 21: "Output Coordinates" removido.
+  Linha 22: "Signal Custom ID" removido.
+  Linha 22: "Remote Point Custom ID" removido.
+  Linha 22: "Input Coordinates" removido.
+  Linha 22: "Output Data Type" removido.
+  Linha 22: "Output Coordinates" removido.
+  Linha 23: "Signal Custom ID" removido.
+  Linha 23: "Remote Point Custom ID" removido.
+  Linha 23: "Input Coordinates" removido.
+  Linha 23: "Output Data Type" removido.
+  Linha 23: "Output Coordinates" removido.
+  Linha 24: "Signal Custom ID" removido.
+  Linha 24: "Remote Point Custom ID" removido.
+  Linha 24: "Input Coordinates" removido.
+  Linha 24: "Output Data Type" removido.
+  Linha 24: "Output Coordinates" removido.
+  Linha 25: "Signal Custom ID" removido.
+  Linha 25: "Remote Point Custom ID" removido.
+  Linha 25: "Input Coordinates" removido.
+  Linha 25: "Output Data Type" removido.
+  Linha 25: "Output Coordinates" removido.
+  Linha 26: "Signal Custom ID" removido.
+  Linha 26: "Remote Point Custom ID" removido.
+  Linha 26: "Input Coordinates" removido.
+  Linha 26: "Output Data Type" removido.
+  Linha 26: "Output Coordinates" removido.
+  Linha 27: "Signal Custom ID" removido.
+  Linha 27: "Remote Point Custom ID" removido.
+  Linha 27: "Input Coordinates" removido.
+  Linha 27: "Output Data Type" removido.
+  Linha 27: "Output Coordinates" removido.
+  Linha 28: "Signal Custom ID" removido.
+  Linha 28: "Remote Point Custom ID" removido.
+  Linha 28: "Input Coordinates" removido.
+  Linha 28: "Output Data Type" removido.
+  Linha 28: "Output Coordinates" removido.
+  Linha 29: "Signal Custom ID" removido.
+  Linha 29: "Remote Point Custom ID" removido.
+  Linha 29: "Input Coordinates" removido.
+  Linha 29: "Output Data Type" removido.
+  Linha 29: "Output Coordinates" removido.
+  Linha 30: "Signal Custom ID" removido.
+  Linha 30: "Remote Point Custom ID" removido.
+  Linha 30: "Input Coordinates" removido.
+  Linha 30: "Output Data Type" removido.
+  Linha 30: "Output Coordinates" removido.
+  Linha 31: "Signal Custom ID" removido.
+  Linha 31: "Remote Point Custom ID" removido.
+  Linha 31: "Input Coordinates" removido.
+  Linha 31: "Output Data Type" removido.
+  Linha 31: "Output Coordinates" removido.
+  Linha 32: "Signal Custom ID" removido.
+  Linha 32: "Remote Point Custom ID" removido.
+  Linha 32: "Input Coordinates" removido.
+  Linha 32: "Output Data Type" removido.
+  Linha 32: "Output Coordinates" removido.
+  Linha 33: "Signal Custom ID" removido.
+  Linha 33: "Remote Point Custom ID" removido.
+  Linha 33: "Input Coordinates" removido.
+  Linha 33: "Output Data Type" removido.
+  Linha 33: "Output Coordinates" removido.
+  Linha 34: "Signal Custom ID" removido.
+  Linha 34: "Remote Point Custom ID" removido.
+  Linha 34: "Input Coordinates" removido.
+  Linha 34: "Output Data Type" removido.
+  Linha 34: "Output Coordinates" removido.
+  Linha 35: "Signal Custom ID" removido.
+  Linha 35: "Remote Point Custom ID" removido.
+  Linha 35: "Input Coordinates" removido.
+  Linha 35: "Output Data Type" removido.
+  Linha 35: "Output Coordinates" removido.
+  Linha 36: "Signal Custom ID" removido.
+  Linha 36: "Remote Point Custom ID" removido.
+  Linha 36: "Input Coordinates" removido.
+  Linha 36: "Output Data Type" removido.
+  Linha 36: "Output Coordinates" removido.
+  Linha 37: "Signal Custom ID" removido.
+  Linha 37: "Remote Point Custom ID" removido.
+  Linha 37: "Input Coordinates" removido.
+  Linha 37: "Output Data Type" removido.
+  Linha 37: "Output Coordinates" removido.
+  Linha 38: "Signal Custom ID" removido.
+  Linha 38: "Remote Point Custom ID" removido.
+  Linha 38: "Input Coordinates" removido.
+  Linha 38: "Output Data Type" removido.
+  Linha 38: "Output Coordinates" removido.
+  Linha 39: "Signal Custom ID" removido.
+  Linha 39: "Remote Point Custom ID" removido.
+  Linha 39: "Input Coordinates" removido.
+  Linha 39: "Output Data Type" removido.
+  Linha 39: "Output Coordinates" removido.
+  Linha 40: "Signal Custom ID" removido.
+  Linha 40: "Remote Point Custom ID" removido.
+  Linha 40: "Input Coordinates" removido.
+  Linha 40: "Output Data Type" removido.
+  Linha 40: "Output Coordinates" removido.
+  Linha 41: "Signal Custom ID" removido.
+  Linha 41: "Remote Point Custom ID" removido.
+  Linha 41: "Input Coordinates" removido.
+  Linha 41: "Output Data Type" removido.
+  Linha 41: "Output Coordinates" removido.
+  Linha 42: "Signal Custom ID" removido.
+  Linha 42: "Remote Point Custom ID" removido.
+  Linha 42: "Input Coordinates" removido.
+  Linha 42: "Output Data Type" removido.
+  Linha 42: "Output Coordinates" removido.
+  Linha 43: "Signal Custom ID" removido.
+  Linha 43: "Remote Point Custom ID" removido.
+  Linha 43: "Input Coordinates" removido.
+  Linha 43: "Output Data Type" removido.
+  Linha 43: "Output Coordinates" removido.
+  Linha 44: "Signal Custom ID" removido.
+  Linha 44: "Remote Point Custom ID" removido.
+  Linha 44: "Input Coordinates" removido.
+  Linha 44: "Output Data Type" removido.
+  Linha 44: "Output Coordinates" removido.
+  Linha 45: "Signal Custom ID" removido.
+  Linha 45: "Remote Point Custom ID" removido.
+  Linha 45: "Input Coordinates" removido.
+  Linha 45: "Output Data Type" removido.
+  Linha 45: "Output Coordinates" removido.
+  Linha 46: "Signal Custom ID" removido.
+  Linha 46: "Remote Point Custom ID" removido.
+  Linha 46: "Input Coordinates" removido.
+  Linha 46: "Output Data Type" removido.
+  Linha 46: "Output Coordinates" removido.
+  Linha 47: "Signal Custom ID" removido.
+  Linha 47: "Remote Point Custom ID" removido.
+  Linha 47: "Input Coordinates" removido.
+  Linha 47: "Output Data Type" removido.
+  Linha 47: "Output Coordinates" removido.
+  Linha 48: "Signal Custom ID" removido.
+  Linha 48: "Remote Point Custom ID" removido.
+  Linha 48: "Input Coordinates" removido.
+  Linha 48: "Output Data Type" removido.
+  Linha 48: "Output Coordinates" removido.
+  Linha 49: "Signal Custom ID" removido.
+  Linha 49: "Remote Point Custom ID" removido.
+  Linha 49: "Input Coordinates" removido.
+  Linha 49: "Output Data Type" removido.
+  Linha 49: "Output Coordinates" removido.
+  Linha 50: "Signal Custom ID" removido.
+  Linha 50: "Remote Point Custom ID" removido.
+  Linha 50: "Input Coordinates" removido.
+  Linha 50: "Output Data Type" removido.
+  Linha 50: "Output Coordinates" removido.
+  Linha 51: "Signal Custom ID" removido.
+  Linha 51: "Remote Point Custom ID" removido.
+  Linha 51: "Input Coordinates" removido.
+  Linha 51: "Output Data Type" removido.
+  Linha 51: "Output Coordinates" removido.
+  Linha 52: "Signal Custom ID" removido.
+  Linha 52: "Remote Point Custom ID" removido.
+  Linha 52: "Input Coordinates" removido.
+  Linha 52: "Output Data Type" removido.
+  Linha 52: "Output Coordinates" removido.
+  Linha 53: "Signal Custom ID" removido.
+  Linha 53: "Remote Point Custom ID" removido.
+  Linha 53: "Input Coordinates" removido.
+  Linha 53: "Output Data Type" removido.
+  Linha 53: "Output Coordinates" removido.
+  Linha 54: "Signal Custom ID" removido.
+  Linha 54: "Remote Point Custom ID" removido.
+  Linha 54: "Input Coordinates" removido.
+  Linha 54: "Output Data Type" removido.
+  Linha 54: "Output Coordinates" removido.
+  Linha 55: "Signal Custom ID" removido.
+  Linha 55: "Remote Point Custom ID" removido.
+  Linha 55: "Input Coordinates" removido.
+  Linha 55: "Output Data Type" removido.
+  Linha 55: "Output Coordinates" removido.
+  Linha 56: "Signal Custom ID" removido.
+  Linha 56: "Remote Point Custom ID" removido.
+  Linha 56: "Input Coordinates" removido.
+  Linha 56: "Output Data Type" removido.
+  Linha 56: "Output Coordinates" removido.
+  Linha 57: "Signal Custom ID" removido.
+  Linha 57: "Remote Point Custom ID" removido.
+  Linha 57: "Input Coordinates" removido.
+  Linha 57: "Output Data Type" removido.
+  Linha 57: "Output Coordinates" removido.
+  Linha 58: "Signal Custom ID" removido.
+  Linha 58: "Remote Point Custom ID" removido.
+  Linha 58: "Input Coordinates" removido.
+  Linha 58: "Output Data Type" removido.
+  Linha 58: "Output Coordinates" removido.
+  Linha 59: "Signal Custom ID" removido.
+  Linha 59: "Remote Point Custom ID" removido.
+  Linha 59: "Input Coordinates" removido.
+  Linha 59: "Output Data Type" removido.
+  Linha 59: "Output Coordinates" removido.
+  Linha 60: "Signal Custom ID" removido.
+  Linha 60: "Remote Point Custom ID" removido.
+  Linha 60: "Input Coordinates" removido.
+  Linha 60: "Output Data Type" removido.
+  Linha 60: "Output Coordinates" removido.
+  Linha 61: "Signal Custom ID" removido.
+  Linha 61: "Remote Point Custom ID" removido.
+  Linha 61: "Input Coordinates" removido.
+  Linha 61: "Output Data Type" removido.
+  Linha 61: "Output Coordinates" removido.
+  Linha 62: "Signal Custom ID" removido.
+  Linha 62: "Remote Point Custom ID" removido.
+  Linha 62: "Input Coordinates" removido.
+  Linha 62: "Output Data Type" removido.
+  Linha 62: "Output Coordinates" removido.
+  Linha 63: "Signal Custom ID" removido.
+  Linha 63: "Remote Point Custom ID" removido.
+  Linha 63: "Input Coordinates" removido.
+  Linha 63: "Output Data Type" removido.
+  Linha 63: "Output Coordinates" removido.
+  Linha 64: "Signal Custom ID" removido.
+  Linha 64: "Remote Point Custom ID" removido.
+  Linha 64: "Input Coordinates" removido.
+  Linha 64: "Output Data Type" removido.
+  Linha 64: "Output Coordinates" removido.
+  Linha 65: "Signal Custom ID" removido.
+  Linha 65: "Remote Point Custom ID" removido.
+  Linha 65: "Input Coordinates" removido.
+  Linha 65: "Output Data Type" removido.
+  Linha 65: "Output Coordinates" removido.
+  Linha 66: "Signal Custom ID" removido.
+  Linha 66: "Remote Point Custom ID" removido.
+  Linha 66: "Input Coordinates" removido.
+  Linha 66: "Output Data Type" removido.
+  Linha 66: "Output Coordinates" removido.
+  Linha 67: "Signal Custom ID" removido.
+  Linha 67: "Remote Point Custom ID" removido.
+  Linha 67: "Input Coordinates" removido.
+  Linha 67: "Output Data Type" removido.
+  Linha 67: "Output Coordinates" removido.
+  Linha 68: "Signal Custom ID" removido.
+  Linha 68: "Remote Point Custom ID" removido.
+  Linha 68: "Input Coordinates" removido.
+  Linha 68: "Output Data Type" removido.
+  Linha 68: "Output Coordinates" removido.
+  Linha 69: "Signal Custom ID" removido.
+  Linha 69: "Remote Point Custom ID" removido.
+  Linha 69: "Input Coordinates" removido.
+  Linha 69: "Output Data Type" removido.
+  Linha 69: "Output Coordinates" removido.
+  Linha 70: "Signal Custom ID" removido.
+  Linha 70: "Remote Point Custom ID" removido.
+  Linha 70: "Input Coordinates" removido.
+  Linha 70: "Output Data Type" removido.
+  Linha 70: "Output Coordinates" removido.
+  Linha 71: "Signal Custom ID" removido.
+  Linha 71: "Remote Point Custom ID" removido.
+  Linha 71: "Input Coordinates" removido.
+  Linha 71: "Output Data Type" removido.
+  Linha 71: "Output Coordinates" removido.
+  Linha 72: "Signal Custom ID" removido.
+  Linha 72: "Remote Point Custom ID" removido.
+  Linha 72: "Input Coordinates" removido.
+  Linha 72: "Output Data Type" removido.
+  Linha 72: "Output Coordinates" removido.
+  Linha 73: "Signal Custom ID" removido.
+  Linha 73: "Remote Point Custom ID" removido.
+  Linha 73: "Input Coordinates" removido.
+  Linha 73: "Output Data Type" removido.
+  Linha 73: "Output Coordinates" removido.
+  Linha 74: "Signal Custom ID" removido.
+  Linha 74: "Remote Point Custom ID" removido.
+  Linha 74: "Input Coordinates" removido.
+  Linha 74: "Output Data Type" removido.
+  Linha 74: "Output Coordinates" removido.
+  Linha 75: "Signal Custom ID" removido.
+  Linha 75: "Remote Point Custom ID" removido.
+  Linha 75: "Input Coordinates" removido.
+  Linha 75: "Output Data Type" removido.
+  Linha 75: "Output Coordinates" removido.
+  Linha 76: "Signal Custom ID" removido.
+  Linha 76: "Remote Point Custom ID" removido.
+  Linha 76: "Input Coordinates" removido.
+  Linha 76: "Output Data Type" removido.
+  Linha 76: "Output Coordinates" removido.
+  Linha 77: "Signal Custom ID" removido.
+  Linha 77: "Remote Point Custom ID" removido.
+  Linha 77: "Input Coordinates" removido.
+  Linha 77: "Output Data Type" removido.
+  Linha 77: "Output Coordinates" removido.
+  Linha 78: "Signal Custom ID" removido.
+  Linha 78: "Remote Point Custom ID" removido.
+  Linha 78: "Input Coordinates" removido.
+  Linha 78: "Output Data Type" removido.
+  Linha 78: "Output Coordinates" removido.
+  Linha 79: "Signal Custom ID" removido.
+  Linha 79: "Remote Point Custom ID" removido.
+  Linha 79: "Input Coordinates" removido.
+  Linha 79: "Output Data Type" removido.
+  Linha 79: "Output Coordinates" removido.
+  Linha 80: "Signal Custom ID" removido.
+  Linha 80: "Remote Point Custom ID" removido.
+  Linha 80: "Input Coordinates" removido.
+  Linha 80: "Output Data Type" removido.
+  Linha 80: "Output Coordinates" removido.
+  Linha 81: "Signal Custom ID" removido.
+  Linha 81: "Remote Point Custom ID" removido.
+  Linha 81: "Input Coordinates" removido.
+  Linha 81: "Output Data Type" removido.
+  Linha 81: "Output Coordinates" removido.
+  Linha 82: "Signal Custom ID" removido.
+  Linha 82: "Remote Point Custom ID" removido.
+  Linha 82: "Input Coordinates" removido.
+  Linha 82: "Output Data Type" removido.
+  Linha 82: "Output Coordinates" removido.
+  Linha 83: "Signal Custom ID" removido.
+  Linha 83: "Remote Point Custom ID" removido.
+  Linha 83: "Input Coordinates" removido.
+  Linha 83: "Output Data Type" removido.
+  Linha 83: "Output Coordinates" removido.
+  Linha 84: "Signal Custom ID" removido.
+  Linha 84: "Remote Point Custom ID" removido.
+  Linha 84: "Input Coordinates" removido.
+  Linha 84: "Output Data Type" removido.
+  Linha 84: "Output Coordinates" removido.
+  Linha 85: "Signal Custom ID" removido.
+  Linha 85: "Remote Point Custom ID" removido.
+  Linha 85: "Input Coordinates" removido.
+  Linha 85: "Output Data Type" removido.
+  Linha 85: "Output Coordinates" removido.
+  Linha 86: "Signal Custom ID" removido.
+  Linha 86: "Remote Point Custom ID" removido.
+  Linha 86: "Input Coordinates" removido.
+  Linha 86: "Output Data Type" removido.
+  Linha 86: "Output Coordinates" removido.
+  Linha 87: "Signal Custom ID" removido.
+  Linha 87: "Remote Point Custom ID" removido.
+  Linha 87: "Input Coordinates" removido.
+  Linha 87: "Output Data Type" removido.
+  Linha 87: "Output Coordinates" removido.
+  Linha 88: "Signal Custom ID" removido.
+  Linha 88: "Remote Point Custom ID" removido.
+  Linha 88: "Input Coordinates" removido.
+  Linha 88: "Output Data Type" removido.
+  Linha 88: "Output Coordinates" removido.
+  Linha 89: "Signal Custom ID" removido.
+  Linha 89: "Remote Point Custom ID" removido.
+  Linha 89: "Input Coordinates" removido.
+  Linha 89: "Output Data Type" removido.
+  Linha 89: "Output Coordinates" removido.
+  Linha 90: "Signal Custom ID" removido.
+  Linha 90: "Remote Point Custom ID" removido.
+  Linha 90: "Input Coordinates" removido.
+  Linha 90: "Output Data Type" removido.
+  Linha 90: "Output Coordinates" removido.
+  Linha 91: "Signal Custom ID" removido.
+  Linha 91: "Remote Point Custom ID" removido.
+  Linha 91: "Input Coordinates" removido.
+  Linha 91: "Output Data Type" removido.
+  Linha 91: "Output Coordinates" removido.
+  Linha 92: "Signal Custom ID" removido.
+  Linha 92: "Remote Point Custom ID" removido.
+  Linha 92: "Input Coordinates" removido.
+  Linha 92: "Output Data Type" removido.
+  Linha 92: "Output Coordinates" removido.
+  Linha 93: "Signal Custom ID" removido.
+  Linha 93: "Remote Point Custom ID" removido.
+  Linha 93: "Input Coordinates" removido.
+  Linha 93: "Output Data Type" removido.
+  Linha 93: "Output Coordinates" removido.
+  Linha 94: "Signal Custom ID" removido.
+  Linha 94: "Remote Point Custom ID" removido.
+  Linha 94: "Input Coordinates" removido.
+  Linha 94: "Output Data Type" removido.
+  Linha 94: "Output Coordinates" removido.
+  Linha 95: "Signal Custom ID" removido.
+  Linha 95: "Remote Point Custom ID" removido.
+  Linha 95: "Input Coordinates" removido.
+  Linha 95: "Output Data Type" removido.
+  Linha 95: "Output Coordinates" removido.
+  Linha 96: "Signal Custom ID" removido.
+  Linha 96: "Remote Point Custom ID" removido.
+  Linha 96: "Input Coordinates" removido.
+  Linha 96: "Output Data Type" removido.
+  Linha 96: "Output Coordinates" removido.
+  Linha 97: "Signal Custom ID" removido.
+  Linha 97: "Remote Point Custom ID" removido.
+  Linha 97: "Input Coordinates" removido.
+  Linha 97: "Output Data Type" removido.
+  Linha 97: "Output Coordinates" removido.
+  Linha 98: "Signal Custom ID" removido.
+  Linha 98: "Remote Point Custom ID" removido.
+  Linha 98: "Input Coordinates" removido.
+  Linha 98: "Output Data Type" removido.
+  Linha 98: "Output Coordinates" removido.
+  Linha 99: "Signal Custom ID" removido.
+  Linha 99: "Remote Point Custom ID" removido.
+  Linha 99: "Input Coordinates" removido.
+  Linha 99: "Output Data Type" removido.
+  Linha 99: "Output Coordinates" removido.
+  Linha 5: "Signal Custom ID" removido.
+  Linha 5: "Remote Point Custom ID" removido.
+  Linha 5: "Input Coordinates" removido.
+  Linha 5: "Output Data Type" removido.
+  Linha 5: "Output Coordinates" removido.
+  Linha 6: "Signal Custom ID" removido.
+  Linha 6: "Remote Point Custom ID" removido.
+  Linha 6: "Input Coordinates" removido.
+  Linha 6: "Output Data Type" removido.
+  Linha 6: "Output Coordinates" removido.
+
+Conversão concluída: 2026-06-08 17:06:11

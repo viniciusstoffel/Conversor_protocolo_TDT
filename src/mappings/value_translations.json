@@ -1,0 +1,40 @@
+{
+  "_metadata": {
+    "description": "Mapeamento de valores de enumeração entre protocolos IEC104 e DNP3",
+    "version": "1.0"
+  },
+  "iec104_to_dnp3": {
+    "DiscreteInputDataType": {
+      "_description": "Input Data Type - sinais discretos: IECDiscreteType → DNP3InputType",
+      "IECSingleBit": "SingleBit",
+      "IECDoubleBit": "DoubleBit",
+      "IECMultiBit": "MultiCoord"
+    },
+    "DiscreteOutputDataType": {
+      "_description": "Output Data Type - sinais discretos: IECDiscreteType → DNP3OutputType",
+      "IECSingleBit": "SingleCoord",
+      "IECMultiBit": "MultiCoord"
+    },
+    "AnalogOutputDataType": {
+      "_description": "Output Data Type - sinais analogicos: IECAnalogType → DNP3Variation",
+      "IECFloat": "Float"
+    }
+  },
+  "dnp3_to_iec104": {
+    "DiscreteInputDataType": {
+      "_description": "Input Data Type - sinais discretos: DNP3InputType → IECDiscreteType",
+      "SingleBit": "IECSingleBit",
+      "DoubleBit": "IECDoubleBit",
+      "MultiCoord": "IECMultiBit"
+    },
+    "DiscreteOutputDataType": {
+      "_description": "Output Data Type - sinais discretos: DNP3OutputType → IECDiscreteType",
+      "SingleCoord": "IECSingleBit",
+      "MultiCoord": "IECMultiBit"
+    },
+    "AnalogOutputDataType": {
+      "_description": "Output Data Type - sinais analogicos: DNP3Variation → IECAnalogType",
+      "Float": "IECFloat"
+    }
+  }
+}
