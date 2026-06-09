@@ -128,7 +128,10 @@
       "Remote Unit": "Remote Unit",
       "Remote Point Name": "Remote Point Name",
       "Delete Remote Point": "Delete Remote Point",
-      "Remote Point Custom ID": "__CLEAR__",
+      "Remote Point Custom ID": {
+        "target": "Remote Point Custom ID",
+        "compose": "{Signal Name}_{Remote Unit}"
+      },
       "Remote Point Alias": "Remote Point Alias",
       "Remote Point Type": "Remote Point Type",
       "Command Timeout [s]": "Command Timeout [s]",
@@ -143,7 +146,7 @@
       "Scan Delay [s]": null,
       "Output Data Type": {
         "target": "Output Data Type",
-        "translation": "DiscreteOutputDataType"
+        "force_value": "IECSingleBit"
       },
       "Output Coordinates": "__CLEAR__",
       "Control Codes": null,
@@ -201,7 +204,10 @@
       "Advanced Alarm - Creep Deadband": "Advanced Alarm - Creep Deadband",
       "Remote Point Name": "Remote Point Name",
       "Delete Remote Point": "Delete Remote Point",
-      "Remote Point Custom ID": "__CLEAR__",
+      "Remote Point Custom ID": {
+        "target": "Remote Point Custom ID",
+        "compose": "{Signal Name}_{Remote Unit}"
+      },
       "Remote Point Alias": "Remote Point Alias",
       "Remote Point Type": "Remote Point Type",
       "Scaling Factor": "Scaling Factor",
@@ -214,7 +220,7 @@
       "Output Register": null,
       "Output Data Type": {
         "target": "Output Data Type",
-        "translation": "AnalogOutputDataType"
+        "force_value": "IECSingleBit"
       },
       "Output Coordinates": "__CLEAR__",
       "Enable Rollover": "Enable Rollover",
@@ -266,7 +272,10 @@
       "Remote Unit": "Remote Unit",
       "Remote Point Name": "Remote Point Name",
       "Delete Remote Point": "Delete Remote Point",
-      "Remote Point Custom ID": "__CLEAR__",
+      "Remote Point Custom ID": {
+        "target": "Remote Point Custom ID",
+        "compose": "{Signal Name}_{Remote Unit}"
+      },
       "Remote Point Alias": "Remote Point Alias",
       "Remote Point Type": "Remote Point Type",
       "Scaling Factor": "Scaling Factor",
@@ -279,7 +288,7 @@
       "Output Register": null,
       "Output Data Type": {
         "target": "Output Data Type",
-        "translation": "AnalogOutputDataType"
+        "force_value": "IECSingleBit"
       },
       "Output Coordinates": "__CLEAR__",
       "Enable Rollover": "Enable Rollover",
@@ -300,5 +309,28 @@
       "Output Coordinate",
       "Rate Type"
     ]
+  },
+  "DNP3_TCPLinks": {
+    "target_sheet": "IEC104_CommLinks",
+    "header_row_guess": 4,
+    "header_keywords": ["Communication Link Name", "Remote Unit", "IP Address"],
+    "columns": {
+      "Communication Link Name": "Communication Link Name",
+      "Delete": "Delete",
+      "Remote Unit": "Remote Unit",
+      "Communication Link Alias": "Communication Link Alias",
+      "Communication Link Custom ID": "Communication Link Custom ID",
+      "Communication Link AOR Group": "Communication Link AOR Group",
+      "Cost Factor": "Cost Factor",
+      "Connection Attempts": "Connection Attempts",
+      "Link Latency [s]": "Link Latency [s]",
+      "Periodic link status check": "Periodic Link Connectivity Check",
+      "Link status check cycle [s]": "Link Connectivity Check Cycle [s]",
+      "Communication Medium": "Communication Medium",
+      "IP Address": "IP Address",
+      "Port": "Port",
+      "TCP Connection Timeout [s]": "TCP Connection Timeout [s]"
+    },
+    "target_only_columns": []
   }
 }

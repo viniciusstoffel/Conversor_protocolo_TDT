@@ -1,5 +1,6 @@
 import json
 import logging
+import re
 import shutil
 from datetime import datetime
 from pathlib import Path
@@ -172,6 +173,7 @@ def convert(
     sheets_warn: list[str] = []
     sheets_in_template: list[str] = []
     sheets_to_format: list[tuple[str, int, int]] = []  # for xlwings pass
+    rtu_rename_map: dict[str, str] = {}
 
     for source_sheet_name, sheet_mapping in mapping.items():
         if source_sheet_name.startswith("_"):
@@ -230,22 +232,48 @@ def convert(
                 if isinstance(target_action, dict):
                     tgt_name = target_action.get("target")
                     translation_key = target_action.get("translation")
+                    compose_template = target_action.get("compose")
+                    force_val = target_action.get("force_value")
+                    default_val = target_action.get("default")
                     tgt_col_idx = tgt_col_map.get(tgt_name) if tgt_name else None
+
+                    if force_val is not None:
+                        if tgt_col_idx is not None:
+                            ws_dst.cell(row=dst_row, column=tgt_col_idx).value = force_val if src_val not in (None, '') else None
+                        continue
+
+                    if compose_template and tgt_col_idx is not None:
+                        composed = compose_template
+                        for field_match in re.finditer(r'\{([^}]+)\}', compose_template):
+                            field_name = field_match.group(1)
+                            field_col = src_col_map.get(field_name)
+                            if field_col:
+                                field_val = ws_src.cell(row=src_row_idx, column=field_col).value
+                                placeholder = f'{{{field_name}}}'
+                                composed = composed.replace(placeholder, str(field_val or ''))
+                        ws_dst.cell(row=dst_row, column=tgt_col_idx).value = composed
+                        continue
 
                     if translation_key and tgt_col_idx is not None:
                         translation_table = value_translations.get(translation_key, {})
-                        translated_val = translation_table.get(src_val) if src_val is not None else None
                         dst_cell = ws_dst.cell(row=dst_row, column=tgt_col_idx)
-                        if translated_val is not None:
-                            dst_cell.value = translated_val
-                            translated_fields.append((dst_row, src_col_name, src_val, translated_val))
+                        if src_val is not None:
+                            translated_val = translation_table.get(src_val)
+                            if translated_val is not None:
+                                dst_cell.value = translated_val
+                                translated_fields.append((dst_row, src_col_name, src_val, translated_val))
+                            else:
+                                dst_cell.value = default_val if default_val is not None else None
+                                if src_val is not None:
+                                    cleared_fields.append((dst_row, f"{src_col_name} (sem traducao para '{src_val}')"))
+                        elif default_val is not None:
+                            dst_cell.value = default_val
                         else:
                             dst_cell.value = None
-                            if src_val is not None:
-                                cleared_fields.append((dst_row, f"{src_col_name} (sem traducao para '{src_val}')"))
-                            else:
-                                cleared_fields.append((dst_row, src_col_name))
-                    elif tgt_col_idx is not None:
+                            cleared_fields.append((dst_row, src_col_name))
+                        continue
+
+                    if tgt_col_idx is not None:
                         ws_dst.cell(row=dst_row, column=tgt_col_idx).value = None
                         cleared_fields.append((dst_row, src_col_name))
                     continue
@@ -261,6 +289,18 @@ def convert(
                 if tgt_col_idx is not None:
                     dst_cell = ws_dst.cell(row=dst_row, column=tgt_col_idx)
                     dst_cell.value = src_val
+
+        if source_sheet_name in ("IEC104_RTUs", "DNP3_RTUs"):
+            rtu_col = src_col_map.get("Remote Unit") or src_col_map.get("Remote Unit (Terminal Server) Name")
+            if rtu_col and data_rows:
+                rtu_val = ws_src.cell(row=data_rows[0], column=rtu_col).value
+                if rtu_val:
+                    m = re.match(r'^(.+)_(\d+)$', str(rtu_val))
+                    if m:
+                        old_name = str(rtu_val)
+                        new_name = f"{m.group(1)}_{int(m.group(2)) + 1}"
+                        rtu_rename_map[old_name] = new_name
+                        logger.info(f"Unidade remota renomeada: '{old_name}' -> '{new_name}'")
 
         _extend_data_validations(ws_dst, tgt_header_row, max_data_row)
 
@@ -288,20 +328,37 @@ def convert(
         if progress_callback:
             progress_callback(f"Convertido: {source_sheet_name} -> {target_sheet_name} ({row_count} linhas)")
 
-    for sheet_name in wb_dest.sheetnames:
-        ws = wb_dest[sheet_name]
-        for col_idx in range(1, (ws.max_column or 1) + 1):
-            header_val = ws.cell(row=4, column=col_idx).value
-            if header_val and "Custom" in str(header_val):
-                for row_idx in range(5, (ws.max_row or 0) + 1):
-                    ws.cell(row=row_idx, column=col_idx).value = None
+    if rtu_rename_map:
+        logger.info("Renomeando unidade remota em todas as sheets...")
+        for sheet_name in wb_dest.sheetnames:
+            ws = wb_dest[sheet_name]
+            for row in range(1, (ws.max_row or 0) + 1):
+                for col in range(1, (ws.max_column or 0) + 1):
+                    cell = ws.cell(row=row, column=col)
+                    if cell.value and isinstance(cell.value, str):
+                        for old_name, new_name in rtu_rename_map.items():
+                            if old_name in cell.value:
+                                cell.value = cell.value.replace(old_name, new_name)
+
+    target_sheets = {
+        v["target_sheet"]
+        for v in mapping.values()
+        if isinstance(v, dict) and "target_sheet" in v
+    }
 
     for sheet_name in wb_dest.sheetnames:
-        is_target = any(
-            isinstance(v, dict) and v.get("target_sheet", "") == sheet_name
-            for v in mapping.values()
-        )
-        if not is_target:
+        if sheet_name in target_sheets:
+            continue
+
+        ws = wb_dest[sheet_name]
+        hr = find_header_row(ws, ["Name", "Delete", "Alias", "Custom ID", "Limit", "Value"])
+        if hr and hr < (ws.max_row or 0):
+            for r in range(hr + 1, (ws.max_row or 0) + 1):
+                for c in range(1, (ws.max_column or 0) + 1):
+                    ws.cell(row=r, column=c).value = None
+            logger.info(f"  [LIMPADO] {sheet_name}: dados limpos a partir da linha {hr + 1}")
+            sheets_in_template.append(f"  [LIMPADO] {sheet_name}")
+        else:
             sheets_in_template.append(f"  [TEMPLATE] {sheet_name}")
 
     try:

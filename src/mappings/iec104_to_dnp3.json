@@ -128,7 +128,10 @@
       "DOM Catalog": "DOM Catalog",
       "Remote Point Name": "Remote Point Name",
       "Delete Remote Point": "Delete Remote Point",
-      "Remote Point Custom ID": "__CLEAR__",
+      "Remote Point Custom ID": {
+        "target": "Remote Point Custom ID",
+        "compose": "{Signal Name}_{Remote Unit}"
+      },
       "Remote Point Alias": "Remote Point Alias",
       "Remote Point Type": "Remote Point Type",
       "Command Timeout [s]": "Command Timeout [s]",
@@ -140,7 +143,7 @@
       "Input Coordinates": "__CLEAR__",
       "Output Data Type": {
         "target": "Output Data Type",
-        "translation": "DiscreteOutputDataType"
+        "force_value": "SingleCoord"
       },
       "Output Coordinates": "__CLEAR__",
       "Command Qualifiers": null,
@@ -201,7 +204,10 @@
       "Advanced Alarm - Creep Deadband": "Advanced Alarm - Creep Deadband",
       "Remote Point Name": "Remote Point Name",
       "Delete Remote Point": "Delete Remote Point",
-      "Remote Point Custom ID": "__CLEAR__",
+      "Remote Point Custom ID": {
+        "target": "Remote Point Custom ID",
+        "compose": "{Signal Name}_{Remote Unit}"
+      },
       "Remote Point Alias": "Remote Point Alias",
       "Remote Point Type": "Remote Point Type",
       "Scaling Factor": "Scaling Factor",
@@ -214,7 +220,7 @@
       "Input Coordinate": "__CLEAR__",
       "Output Data Type": {
         "target": "Output Data Type",
-        "translation": "AnalogOutputDataType"
+        "force_value": "SingleCoord"
       },
       "Output Coordinate": "__CLEAR__",
       "Rate Type": null,
@@ -265,7 +271,10 @@
       "DOM Catalog": "DOM Catalog",
       "Remote Point Name": "Remote Point Name",
       "Delete Remote Point": "Delete Remote Point",
-      "Remote Point Custom ID": "__CLEAR__",
+      "Remote Point Custom ID": {
+        "target": "Remote Point Custom ID",
+        "compose": "{Signal Name}_{Remote Unit}"
+      },
       "Remote Point Alias": "Remote Point Alias",
       "Remote Point Type": "Remote Point Type",
       "Scaling Factor": "Scaling Factor",
@@ -278,7 +287,7 @@
       "Input Coordinate": "__CLEAR__",
       "Output Data Type": {
         "target": "Output Data Type",
-        "translation": "AnalogOutputDataType"
+        "force_value": "SingleCoord"
       },
       "Output Coordinate": "__CLEAR__",
       "Rate Type": null,
@@ -297,6 +306,32 @@
       "Input Coordinates",
       "Output Register",
       "Output Coordinates"
+    ]
+  },
+  "IEC104_CommLinks": {
+    "target_sheet": "DNP3_TCPLinks",
+    "header_row_guess": 4,
+    "header_keywords": ["Communication Link Name", "Remote Unit", "IP Address"],
+    "columns": {
+      "Communication Link Name": "Communication Link Name",
+      "Delete": "Delete",
+      "Remote Unit": "Remote Unit",
+      "Communication Link Alias": "Communication Link Alias",
+      "Communication Link Custom ID": "Communication Link Custom ID",
+      "Communication Link AOR Group": "Communication Link AOR Group",
+      "Cost Factor": "Cost Factor",
+      "Connection Attempts": "Connection Attempts",
+      "Link Latency [s]": "Link Latency [s]",
+      "Periodic Link Connectivity Check": "Periodic link status check",
+      "Link Connectivity Check Cycle [s]": "Link status check cycle [s]",
+      "Communication Medium": "Communication Medium",
+      "IP Address": "IP Address",
+      "Port": "Port",
+      "TCP Connection Timeout [s]": "TCP Connection Timeout [s]"
+    },
+    "target_only_columns": [
+      "Confirm Mode",
+      "Confirm Timeout [s]"
     ]
   }
 }
